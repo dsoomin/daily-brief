@@ -37,6 +37,7 @@ body{{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif
 h1{{font-size:20px;margin:0 0 4px}} .sub{{color:#656d76;font-size:13px;margin-bottom:22px}}
 .today{{display:block;background:#f6f8fa;border-left:4px solid #0969da;border-radius:6px;padding:16px 18px;text-decoration:none;color:inherit;margin-bottom:28px}}
 .today b{{font-size:15px}} .go{{display:inline-block;margin-top:10px;color:#0969da;font-weight:600}}
+.mapl{{display:block;border:1px solid #d0d7de;border-radius:6px;padding:10px 14px;margin:-14px 0 28px;color:#0969da;text-decoration:none;font-weight:600}}
 h2{{font-size:15px;border-bottom:2px solid #d0d7de;padding-bottom:4px}}
 ul{{list-style:none;padding:0}} li{{padding:8px 0;border-bottom:1px solid #eaeef2}} a{{color:#0969da}}
 </style></head><body>
@@ -45,6 +46,7 @@ ul{{list-style:none;padding:0}} li{{padding:8px 0;border-bottom:1px solid #eaeef
 <a class="today" href="briefs/{html.escape(latest['date'])}.html">
 <b>{html.escape(latest['title'])}</b><br>{html.escape(latest['summary'])}<br>
 <span class="go">오늘 브리핑 읽기 →</span></a>
+<a class="mapl" href="market-map.html">🗺️ 시장 지도 — 코스피·코스닥·S&amp;P 500·나스닥100 시가총액 트리맵 →</a>
 <h2>지난 브리핑</h2>
 <ul>
 {items}
