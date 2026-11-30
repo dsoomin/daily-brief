@@ -274,6 +274,8 @@ def demo(kind):
 def get(kind, use_demo):
     CACHE.mkdir(parents=True, exist_ok=True)
     f = CACHE / f"{kind}.json"
+    if "--cached" in sys.argv and f.exists():
+        return json.loads(f.read_text(encoding="utf-8"))
     try:
         if use_demo:
             rows = demo(kind)
@@ -315,6 +317,21 @@ def fmt_cap(cap, krw):
     return f"${cap / 1e12:,.2f}T" if cap >= 1e12 else f"${cap / 1e9:,.1f}B"
 
 
+def text_em(t):
+    """Approximate rendered width of a label in em units."""
+    w = 0.0
+    for ch in t:
+        if "\uac00" <= ch <= "\ud7a3" or "\u3130" <= ch <= "\u318f":
+            w += 1.0
+        elif ch.isupper() or ch.isdigit():
+            w += 0.64
+        elif ch.islower():
+            w += 0.55
+        else:
+            w += 0.45
+    return max(w, 1.0)
+
+
 def pct(v):
     return f"{v:.3f}%"
 
@@ -337,7 +354,7 @@ def treemap(rows, top_n, krw):
     for (sec, items), gr, gcap in zip(order, grects, gcaps):
         x0, y0, gw, gh = gr["x"], gr["y"], gr["dx"], gr["dy"]
         gchg = sum(x["cap"] * x["chg"] for x in items) / gcap
-        head = 4.2 if (gh >= 9 and gw >= 9) else 0.0
+        head = 2.8 if (gh >= 7 and gw >= 7) else 0.0
         gtip = f"{sec} · {len(items)}종목 · 비중 {gcap / total * 100:.1f}% · 시총가중 등락 {gchg:+.2f}%"
         out.append(f'<div class="g" data-t="{html.escape(gtip)}" style="left:{pct(x0)};top:{pct(y0)};'
                    f'width:{pct(gw)};height:{pct(gh)}">' +
@@ -350,18 +367,22 @@ def treemap(rows, top_n, krw):
         for r, rc in zip(items, squarify.squarify(squarify.normalize_sizes(caps, iw, ih), ix, iy, iw, ih)):
             frac = r["cap"] / total
             w, h = rc["dx"], rc["dy"]
-            fs = min(w * 0.17, h * 0.36, 3.4)  # in cqw (container width units)
+            # fit the name inside the box: w, h are in % of the (square) map = cqw units
+            em = text_em(r["label"])
+            fs1 = min((w - 0.4) / em, h * 0.42)                    # one line
+            fs2 = min((w - 0.4) / (em / 2 + 0.6), h * 0.42 / 2)    # two lines
+            two = fs1 < 1.3 and fs2 > fs1 * 1.15 and len(r["label"]) >= 4
+            fs = min(fs2 if two else fs1, 2.6)
+            lines = 2 if two else 1
             ind = f" · {r['industry']}" if r.get("industry") else ""
             tip = (f"{r['name']} ({sec}{ind}) · 시가총액 {fmt_cap(r['cap'], krw)} · 비중 {frac * 100:.2f}% · "
                    f"{r['chg']:+.2f}%")
-            inner = ""
-            if fs >= 1.5:
-                inner = f'<span class="n">{html.escape(r["label"])}</span>'
-                if fs >= 1.9 and h >= fs * 2.3:
-                    inner += f'<span class="c">{r["chg"]:+.2f}%</span>'
+            inner = f'<span class="n{" w" if two else ""}">{html.escape(r["label"])}</span>'
+            if h >= fs * 1.25 * (lines + 1) and fs >= 0.9:
+                inner += f'<span class="c">{r["chg"]:+.2f}%</span>'
             out.append(f'<div class="b" data-t="{html.escape(tip)}" style="left:{pct(rc["x"])};top:{pct(rc["y"])};'
                        f'width:{pct(w)};height:{pct(h)};background:{colour(r["chg"])};'
-                       f'font-size:clamp(7px,{fs:.2f}cqw,22px)">{inner}</div>')
+                       f'font-size:clamp(5px,{fs:.2f}cqw,22px)">{inner}</div>')
     top10 = sum(r["cap"] for r in rows[:10]) / total * 100
     rest_cap = sum(r["cap"] for r in rest)
     foot = (f"※ 기타 {len(rest):,}종목({top_n + 1}위 이하 · 시가총액 비중 {rest_cap / total * 100:.1f}% · "
@@ -401,7 +422,8 @@ def main():
         shown = f"상위 {top_n}종목 + 기타" if n > top_n else f"전 종목 {n}개"
         sections.append(
             f'<h2>{title}</h2>\n<p class="meta">{shown} · 업종별 묶음 · 상위 10종목 비중 {top10:.1f}% · '
-            f'수집 {snap["asof"]} KST{stale}</p>\n<div class="map">\n{boxes}\n</div>\n'
+            f'수집 {snap["asof"]} KST{stale}</p>\n<p class="swipe">↔ 좌우로 밀어서 보기 · 칸을 누르면 상세 정보</p>\n'
+            f'<div class="mapwrap"><div class="map">\n{boxes}\n</div></div>\n'
             f'<p class="info">칸을 누르면 여기에 종목·업종 정보가 표시됩니다.</p>\n'
             + (f'<p class="foot">{foot}</p>\n' if foot else "") +
             f'<p class="src">출처: {md_links(SRC[key])}</p>')
@@ -412,17 +434,21 @@ def main():
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Stock Mkt Treemap · Daily Brief</title>
 <style>
-body{{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif;font-size:14px;line-height:1.6;color:#1f2933;max-width:760px;margin:0 auto;padding:18px 16px}}
+body{{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif;font-size:14px;line-height:1.6;color:#1f2933;max-width:1040px;margin:0 auto;padding:18px 12px}}
 h1{{font-size:19px;margin:6px 0 4px}} h2{{font-size:16px;border-bottom:2px solid #2f5d8a;padding-bottom:4px;margin:28px 0 6px}}
 .back,.sub,.src,.meta{{font-size:12px;color:#6b7280}} .meta{{margin:0 0 6px}} a{{color:#2f5d8a}}
-.map{{position:relative;width:100%;aspect-ratio:1/1;container-type:inline-size;background:#fff}}
+.mapwrap{{overflow-x:auto;-webkit-overflow-scrolling:touch}}
+.swipe{{display:none;font-size:11px;color:#9ca3af;margin:0 0 4px}}
+@media (max-width:700px){{.swipe{{display:block}}}}
+.map{{position:relative;width:100%;min-width:680px;aspect-ratio:1/1;container-type:inline-size;background:#fff}}
 .g{{position:absolute;box-sizing:border-box;border:1.5px solid #fff;background:#e6e9ee;border-radius:2px}}
 .gh{{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;gap:4px;padding:0 5px;
-font-size:clamp(9px,2.1cqw,13px);font-weight:700;color:#374151;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+font-size:clamp(8px,1.5cqw,12px);font-weight:700;color:#374151;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .gh em{{font-style:normal;font-weight:500;color:#6b7280}}
 .b{{position:absolute;box-sizing:border-box;border:1px solid rgba(255,255,255,.9);overflow:hidden;display:flex;flex-direction:column;
-align-items:center;justify-content:center;text-align:center;line-height:1.15;padding:1px;color:#1f2933;cursor:pointer}}
-.b .n{{font-weight:600;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}}
+align-items:center;justify-content:center;text-align:center;line-height:1.15;padding:0;color:#1f2933;cursor:pointer}}
+.b .n{{font-weight:600;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:clip}}
+.b .n.w{{white-space:normal;word-break:break-all;line-height:1.1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
 .b .c{{font-size:.86em;color:#374151}}
 .b.rest{{background:#eceef1;color:#6b7280;font-size:10px;border:1.5px solid #fff}} .b.rest .n{{font-weight:500}}
 .b.sel{{outline:2px solid #111;z-index:3}}
@@ -444,7 +470,7 @@ align-items:center;justify-content:center;text-align:center;line-height:1.15;pad
 <footer>매일 자동 갱신 · 투자 조언이 아닙니다</footer>
 <script>
 document.querySelectorAll('.map').forEach(function(m){{
-  var info=m.nextElementSibling;
+  var info=m.parentElement.nextElementSibling;
   m.addEventListener('click',function(e){{
     var b=e.target.closest('.b,.g'); if(!b) return;
     m.querySelectorAll('.sel').forEach(function(x){{x.classList.remove('sel')}});
