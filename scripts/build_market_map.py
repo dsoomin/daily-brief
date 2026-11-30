@@ -36,6 +36,33 @@ INDEXES = [
 
 
 # ---------------------------------------------------------------- fetchers
+def fetch_naver_mobile(market):
+    """Fallback: Naver mobile stock API (m.stock.naver.com), same Naver Finance data."""
+    import requests
+
+    rows = []
+    for page in range(1, 40):
+        url = f"https://m.stock.naver.com/api/stocks/marketValue/{market}?page={page}&pageSize=100"
+        r = requests.get(url, headers=UA, timeout=20)
+        if page == 1:
+            print("naver mobile", market, r.status_code, r.text[:300].replace("\n", " "))
+        data = r.json()
+        stocks = data.get("stocks", []) if isinstance(data, dict) else []
+        if not stocks:
+            break
+        for x in stocks:
+            try:
+                cap = float(str(x["marketValue"]).replace(",", "")) * 1e8  # 억원
+                chg = float(str(x["fluctuationsRatio"]).replace(",", ""))
+            except (KeyError, ValueError):
+                continue
+            rows.append({"name": x.get("stockName", ""), "label": x.get("stockName", ""), "cap": cap, "chg": chg})
+        time.sleep(0.3)
+    if len(rows) < 200:
+        raise RuntimeError(f"Naver mobile returned only {len(rows)} rows")
+    return rows
+
+
 def fetch_naver(sosok):
     """All stocks of one Korean market from Naver's market-cap ranking. sosok 0=KOSPI 1=KOSDAQ."""
     import pandas as pd
@@ -46,6 +73,8 @@ def fetch_naver(sosok):
         url = f"https://finance.naver.com/sise/sise_market_sum.naver?sosok={sosok}&page={page}"
         r = requests.get(url, headers=UA, timeout=20)
         r.encoding = "euc-kr"
+        if page == 1:
+            print("naver pc", sosok, r.status_code, len(r.text), r.text[:200].replace("\n", " "))
         tables = [t for t in pd.read_html(io.StringIO(r.text), flavor="bs4") if "종목명" in t.columns]
         if not tables:
             break
@@ -133,7 +162,10 @@ def fetch_us(kind):
     if kind == "sp500":
         tick = wiki_tickers("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies", ["Symbol"])
     else:
-        tick = wiki_tickers("https://en.wikipedia.org/wiki/Nasdaq-100", ["Ticker", "Symbol"])
+        try:
+            tick = wiki_tickers("https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies", ["Ticker", "Symbol"])
+        except Exception:  # noqa: BLE001
+            tick = wiki_tickers("https://en.wikipedia.org/wiki/Nasdaq-100", ["Ticker", "Symbol"])
     q = yahoo_quotes(tick)
     rows = [{"name": v["name"], "label": s, "cap": v["cap"], "chg": v["chg"]} for s, v in q.items()]
     if len(rows) < 0.9 * len(tick):
@@ -155,7 +187,11 @@ def get(kind, use_demo):
         if use_demo:
             rows = demo(kind)
         elif kind in ("kospi", "kosdaq"):
-            rows = fetch_naver(0 if kind == "kospi" else 1)
+            try:
+                rows = fetch_naver(0 if kind == "kospi" else 1)
+            except Exception as e:  # noqa: BLE001
+                print(f"{kind} pc page failed ({e}); trying mobile API")
+                rows = fetch_naver_mobile("KOSPI" if kind == "kospi" else "KOSDAQ")
         else:
             rows = fetch_us(kind)
         snap = {"asof": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "rows": rows, "stale": False}
@@ -231,7 +267,7 @@ SRC = {
     "sp500": '시세·시가총액 [야후파이낸스](https://finance.yahoo.com/) · 구성종목 '
              '[Wikipedia](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies)',
     "ndx": '시세·시가총액 [야후파이낸스](https://finance.yahoo.com/) · 구성종목 '
-           '[Wikipedia](https://en.wikipedia.org/wiki/Nasdaq-100)',
+           '[Wikipedia](https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies)',
 }
 
 
