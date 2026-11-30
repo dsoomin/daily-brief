@@ -59,7 +59,7 @@ def convert(src):
             h, body, why, srcl, deal = item
             s = f"<div class=\"item\"><b>{inline(h)}</b><br>\n{inline(' '.join(body))}"
             if why:
-                s += f'<br>\n<span class="why">[🔑 Key Point]</span> {inline(why)}'
+                s += f'<br>\n<span class="why">[🗝️ Key Point]</span> {inline(why)}'
             if deal:
                 lis = "".join(f"<li>{inline(x.strip())}</li>" for x in deal.split(" · ") if x.strip())
                 s += f'\n<div class="deal"><b>[💡 Deal &amp; Valuation Notes]</b><ul>{lis}</ul></div>'
