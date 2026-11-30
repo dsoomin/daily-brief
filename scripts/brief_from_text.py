@@ -26,7 +26,7 @@ h1{font-size:19px;margin:6px 0 4px} h2{font-size:16px;border-bottom:2px solid #2
 table{border-collapse:collapse;width:100%;font-size:13px} th{background:#2f5d8a;color:#fff;padding:6px;text-align:left}
 td{padding:6px;border-bottom:1px solid #e5e7eb} td.n{text-align:right;white-space:nowrap} td.s{font-size:11px}
 .up{color:#c0392b}.dn{color:#1d6fb8} .why{color:#2f5d8a;font-weight:600} .src{font-size:12px;color:#4b5563}
-a{color:#2f5d8a} .note{font-size:11px;color:#6b7280} footer{font-size:11px;color:#9ca3af;margin-top:28px;border-top:1px solid #e5e7eb;padding-top:8px}"""
+a{color:#2f5d8a} .deal{display:block;margin-top:4px;background:#fff8e6;border-left:3px solid #d4a017;padding:4px 8px;font-size:12px;color:#5b4a1a} .note{font-size:11px;color:#6b7280} footer{font-size:11px;color:#9ca3af;margin-top:28px;border-top:1px solid #e5e7eb;padding-top:8px}"""
 
 LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 
@@ -56,12 +56,14 @@ def convert(src):
     def flush():
         nonlocal item
         if item:
-            h, body, why, srcl = item
+            h, body, why, srcl, deal = item
             s = f"<p><b>{inline(h)}</b><br>\n{inline(' '.join(body))}"
             if why:
                 s += f'<br>\n<span class="why">왜 중요한가:</span> {inline(why)}'
+            if deal:
+                s += f'\n<span class="deal">💡 <b>딜·밸류에이션 노트:</b> {inline(deal)}</span>'
             if srcl:
-                s += f'<br>\n<span class="src">출처: {inline(srcl)}</span>'
+                s += f'{"" if deal else "<br>"}\n<span class="src">출처: {inline(srcl)}</span>'
             parts.append(s + "</p>")
         item = None
 
@@ -101,12 +103,14 @@ def convert(src):
             parts.append(f'<p class="note">{inline(line[5:].strip())}</p>')
         elif line.startswith("### "):
             flush(); close_list()
-            item = [line[4:], [], "", ""]
+            item = [line[4:], [], "", "", ""]
         elif line.startswith("## "):
             flush(); close_list()
             parts.append(f"<h2>{inline(line[3:])}</h2>")
         elif line.startswith("WHY:") and item:
             item[2] = line[4:].strip()
+        elif line.startswith("DEAL:") and item:
+            item[4] = line[5:].strip()
         elif line.startswith("SRC:") and item:
             item[3] = line[4:].strip()
         elif line.startswith("- "):
