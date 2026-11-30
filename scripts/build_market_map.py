@@ -29,7 +29,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit
 INDEXES = [
     # key, title, top-N shown individually
     ("kospi", "코스피 (KOSPI)", 100),
-    ("kosdaq", "코스닥 (KOSDAQ)", 100),
+    ("kosdaq", "코스닥 (KOSDAQ)", 150),
     ("sp500", "S&P 500", 100),
     ("ndx", "나스닥100 (Nasdaq-100)", 120),
 ]
@@ -269,12 +269,12 @@ def treemap(rows, top_n, krw):
 
 
 SRC = {
-    "kospi": '[네이버금융 시가총액 순위](https://finance.naver.com/sise/sise_market_sum.naver?sosok=0)',
-    "kosdaq": '[네이버금융 시가총액 순위](https://finance.naver.com/sise/sise_market_sum.naver?sosok=1)',
+    "kospi": '[네이버증권 시가총액 순위](https://m.stock.naver.com/domestic/marketValue/KOSPI)',
+    "kosdaq": '[네이버증권 시가총액 순위](https://m.stock.naver.com/domestic/marketValue/KOSDAQ)',
     "sp500": '시세·시가총액 [야후파이낸스](https://finance.yahoo.com/) · 구성종목 '
              '[Wikipedia](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies)',
     "ndx": '시세·시가총액 [야후파이낸스](https://finance.yahoo.com/) · 구성종목 '
-           '[Wikipedia](https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies)',
+           '[Nasdaq.com](https://www.nasdaq.com/solutions/global-indexes/nasdaq-100/companies)',
 }
 
 
@@ -322,7 +322,7 @@ align-items:center;justify-content:center;text-align:center;line-height:1.15;pad
 <p class="sub">칸 크기 = 시가총액 · 색 = 전일 대비 등락률 · 칸을 누르거나 마우스를 올리면 상세 정보 · 갱신 {now} KST</p>
 <div class="legend">-3% <i style="background:{colour(-3)}"></i><i style="background:{colour(-1.5)}"></i><i style="background:{colour(0)}"></i><i style="background:{colour(1.5)}"></i><i style="background:{colour(3)}"></i> +3%</div>
 {"".join(sections)}
-<p class="note">※ 시가총액 기준 지도라 유동주식 비율을 반영하는 실제 지수 편입 비중과는 다를 수 있습니다. 한국은 장 마감 후(오후 4시 이후)와 아침에 갱신되며, 주말·휴장일엔 직전 거래일 기준입니다.</p>
+<p class="note">※ 시가총액 기준 지도라 유동주식 비율을 반영하는 실제 지수 편입 비중과는 다를 수 있습니다. 매일 오전 6:35·오후 4:20(KST)에 갱신됩니다. 미국 지도는 직전 미국 거래일 종가, 한국 지도는 갱신 시점(장 마감 후엔 당일 종가) 기준이며 주말·휴장일엔 직전 거래일 기준입니다.</p>
 <footer>매일 아침 자동 갱신 · 투자 조언이 아닙니다</footer>
 <script>
 document.querySelectorAll('.map').forEach(function(m){{
