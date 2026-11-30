@@ -46,7 +46,7 @@ def fetch_naver(sosok):
         url = f"https://finance.naver.com/sise/sise_market_sum.naver?sosok={sosok}&page={page}"
         r = requests.get(url, headers=UA, timeout=20)
         r.encoding = "euc-kr"
-        tables = [t for t in pd.read_html(io.StringIO(r.text)) if "종목명" in t.columns]
+        tables = [t for t in pd.read_html(io.StringIO(r.text), flavor="bs4") if "종목명" in t.columns]
         if not tables:
             break
         t = tables[0].dropna(subset=["종목명"])
@@ -72,9 +72,15 @@ def wiki_tickers(url, col_options):
 
     r = requests.get(url, headers=UA, timeout=30)
     for t in pd.read_html(io.StringIO(r.text)):
-        for col in col_options:
-            if col in t.columns and 90 <= len(t) <= 600:
-                return [str(s).strip().replace(".", "-") for s in t[col]]
+        if not 90 <= len(t) <= 600:
+            continue
+        for col in t.columns:
+            name = " ".join(map(str, col)) if isinstance(col, tuple) else str(col)
+            if any(o.lower() in name.lower() for o in col_options):
+                vals = [str(s).strip().replace(".", "-") for s in t[col]]
+                if all(0 < len(v) <= 6 for v in vals[:20]):
+                    return vals
+    print("tables seen:", [(len(t), list(t.columns)[:4]) for t in pd.read_html(io.StringIO(r.text))][:12])
     raise RuntimeError(f"no ticker table at {url}")
 
 
