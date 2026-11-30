@@ -40,8 +40,8 @@ def fetch_naver_mobile(market):
     """Fallback: Naver mobile stock API (m.stock.naver.com), same Naver Finance data."""
     import requests
 
-    rows = []
-    for page in range(1, 40):
+    rows, seen = [], set()
+    for page in range(1, 60):
         url = f"https://m.stock.naver.com/api/stocks/marketValue/{market}?page={page}&pageSize=100"
         r = requests.get(url, headers=UA, timeout=20)
         if page == 1:
@@ -51,6 +51,9 @@ def fetch_naver_mobile(market):
         if not stocks:
             break
         for x in stocks:
+            if x.get("stockEndType") != "stock" or x.get("itemCode") in seen:
+                continue
+            seen.add(x.get("itemCode"))
             try:
                 cap = float(str(x["marketValue"]).replace(",", "")) * 1e8  # 억원
                 chg = float(str(x["fluctuationsRatio"]).replace(",", ""))
@@ -164,8 +167,12 @@ def fetch_us(kind):
     else:
         try:
             tick = wiki_tickers("https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies", ["Ticker", "Symbol"])
-        except Exception:  # noqa: BLE001
-            tick = wiki_tickers("https://en.wikipedia.org/wiki/Nasdaq-100", ["Ticker", "Symbol"])
+        except Exception as e:  # noqa: BLE001
+            print("NDX wiki list page failed:", e)
+            import requests
+            r = requests.get("https://api.nasdaq.com/api/quote/list-type/nasdaq100", headers=UA, timeout=30)
+            print("nasdaq api", r.status_code, r.text[:200])
+            tick = [x["symbol"].replace(".", "-") for x in r.json()["data"]["data"]["rows"]]
     q = yahoo_quotes(tick)
     rows = [{"name": v["name"], "label": s, "cap": v["cap"], "chg": v["chg"]} for s, v in q.items()]
     if len(rows) < 0.9 * len(tick):
