@@ -4,7 +4,7 @@ Box size = market cap, colour = daily change (red up / blue down, Korean convent
 Sources:
   - KOSPI / KOSDAQ: Naver Securities (m.stock.naver.com) market-cap ranking + industry groups
   - S&P 500 / Nasdaq-100: Yahoo Finance quotes via yfinance (market cap, % change);
-    constituents + GICS sectors from Wikipedia (S&P 500) and Nasdaq.com (Nasdaq-100).
+    constituents from State Street SPY daily holdings (S&P 500) and Nasdaq.com (Nasdaq-100).
 If a source fails, the last successful snapshot in data/market/*.json is reused.
 
 Usage: python3 scripts/build_market_map.py            (live fetch; needs internet)
@@ -130,7 +130,7 @@ def fetch_naver(market):
             break
         for x in stocks:
             code = x.get("itemCode")
-            if x.get("stockEndType") != "stock" or code in seen:
+            if x.get("stockEndType") != "stock" or code in seen or not str(code).endswith("0"):
                 continue
             seen.add(code)
             try:
@@ -147,14 +147,60 @@ def fetch_naver(market):
     return rows
 
 
+SPY_URL = ("https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/"
+           "holdings-daily-us-en-spy.xlsx")
+
+
 def sp500_list():
+    """S&P 500 constituents from State Street's daily SPY holdings file (the S&P 500 ETF)."""
     import pandas as pd
     import requests
-    r = requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies", headers=UA, timeout=30)
-    for t in pd.read_html(io.StringIO(r.text)):
-        if "Symbol" in t.columns and "GICS Sector" in t.columns and len(t) > 400:
-            return {str(s).strip().replace(".", "-"): str(sec) for s, sec in zip(t["Symbol"], t["GICS Sector"])}
-    raise RuntimeError("S&P 500 table not found")
+    r = requests.get(SPY_URL, headers=UA, timeout=40)
+    r.raise_for_status()
+    raw = pd.read_excel(io.BytesIO(r.content), header=None)
+    hdr = next(i for i in range(15) if "Ticker" in [str(v).strip() for v in raw.iloc[i].tolist()])
+    df = pd.read_excel(io.BytesIO(r.content), skiprows=hdr)
+    df = df[pd.to_numeric(df["Weight"], errors="coerce") > 0]
+    tick = [str(t).strip().replace(".", "-") for t in df["Ticker"]
+            if isinstance(t, str) and t.strip() and t.strip() not in ("-", "CASH_USD", "USD")
+            and t.strip().replace(".", "").replace("-", "").isalpha()]
+    if not 480 <= len(tick) <= 520:
+        raise RuntimeError(f"SPY holdings gave {len(tick)} tickers")
+    asof = str(raw.iloc[2, 1]) if raw.shape[1] > 1 else ""
+    print(f"SPY holdings: {len(tick)} tickers ({asof})")
+    return tick
+
+
+SECTOR_CACHE = CACHE / "us_sectors.json"
+
+
+def us_sectors(tickers, hints):
+    """ticker -> Korean GICS-style sector, Yahoo Finance profile, cached between runs."""
+    import yfinance as yf
+    from concurrent.futures import ThreadPoolExecutor
+
+    cache = json.loads(SECTOR_CACHE.read_text(encoding="utf-8")) if SECTOR_CACHE.exists() else {}
+    for t, sec in hints.items():
+        if sec and t not in cache:
+            cache[t] = sec
+    todo = [t for t in tickers if t not in cache]
+    print(f"sector lookups needed: {len(todo)}")
+
+    def one(t):
+        for _ in range(2):
+            try:
+                return t, yf.Ticker(t).info.get("sector", "")
+            except Exception:  # noqa: BLE001
+                time.sleep(1)
+        return t, ""
+
+    with ThreadPoolExecutor(6) as ex:
+        for t, sec in ex.map(one, todo):
+            if sec:
+                cache[t] = sec
+    CACHE.mkdir(parents=True, exist_ok=True)
+    SECTOR_CACHE.write_text(json.dumps(cache, ensure_ascii=False, sort_keys=True), encoding="utf-8")
+    return {t: GICS_KO.get(cache.get(t, ""), "분류 없음") for t in tickers}
 
 
 def ndx_list():
@@ -205,31 +251,12 @@ def yahoo_quotes(tickers):
     return out
 
 
-_SP = None
-
-
 def fetch_us(kind):
-    global _SP
-    if _SP is None:
-        _SP = sp500_list()
-    tick = list(_SP) if kind == "sp500" else ndx_list()
+    tick = sp500_list() if kind == "sp500" else ndx_list()
     q = yahoo_quotes(tick)
-    rows = []
-    no_sector = []
-    for s, v in q.items():
-        sec = GICS_KO.get(_SP.get(s, "")) or GICS_KO.get(v.get("sector") or "")
-        if not sec:
-            no_sector.append(s)
-        rows.append({"name": v["name"], "label": s, "cap": v["cap"], "chg": v["chg"], "sector": sec})
-    if no_sector:  # look up the few non-S&P names (Nasdaq-100 only) on Yahoo
-        import yfinance as yf
-        for r in rows:
-            if r["label"] in no_sector:
-                try:
-                    r["sector"] = GICS_KO.get(yf.Ticker(r["label"]).info.get("sector", ""), "분류 없음")
-                except Exception:  # noqa: BLE001
-                    r["sector"] = "분류 없음"
-        print(f"{kind}: looked up sector for {len(no_sector)} tickers")
+    secs = us_sectors(list(q), {s: v.get("sector") for s, v in q.items()})
+    rows = [{"name": v["name"], "label": s, "cap": v["cap"], "chg": v["chg"], "sector": secs[s]}
+            for s, v in q.items()]
     if len(rows) < 0.9 * len(tick):
         raise RuntimeError(f"Yahoo returned {len(rows)}/{len(tick)} for {kind}")
     return rows
@@ -302,8 +329,6 @@ def treemap(rows, top_n, krw):
     for r in shown:
         groups.setdefault(r.get("sector") or "분류 없음", []).append(r)
     order = sorted(groups.items(), key=lambda kv: sum(x["cap"] for x in kv[1]), reverse=True)
-    if rest:
-        order.append(("__rest__", rest))
     gcaps = [sum(x["cap"] for x in g) for _, g in order]
 
     W = H = 100.0
@@ -311,12 +336,6 @@ def treemap(rows, top_n, krw):
     grects = squarify.squarify(squarify.normalize_sizes(gcaps, W, H), 0, 0, W, H)
     for (sec, items), gr, gcap in zip(order, grects, gcaps):
         x0, y0, gw, gh = gr["x"], gr["y"], gr["dx"], gr["dy"]
-        if sec == "__rest__":
-            frac = gcap / total
-            tip = f"기타 {len(items)}종목 (상위 {top_n}위 밖) · 시가총액 합계 {fmt_cap(gcap, krw)} · 비중 {frac * 100:.1f}%"
-            out.append(f'<div class="b rest" data-t="{html.escape(tip)}" style="left:{pct(x0)};top:{pct(y0)};'
-                       f'width:{pct(gw)};height:{pct(gh)}"><span class="n">기타 ({len(items):,}종목)</span></div>')
-            continue
         gchg = sum(x["cap"] * x["chg"] for x in items) / gcap
         head = 4.2 if (gh >= 9 and gw >= 9) else 0.0
         gtip = f"{sec} · {len(items)}종목 · 비중 {gcap / total * 100:.1f}% · 시총가중 등락 {gchg:+.2f}%"
@@ -344,16 +363,22 @@ def treemap(rows, top_n, krw):
                        f'width:{pct(w)};height:{pct(h)};background:{colour(r["chg"])};'
                        f'font-size:clamp(7px,{fs:.2f}cqw,22px)">{inner}</div>')
     top10 = sum(r["cap"] for r in rows[:10]) / total * 100
-    return "\n".join(out), len(rows), top10
+    rest_cap = sum(r["cap"] for r in rest)
+    foot = (f"※ 기타 {len(rest):,}종목({top_n + 1}위 이하 · 시가총액 비중 {rest_cap / total * 100:.1f}% · "
+            f"{fmt_cap(rest_cap, krw)})은 지도에서 제외했습니다. 칸을 누르면 나오는 '비중'은 전체 "
+            f"{len(rows):,}종목 대비입니다.") if rest else ""
+    return "\n".join(out), len(rows), top10, foot
 
 
 SRC = {
-    "kospi": '[네이버증권 시가총액 순위·업종](https://m.stock.naver.com/domestic/marketValue/KOSPI)',
-    "kosdaq": '[네이버증권 시가총액 순위·업종](https://m.stock.naver.com/domestic/marketValue/KOSDAQ)',
-    "sp500": '시세·시가총액 [야후파이낸스](https://finance.yahoo.com/) · 구성종목·GICS 섹터 '
-             '[Wikipedia](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies)',
-    "ndx": '시세·시가총액·섹터 [야후파이낸스](https://finance.yahoo.com/) · 구성종목 '
-           '[Nasdaq.com](https://www.nasdaq.com/solutions/global-indexes/nasdaq-100/companies)',
+    "kospi": '[네이버증권 시가총액 순위·업종](https://m.stock.naver.com/domestic/marketValue/KOSPI) '
+             '(유가증권시장 상장 보통주 전 종목, 우선주 제외)',
+    "kosdaq": '[네이버증권 시가총액 순위·업종](https://m.stock.naver.com/domestic/marketValue/KOSDAQ) '
+              '(코스닥 상장 보통주 전 종목, 우선주 제외)',
+    "sp500": '구성종목 [State Street SPY 일일 보유종목](https://www.ssga.com/us/en/intermediary/etfs/'
+             'spdr-sp-500-etf-trust-spy) · 시세·시가총액·섹터 [야후파이낸스](https://finance.yahoo.com/)',
+    "ndx": '구성종목 [Nasdaq.com 공식 목록](https://www.nasdaq.com/solutions/global-indexes/nasdaq-100/companies)'
+           ' · 시세·시가총액·섹터 [야후파이낸스](https://finance.yahoo.com/)',
 }
 
 
@@ -371,13 +396,14 @@ def main():
         if not snap:
             sections.append(f"<h2>{title}</h2><p class='meta'>데이터를 불러오지 못했습니다.</p>")
             continue
-        boxes, n, top10 = treemap(snap["rows"], top_n, krw)
+        boxes, n, top10, foot = treemap(snap["rows"], top_n, krw)
         stale = " · ⚠️ 최신 수집 실패로 이전 데이터 표시" if snap.get("stale") else ""
         shown = f"상위 {top_n}종목 + 기타" if n > top_n else f"전 종목 {n}개"
         sections.append(
             f'<h2>{title}</h2>\n<p class="meta">{shown} · 업종별 묶음 · 상위 10종목 비중 {top10:.1f}% · '
             f'수집 {snap["asof"]} KST{stale}</p>\n<div class="map">\n{boxes}\n</div>\n'
             f'<p class="info">칸을 누르면 여기에 종목·업종 정보가 표시됩니다.</p>\n'
+            + (f'<p class="foot">{foot}</p>\n' if foot else "") +
             f'<p class="src">출처: {md_links(SRC[key])}</p>')
     now = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
     legend = "".join(f'<i style="background:{colour(v)}"></i>' for v in (-4, -2, -0.5, 0, 0.5, 2, 4))
@@ -400,6 +426,7 @@ align-items:center;justify-content:center;text-align:center;line-height:1.15;pad
 .b .c{{font-size:.86em;color:#374151}}
 .b.rest{{background:#eceef1;color:#6b7280;font-size:10px;border:1.5px solid #fff}} .b.rest .n{{font-weight:500}}
 .b.sel{{outline:2px solid #111;z-index:3}}
+.foot{{font-size:11px;color:#6b7280;margin:4px 0 2px}}
 .info{{font-size:12px;background:#f6f8fa;border-radius:4px;padding:4px 8px;margin:6px 0 2px;min-height:18px}}
 .legend{{display:flex;align-items:center;gap:3px;font-size:11px;color:#6b7280;margin:10px 0 0}}
 .legend i{{display:inline-block;width:22px;height:12px;border-radius:2px;border:1px solid #e5e7eb}}
@@ -411,7 +438,8 @@ align-items:center;justify-content:center;text-align:center;line-height:1.15;pad
 <div class="legend">-4% {legend} +4%</div>
 {"".join(sections)}
 <p class="note">※ 이 지도는 '시가총액' 기준입니다. 실제 지수 비중은 지수마다 계산법이 달라(유동주식·비중 상한 등) 차이가 날 수 있습니다.
-한국 업종은 네이버증권 업종 분류를 큰 묶음으로 합친 것이고, 미국은 GICS 섹터 기준입니다.
+구성종목은 매 갱신 때마다 새로 받아옵니다(한국: 네이버증권 상장 종목 전체, S&amp;P 500: SPY ETF 일일 보유종목, 나스닥100: Nasdaq.com 공식 목록).
+한국 업종은 네이버증권 업종 분류를 큰 묶음으로 합친 것이고, 미국은 야후파이낸스 섹터(GICS와 유사) 기준입니다.
 매일 오전 6:35·오후 4:20(KST)에 갱신되며, 미국 지도는 직전 미국 거래일 종가, 한국 지도는 갱신 시점(장 마감 후엔 당일 종가) 기준입니다.</p>
 <footer>매일 자동 갱신 · 투자 조언이 아닙니다</footer>
 <script>

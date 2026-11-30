@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install libraries
-        run: pip install -q requests pandas lxml html5lib beautifulsoup4 squarify yfinance
+        run: pip install -q requests pandas lxml openpyxl squarify yfinance
       - name: Build market-map.html
         run: python3 scripts/build_market_map.py
       - name: Commit and push
