@@ -140,7 +140,7 @@ def fetch_naver(market):
                 continue
             ind = _IND.get(code, "")
             rows.append({"name": x.get("stockName", ""), "label": x.get("stockName", ""), "cap": cap,
-                         "chg": chg, "sector": naver_sector(ind), "industry": ind})
+                         "chg": chg, "sector": naver_sector(ind), "industry": ind, "code": code})
         time.sleep(0.25)
     if len(rows) < 200:
         raise RuntimeError(f"Naver returned only {len(rows)} rows")
@@ -380,13 +380,19 @@ def treemap(rows, top_n, krw):
             inner = f'<span class="n{" w" if two else ""}">{html.escape(r["label"])}</span>'
             if h >= fs * 1.25 * (lines + 1) and fs >= 0.9:
                 inner += f'<span class="c">{r["chg"]:+.2f}%</span>'
-            out.append(f'<div class="b" data-t="{html.escape(tip)}" style="left:{pct(rc["x"])};top:{pct(rc["y"])};'
+            if krw:
+                url = f"https://m.stock.naver.com/domestic/stock/{r['code']}/total" if r.get("code") else \
+                    f"https://m.stock.naver.com/search?query={r['name']}"
+            else:
+                url = f"https://finance.yahoo.com/quote/{r['label']}/"
+            out.append(f'<a class="b" href="{html.escape(url)}" target="_blank" rel="noopener" '
+                       f'title="{html.escape(tip)}" data-t="{html.escape(tip)}" style="left:{pct(rc["x"])};top:{pct(rc["y"])};'
                        f'width:{pct(w)};height:{pct(h)};background:{colour(r["chg"])};'
-                       f'font-size:clamp(5px,{fs:.2f}cqw,22px)">{inner}</div>')
+                       f'font-size:clamp(5px,{fs:.2f}cqw,22px)">{inner}</a>')
     top10 = sum(r["cap"] for r in rows[:10]) / total * 100
     rest_cap = sum(r["cap"] for r in rest)
     foot = (f"※ 기타 {len(rest):,}종목({top_n + 1}위 이하 · 시가총액 비중 {rest_cap / total * 100:.1f}% · "
-            f"{fmt_cap(rest_cap, krw)})은 지도에서 제외했습니다. 칸을 누르면 나오는 '비중'은 전체 "
+            f"{fmt_cap(rest_cap, krw)})은 지도에서 제외했습니다. 정보창의 '비중'은 전체 "
             f"{len(rows):,}종목 대비입니다.") if rest else ""
     return "\n".join(out), len(rows), top10, foot
 
@@ -422,9 +428,9 @@ def main():
         shown = f"상위 {top_n}종목 + 기타" if n > top_n else f"전 종목 {n}개"
         sections.append(
             f'<h2>{title}</h2>\n<p class="meta">{shown} · 업종별 묶음 · 상위 10종목 비중 {top10:.1f}% · '
-            f'수집 {snap["asof"]} KST{stale}</p>\n<p class="swipe">↔ 좌우로 밀어서 보기 · 칸을 누르면 상세 정보</p>\n'
+            f'수집 {snap["asof"]} KST{stale}</p>\n<p class="swipe">↔ 좌우로 밀어서 보기 · 칸을 누르면 종목 페이지로 이동</p>\n'
             f'<div class="mapwrap"><div class="map">\n{boxes}\n</div></div>\n'
-            f'<p class="info">칸을 누르면 여기에 종목·업종 정보가 표시됩니다.</p>\n'
+            f'<p class="info">칸에 마우스를 올리면 여기에 정보가 표시되고, 누르면 {"네이버증권" if krw else "야후파이낸스"} 종목 페이지가 새 창으로 열립니다.</p>\n'
             + (f'<p class="foot">{foot}</p>\n' if foot else "") +
             f'<p class="src">출처: {md_links(SRC[key])}</p>')
     now = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
@@ -445,13 +451,13 @@ h1{{font-size:19px;margin:6px 0 4px}} h2{{font-size:16px;border-bottom:2px solid
 .gh{{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;gap:4px;padding:0 5px;
 font-size:clamp(8px,1.5cqw,12px);font-weight:700;color:#374151;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .gh em{{font-style:normal;font-weight:500;color:#6b7280}}
-.b{{position:absolute;box-sizing:border-box;border:1px solid rgba(255,255,255,.9);overflow:hidden;display:flex;flex-direction:column;
+.b{{text-decoration:none;position:absolute;box-sizing:border-box;border:1px solid rgba(255,255,255,.9);overflow:hidden;display:flex;flex-direction:column;
 align-items:center;justify-content:center;text-align:center;line-height:1.15;padding:0;color:#1f2933;cursor:pointer}}
 .b .n{{font-weight:600;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:clip}}
 .b .n.w{{white-space:normal;word-break:break-all;line-height:1.1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
 .b .c{{font-size:.86em;color:#374151}}
 .b.rest{{background:#eceef1;color:#6b7280;font-size:10px;border:1.5px solid #fff}} .b.rest .n{{font-weight:500}}
-.b.sel{{outline:2px solid #111;z-index:3}}
+.b.sel,.b:hover{{outline:2px solid #111;z-index:3}}
 .foot{{font-size:11px;color:#6b7280;margin:4px 0 2px}}
 .info{{font-size:12px;background:#f6f8fa;border-radius:4px;padding:4px 8px;margin:6px 0 2px;min-height:18px}}
 .legend{{display:flex;align-items:center;gap:3px;font-size:11px;color:#6b7280;margin:10px 0 0}}
@@ -460,7 +466,7 @@ align-items:center;justify-content:center;text-align:center;line-height:1.15;pad
 </style></head><body>
 <a class="back" href="index.html">← 전체 브리핑 목록</a>
 <h1>🗺️ Stock Mkt Treemap</h1>
-<p class="sub">칸 크기 = 시가총액 · 색 = 전일 대비 등락률 · 업종별로 묶음 · 칸을 누르면 상세 정보 · 갱신 {now} KST</p>
+<p class="sub">칸 크기 = 시가총액 · 색 = 전일 대비 등락률 · 업종별로 묶음 · 칸을 누르면 네이버증권·야후파이낸스 종목 페이지로 이동 · 갱신 {now} KST</p>
 <div class="legend">-4% {legend} +4%</div>
 {"".join(sections)}
 <p class="note">※ 이 지도는 '시가총액' 기준입니다. 실제 지수 비중은 지수마다 계산법이 달라(유동주식·비중 상한 등) 차이가 날 수 있습니다.
@@ -471,8 +477,11 @@ align-items:center;justify-content:center;text-align:center;line-height:1.15;pad
 <script>
 document.querySelectorAll('.map').forEach(function(m){{
   var info=m.parentElement.nextElementSibling;
+  m.addEventListener('mouseover',function(e){{
+    var b=e.target.closest('.b'); if(b) info.textContent=b.getAttribute('data-t');
+  }});
   m.addEventListener('click',function(e){{
-    var b=e.target.closest('.b,.g'); if(!b) return;
+    var b=e.target.closest('.g'); if(!b || e.target.closest('.b')) return;
     m.querySelectorAll('.sel').forEach(function(x){{x.classList.remove('sel')}});
     b.classList.add('sel'); info.textContent=b.getAttribute('data-t');
   }});
