@@ -1,0 +1,26 @@
+name: Send Daily Brief to KakaoTalk
+
+on:
+  push:
+    branches: [main]
+    paths: [latest.json]
+  workflow_dispatch:   # "Run workflow" button for manual tests
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to publish
+        run: sleep 60
+      - name: Send KakaoTalk message to me
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+        run: |
+          if [ -z "$KAKAO_REST_API_KEY" ] || [ -z "$KAKAO_REFRESH_TOKEN" ]; then
+            echo "Kakao secrets not set yet - skipping."
+            exit 0
+          fi
+          python3 scripts/send_kakao.py
