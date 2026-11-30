@@ -96,7 +96,7 @@ def convert(src):
         elif line.startswith("SUM:"):
             parts.append(f'<div class="sum"><b>오늘의 한 줄 요약</b><br>\n{inline(line[4:].strip())}</div>')
         elif line == "SNAP:":
-            parts.append('<h2>📊 시장 스냅샷</h2>\n<p class="src"><a href="../market-map.html">🗺️ 시장 지도(종목별 시가총액·등락 트리맵) 보기 →</a></p>\n<table>\n<tr><th>지표</th><th style="text-align:right">수준</th>'
+            parts.append('<h2>📊 시장 스냅샷</h2>\n<p class="src"><a href="../market-map.html">[Stock Mkt Treemap] KOSPI · KOSDAQ · S&amp;P 500 · Nasdaq-100 →</a></p>\n<table>\n<tr><th>지표</th><th style="text-align:right">수준</th>'
                          '<th style="text-align:right">전일 대비</th><th>기준·출처</th></tr>')
             in_snap = True
         elif line.startswith("NOTE:"):

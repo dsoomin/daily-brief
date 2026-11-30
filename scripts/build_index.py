@@ -46,7 +46,7 @@ ul{{list-style:none;padding:0}} li{{padding:8px 0;border-bottom:1px solid #eaeef
 <a class="today" href="briefs/{html.escape(latest['date'])}.html">
 <b>{html.escape(latest['title'])}</b><br>{html.escape(latest['summary'])}<br>
 <span class="go">오늘 브리핑 읽기 →</span></a>
-<a class="mapl" href="market-map.html">🗺️ 시장 지도 — 코스피·코스닥·S&amp;P 500·나스닥100 시가총액 트리맵 →</a>
+<a class="mapl" href="market-map.html">[Stock Mkt Treemap] KOSPI · KOSDAQ · S&amp;P 500 · Nasdaq-100 →</a>
 <h2>지난 브리핑</h2>
 <ul>
 {items}
