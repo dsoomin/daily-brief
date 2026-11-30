@@ -59,10 +59,10 @@ def convert(src):
             h, body, why, srcl, deal = item
             s = f"<p><b>{inline(h)}</b><br>\n{inline(' '.join(body))}"
             if why:
-                s += f'<br>\n<span class="why">[중요한 이유]</span> {inline(why)}'
+                s += f'<br>\n<span class="why">[🔑 Key Point]</span> {inline(why)}'
             if deal:
                 lis = "".join(f"<li>{inline(x.strip())}</li>" for x in deal.split(" · ") if x.strip())
-                s += f'\n<span class="deal"><b>[💡 Deal Valuation Note]</b><ul>{lis}</ul></span>'
+                s += f'\n<span class="deal"><b>[💡 Deal Valuation Notes]</b><ul>{lis}</ul></span>'
             if srcl:
                 s += f'{"" if deal else "<br>"}\n<span class="src">출처: {inline(srcl)}</span>'
             parts.append(s + "</p>")
