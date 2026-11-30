@@ -1,0 +1,90 @@
+TITLE: Daily Brief · 2026년 11월 28일 (토)
+SUB: 주말판 — 시장 수치는 11/27(금) 마감 기준. 미국은 추수감사절 다음 날 단축장(오후 1시 마감).
+SUM: 미국은 10월 PCE 3.8%·3분기 GDP 4.3%로 12월 기준금리 인상(Rate Hike)이 사실상 기정사실이 됐지만, 금요일 AI·메모리주 반등으로 S&P500은 2025년 4월 이후 최대 주간 상승률을 기록했습니다. 국내는 한은의 기준금리 3.25% 인상 직후에도 증권시장안정펀드(증안펀드) 기대와 외국인 순매수로 코스피 4%·코스닥 8% 급등, 원화도 강세였습니다. 이번 주는 OPEC+ 2027 쿼터, 증안펀드 가동 여부, 미국 11월 고용지표가 분수령입니다.
+SNAP:
+S&P500|7,297.49|+1.60%|11/27 · [AP](https://www.yakimaherald.com/news/nation_and_world/business/how-major-us-stock-indexes-fared-friday-11-27-2026/article_4ad4d97d-b938-5a61-8074-29a771900989.html)
+나스닥|24,129.50|+2.31%|11/27 · [Business Upturn](https://businessupturn.com/usa/money/us-markets/us-stocks-rally-to-close-out-the-week-as-nasdaq-leads-friday-surge/)
+다우|50,774.94|+1.18%|11/27 · AP
+코스피|4,915.68|+4.34%|11/27 · [블록미디어](https://www.blockmedia.co.kr/archives/1171445)
+코스닥|708.99|+8.13%|11/27 · 블록미디어
+미 국채 2년|약 4.70%|+6bp|11/27 장중 · [CNBC](https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html)
+미 국채 10년|약 4.93%|+8bp|11/27 장중 · CNBC
+국고채 3년|3.685%|+6.3bp|11/27 · [CBC뉴스](https://www.cbci.co.kr/news/articleView.html?idxno=631438)
+국고채 10년|3.832%|+4.2bp|11/27 · [SBS Biz](https://supple.kr/news/cmwypo46agfuwkwp8pkh3umrw)
+원/달러|1,337.9원|-4.8원|11/27 · [이투데이](https://m.news.nate.com/view/20261127n21838)
+달러인덱스|104.04|+0.36%|11/27 · [Dispersion Brief](https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026)
+WTI|$83.33|-0.42%|11/27 · [See News](https://see.news/oil-prices-fall-1-as-brent-futures-slip-below-96)
+브렌트|$95.44|-1.17%|11/27 · See News
+금(현물)|약 $3,672|+2.95%|11/27 · [Economies.com](https://www.economies.com/markets/europe-news/gold-jumps-nearly-3-as-silver-surges-on-renewed-buying-activity-50876)
+비트코인|약 $59,845|-1.1%|11/27 · [The Weekend Spread](https://theweekendspread.substack.com/p/the-close-friday-november-27-2026)
+회사채·크레딧 스프레드|확인 불가|-|당일 수치 미확인
+
+## 1) 거시경제
+### ① 美 10월 PCE 3.8%·근원 3.3%…12월 FOMC 금리 인상 사실상 확정
+개인소비지출 물가지수(PCE)가 전년 대비 3.8%, 근원(Core) PCE는 3.3%로 예상을 웃돌았고, 3분기 GDP 잠정치도 연율 4.3%로 상향됐습니다. CME FedWatch 기준 12월 8~9일 FOMC에서 0.25%p 인상 확률은 약 98%, 1월 추가 인상 확률도 60% 안팎입니다.
+WHY: 연방기금금리가 4.00~4.25%로 오를 가능성이 높아 장기 성장주 밸류에이션 부담이 커집니다. 다음 주 고용지표가 '1월 인상' 여부를 가를 변수입니다.
+SRC: [CNBC](https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html) · [BigGo Finance](https://finance.biggo.com/news/6f4a0f25-837b-44e8-8797-f0863cf16d2b)
+### ② 한국은행, 기준금리 3.25%로 인상…성장률 전망 대폭 상향·'매파적 점도표'
+한은은 26일 기준금리(Policy Rate)를 3.00%에서 3.25%로 올리고, 올해 성장률 전망을 3.3%→3.9%, 내년을 2.9%→4.1%로 높였습니다. 점도표(Dot Plot)에서 21개 점 중 15개가 3.50~3.75%에 찍혀 추가 인상 가능성을 시사했습니다.
+WHY: 한미 금리차 축소는 원화 강세 요인이며, 국고채 3년-10년 금리차가 2025년 3월 이후 최소(16.8bp)로 좁아지는 등 은행 NIM·채권 전략에 영향을 줍니다.
+SRC: [베타뉴스](https://www.betanews.net/article/view/beta202611260142)
+### ③ 중국 10월 공업이익 20.1%↑…AI 전자 '독주', 소비업종은 부진
+중국 10월 공업기업 이익이 전년 대비 20.1% 늘어 5월 이후 가장 빨랐습니다. 컴퓨터·통신·전자 업종 이익은 10개월간 약 2배, 하이테크 제조업은 50.9% 늘어난 반면 가구 업종은 52% 넘게 줄었습니다.
+WHY: 중국 경기가 'AI 공급망 호황 vs 내수 부진'의 투 스피드 구조임을 확인 — 아시아 반도체 밸류체인에는 우호적, 소비재 수출에는 제한적입니다.
+SRC: [CNBC](https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html) · [Reuters](https://wncy.com/2026/11/26/chinas-industrial-firms-post-faster-profit-growth-as-recovery-remains-uneven/)
+### ④ 중동 공급 차질 vs 공급과잉 전망…OPEC+, 29일 2027년 쿼터 결정
+호르무즈 해협 유조선 공격과 사우디 정유시설 공격이 이어지며 브렌트유는 주간으로 3%대 상승했습니다. 다만 11월 전체로는 공급과잉 전망에 약 20% 하락한 상태로, 11/29 OPEC+ 장관회의에서 2027년 생산 쿼터(Production Quota)가 결정될 예정입니다.
+WHY: 유가는 한미 헤드라인 물가와 금리 경로에 직결되며, 정유·항공·해운 업종 실적의 핵심 변수입니다.
+SRC: [CNBC](https://www.cnbc.com/amp/2026/11/27/brent-oil-wti-hormuz-middle-east.html) · [See News](https://see.news/oil-prices-fall-1-as-brent-futures-slip-below-96)
+
+## 2) 금융시장
+### ① 美 증시 블랙프라이데이 급반등…S&P500 주간 +5.6%, 2025년 4월 이후 최대
+단축장에서 S&P500 +1.60%, 나스닥 +2.31%, 다우 +1.18%로 11개 업종이 모두 올랐습니다. 다만 S&P500·나스닥은 2008년 이후 최악의 11월 흐름입니다.
+WHY: 과매도 되돌림 성격이 강하고 VIX가 24선(24.57)에 머물러, 고용지표·FOMC를 앞두고 변동성이 이어질 수 있습니다.
+SRC: AP · [Reuters(Star-Advertiser)](https://www.staradvertiser.com/2026/11/27/breaking-news/wall-street-rallies-as-battered-ai-stocks-rebound/) · [Capp Notes](https://cappnotes.substack.com/p/closing-look-friday-november-27-2026)
+### ② 코스피 4.34%·코스닥 8.13% 폭등…증안펀드 기대에 외국인 1.1조 순매수
+코스닥엔 매수 사이드카(Sidecar)가 발동됐습니다. 외국인 1조1,256억원·기관 2,388억원 순매수, 개인 1조7,746억원 순매도였고, 금융위원회가 29일 증안펀드 투자관리위원회, 30일 5대 금융지주 긴급점검회의를 연다는 소식에 증권주가 10%대 급등했습니다. 증안펀드가 실제 집행되면 2008년 이후 18년 만입니다.
+WHY: 정책 개입 기대가 하방을 지지하지만 가동 기준·시점은 아직 미정 — 30일 회의 결과가 단기 방향성의 핵심 변수입니다.
+SRC: 블록미디어 · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425397) · [이투데이](https://www.etoday.co.kr/news/view/2653521)
+### ③ 한미 국채금리 동반 상승…국고채는 베어 플래트닝
+미 10년물은 약 4.93%(+8bp), 2년물은 약 4.70%(+6bp)로 올랐습니다. 국고채는 3년물 3.685%, 10년물 3.832%로 중단기물 중심으로 오르고 30·50년물은 하락해 베어 플래트닝(Bear Flattening)이 나타났습니다.
+WHY: 한미 모두 인상 사이클이 이어져 단기금리 상방 압력이 크며, 장단기 금리차 축소는 듀레이션 전략과 은행 수익성에 부담입니다.
+SRC: CNBC · CBC뉴스 · SBS Biz
+### ④ 원/달러 1,337.9원, 일주일 만에 1,340원 하회…금은 15개월 저점서 반등
+월말 수출업체 네고 물량과 외국인 주식 매수 자금이 배당금 역송금 수요를 압도했습니다. 금은 수요일 15개월 저점(약 3,430달러대) 이후 3% 가까이 반등해 3,670달러대를 회복했습니다.
+WHY: 원화 강세는 수입물가 안정 요인이지만 수출기업 환산이익에는 역풍이며, 금 반등은 숏커버(Short Covering) 성격이 강합니다.
+SRC: 이투데이 · Economies.com · [Archyde](https://www.archyde.com/gold-surges-40-in-20-minutes-tops-3600-in-thin-post-thanksgiving-trade/)
+
+## 3) 기업·산업
+### ① [AI·반도체] 엔비디아 블랙웰, 수출통제 품목인데 상하이 데이터센터서 발견(블룸버그)
+블룸버그는 중국 대출 담보 서류를 통해 GB300 NVL72 랙 등 블랙웰 장비가 상하이 데이터센터에 설치된 정황을 확인했다고 보도했습니다. 연관 업체 메가스피드는 미국 우려거래자 목록(Entity List)에 올랐지만, 블룸버그는 직접 우회 증거는 찾지 못했다고 밝혔습니다. 젠슨 황은 12/3 상원 청문회에 출석합니다.
+WHY: 수출통제 강화 시 엔비디아의 중국·동남아 매출과 서버 공급망 리스크가 커지며, 엔비디아 주가는 10월 고점 대비 약 40% 낮습니다.
+SRC: [ROIC.ai](https://www.roic.ai/news/nvidia-blackwell-chips-surface-at-shanghai-site-tied-to-megaspeed-11-27-2026) · [IBTimes](https://www.ibtimes.co.uk/nvidia-blackwell-servers-shanghai-megaspeed-links-1835285)
+### ② [AI·반도체] 메모리주 일제히 급등…샌디스크 16%·마이크론 7.6%, 삼성·하이닉스 4~5%↑
+반도체 ETF(SOXX)가 4.7% 올랐고, 마이크론은 2027년 공급 부족 전망과 테이크오어페이(Take-or-Pay) 장기계약이 재조명됐습니다. 국내에선 삼성전자 17만9,100원(+4.55%), SK하이닉스 111만원(+5.41%)으로 외국인 순매수 1·2위였습니다.
+WHY: 장기공급계약이 메모리 업황의 경기순환성(Cyclicality)을 줄인다는 논리가 밸류에이션 재평가의 핵심 쟁점입니다.
+SRC: Dispersion Brief · [24/7 Wall St.](https://247wallst.com/investing/2026/11/19/microns-ceo-says-2027-and-2028-will-be-even-tighter-than-this-year/) · [파이낸셜뉴스](https://www.fnnews.com/news/202611271547083334)
+### ③ [AI] 앤트로픽, 상장 1주 만에 공모가(83달러) 하회 후 반등
+Claude 개발사 앤트로픽은 공모가 83달러로 사상 최대 규모의 IPO를 마치고 11/19 111.50달러에 거래를 시작했지만, 11/24 81.91달러로 공모가를 밑돌았습니다. 금요일엔 AI주 반등과 함께 공모가 위로 다시 올라섰습니다.
+WHY: 초대형 AI 기업의 상장 후 주가는 향후 대형 AI IPO 가격 결정과 비상장 AI 기업 밸류에이션의 기준점이 됩니다.
+SRC: [CNBC](https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html) · [Forbes](https://www.forbes.com/sites/siladityaray/2026/11/27/stock-futures-surge-as-battered-ai-shares-rebound-ahead-of-shorterned-friday-trading/)
+### ④ [금융] EU, 도이체뵈르제의 올펀즈 53억유로 인수 '무조건 승인'
+EU 집행위원회가 도이체뵈르제의 펀드 유통 플랫폼 올펀즈 인수를 1단계 심사에서 조건 없이 승인했습니다.
+WHY: 거래소가 펀드 유통까지 수직 통합하는 흐름으로, 거래소 수익모델이 데이터·플랫폼 수수료 중심으로 이동하고 있음을 보여줍니다.
+SRC: [Global Competition Review](https://globalcompetitionreview.com/article/all-clear-the-briefing-27-november-2026)
+### ⑤ [자동차·로봇] 테슬라, 獨 정밀기계업체 EMAG 인수 추진…옵티머스 구동계 내재화
+독일 연방카르텔청의 심사 목록에 테슬라의 EMAG 자산 인수 건이 올라왔습니다. EMAG은 휴머노이드 로봇 구동계 생산용 정밀 장비 전문 업체로, 테슬라 주가는 5% 올랐습니다.
+WHY: 로봇 사업 수직계열화 신호로, 감속기·액추에이터 등 로봇 부품 밸류체인 수요 기대를 키웁니다.
+SRC: [MarketScreener(Reuters)](https://www.marketscreener.com/news/deals-of-the-day-mergers-and-acquisitions-ce7851d9dc88f627) · [Teslarati](https://teslarati.com/tesla-rolling-out-biggest-battery-upgrade-software-update)
+### ⑥ [방산] 탈레스, 레이저 기업 뤼미베르드 경영권 인수 독점협상…K-방산은 수주잔고 감소
+프랑스 탈레스가 뤼미베르드(Lumibird) 지배지분 인수 독점 협상에 들어갔으며 거래 규모는 약 4억8,300만달러입니다. 반면 국내 방산 4사의 3분기 말 수주잔고는 95조3,483억원으로 5.9% 줄었습니다.
+WHY: 국내 방산주는 '대형 수출 계약 재개'가 재평가의 조건입니다.
+SRC: MarketScreener · [대한경제](https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611241440450640401)
+
+## 🗓 이번 주 체크할 일정
+- 11/29(일) OPEC+ 장관회의(2027 쿼터) / 금융위 증안펀드 투자관리위원회 — 이투데이
+- 11/30(월) 금융위 시장안정 긴급점검회의 · 한국 10월 산업활동동향 · 중국 11월 PMI — [SBS Biz](https://biz.sbs.co.kr/article/20000349299)
+- 12/1(화) 한국 11월 수출 · 미국 11월 ISM 제조업 — SBS Biz, CNBC
+- 12/2(수) 한국 11월 소비자물가 — SBS Biz
+- 12/3(목) 젠슨 황 美 의회 수출통제 청문회 — IBTimes
+- 12/4(금) 미국 11월 고용보고서 (FOMC 전 마지막 핵심 지표) — CNBC

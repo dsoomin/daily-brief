@@ -1,0 +1,93 @@
+TITLE: Daily Brief · 2026년 11월 30일 (월)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 11/27(금) 국내·미국 마감 및 주말(11/28~30 오전) 뉴스
+SUM: 한국은행이 기준금리를 3.25%로 올렸고 미 연준도 12월 인상이 거의 확실시되는 '동반 긴축' 국면입니다. 지난주 AI·반도체 급락 이후 미국·한국 증시는 금요일 강하게 반등했지만 11월 전체로는 큰 폭의 손실이 남았습니다. 딜 시장에서는 스위스 클라리언트의 47억 달러 애슐랜드 인수가 나온 반면, 국내 공모주 시장은 청약 미달·상장 철회가 이어지는 '연말 한파'입니다.
+SNAP:
+S&P 500|7,297.49|+1.60%|11/27 · [STL.News](https://www.stl.news/us-stock-market-today-november-27-2026/)
+나스닥 종합|24,129.50|+2.31%|11/27 · [The Close](https://theweekendspread.substack.com/p/the-close-friday-november-27-2026)
+다우|50,774.94|+1.18%|11/27 · [Company Chronicle](https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026)
+코스피|4,915.68|+4.34%|11/27 · [아시아경제](https://view.asiae.co.kr/article/2026112715322226481)
+코스닥|708.99|+8.13%|11/27 · [뉴스핌](https://www.newspim.com/news/view/20261127001148)
+미 국채 2년|4.72%|+5.8bp|11/27 · [Trading Economics](https://tradingeconomics.com/united-states/government-bond-yield)
+미 국채 10년|4.94%|+6.7bp|11/27 · Trading Economics
+국고채 3년|3.685%|+6.3bp|11/27 · [이투데이](https://www.etoday.co.kr/news/view/2654093)
+국고채 10년|3.832%|+4.2bp|11/27 · 이투데이
+원/달러|1,337.9원|-4.8원|11/27 15:30 · [서울경제](https://m.sedaily.com/article/20119963)
+달러인덱스(DXY)|104.01|주간 +0.2%|11/27 · [Yahoo Finance](https://finance.yahoo.com/markets/currencies/articles/weekly-spread-shaped-us-treasury-235226152.html)
+브렌트유|$95.44|-1.2%|11/27 · [FinanceFeeds](https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/)
+WTI|$83.08|확인 불가|11/27 · [EnergyNow](https://energynow.com/2026/11/oil-prices-fall-friday-as-markets-await-opec-decision-brent-posts-first-weekly-gain-in-november-wti-extends-losing-streak/)
+금(현물)|약 $3,650|약 +2%|11/27 · [Kitco](https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm)
+비트코인|약 $60,200|+1.6%|11/29 · [CoinGlass](https://www.coinglass.com/currencies/BTC/historical-data/2026)
+외국인 코스피 수급|+1조1,298억원|순매수|11/27 · [서울경제](https://m.sedaily.com/article/20119963)
+
+NOTE: ※ 위 수치는 11/27(금) 마감 기준(비트코인만 11/29).
+## 1) 거시경제
+### ① 한국은행, 기준금리 3.25%로 인상…올해 세 번째, 추가 인상 시사
+금융통화위원회가 11/26 기준금리(Policy Rate)를 3.00%에서 3.25%로 0.25%p 올렸습니다(5대 2, 2명 동결 소수의견). 올해·내년 성장률 전망을 3.9%·4.1%로 대폭 높였고, 점도표(Dot Plot)는 21개 점 중 15개가 현 수준보다 높은 곳(3.50% 8개, 3.75% 7개)에 찍혔습니다.
+WHY: 반도체 호황발 고성장·물가 압력으로 긴축 사이클이 이어진다는 신호 — 대출금리, 은행 순이자마진(NIM), 성장주 밸류에이션에 동시에 영향.
+SRC: [뉴스1](https://www.news1.kr/economy/trend/6366779) · [경제타임스](https://www.ket.kr/news/article.html?no=42370)
+### ② 미 연준, 12/9 '연속 인상' 거의 확실시…이번 주 고용지표가 마지막 관문
+10월 개인소비지출 물가(PCE)가 전년 대비 3.8%, 근원 PCE가 3.3%로 가속하면서 시장은 12/8~9 FOMC에서 25bp 인상(3.75~4.00% → 4.00~4.25%) 확률을 약 95% 이상으로 반영하고 있습니다. 1월 추가 인상 가능성도 일부 가격에 들어가 있습니다.
+WHY: 높은 할인율(Discount Rate)은 장기 성장주 가치를 직접 깎고, 딜 시장에서는 인수금융 비용을 끌어올림.
+SRC: [Kitco](https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm) · [CNBC](https://www.cnbc.com/amp/2026/11/27/treasury-yields-bonds-fed.html)
+### ③ 미 USTR, 한국에 '과잉생산 관세' 최대 15% 제안…불충분 시 25% 경고
+미 무역대표부(USTR)가 11/25 14개 경제권에 대한 과잉생산(Overcapacity) 판정을 내놓으며 한국 제품에 최대 15% 관세를 제안했습니다. 자동차·반도체·석유화학을 구조적 과잉 업종으로 지목했고, 협의나 대미 투자 이행이 미흡하면 최대 25%까지 올릴 수 있다고 경고했습니다.
+WHY: 한국 수출 주력 3개 업종의 마진·투자계획에 불확실성 — 지난주 코스피 급락의 배경 중 하나.
+SRC: [Seoul Economic Daily](https://en.sedaily.com/world/2026/11/26/us-sets-15-percent-tariff-on-korea-warns-of-25-percent-if) · [Korea JoongAng Daily](https://www.koreajoongangdaily.com/business/us-takes-aim-at-koreas-chip-expansion-threatens-tariffs-of-up-to-25/12991786)
+### ④ OPEC+, 2027년 산유 쿼터 결정 6월로 연기…1분기 생산 동결
+OPEC+는 11/29 회의에서 2027년 생산 쿼터를 확정하지 못하고, 회원국 생산능력 평가를 3월까지 마친 뒤 2027년 6월 회의(또는 그 이전)에 결정하기로 했습니다. 현재 목표치는 1분기까지 유지됩니다.
+WHY: 공급 정책 공백 속 중동 리스크가 유가를 좌우 — 정유·해운·항공 업종 수익성 변수.
+SRC: [AP/ABC News](https://abcnews.com/Business/wireStory/major-opec-members-end-meeting-disclosing-2027-production-138518175) · [CNBC](https://www.cnbc.com/amp/2026/11/27/brent-oil-wti-hormuz-middle-east.html)
+
+## 2) 금융시장
+### ① 미 증시, AI·반도체 반등에 주간 +5.6%…그래도 11월은 -3.7%
+반일장(11/27)에서 S&P500 11개 업종이 모두 올랐고, 필라델피아 반도체지수(SOX)가 4.7% 뛰는 등 AI·메모리주가 반등을 이끌었습니다. 다만 S&P500은 10월 말 대비 3.7%, 나스닥은 5.1% 낮아 두 달 연속 월간 손실이 유력합니다.
+WHY: '바닥 확인'인지 '기술적 반등'인지는 이번 주 고용지표·FOMC 기대에 달림.
+SRC: [Company Chronicle](https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026) · [VLSI](https://www.vlsi.kr/ko/daily-silicon-2026-11-28-ko/)
+### ② 코스피 4.34%·코스닥 8.13% 급반등…외국인 1.1조 순매수
+금요일 코스피는 4,915.68로 4,900선을 회복했고, 코스닥은 매수 사이드카(Sidecar)가 발동될 만큼 급등했습니다. 증안펀드 가동 기대, 미국 선물 강세가 투자심리를 되살렸습니다.
+WHY: 매수·매도 사이드카가 번갈아 나올 정도의 변동성 — 이번 주 NH투자증권 예상 밴드는 4,300~5,100.
+SRC: [뉴스핌](https://www.newspim.com/news/view/20261127001148) · [세계일보](https://www.segye.com/newsView/20261129508902) · [디지털타임스](https://www.dt.co.kr/article/12097893)
+### ③ 채권: 미·한 모두 '베어 플래트닝'…장단기 금리차 연중 최저권
+미국 10년-2년 장단기 금리차(Term Spread)가 0.22%p로 2월 이후 최저로 좁혀졌고, 국내도 국고 3년물이 3.685%로 올라 10년-3년 스프레드가 14.7bp로 1년 9개월 만의 최저를 기록했습니다.
+WHY: 단기물 금리 급등(Bear Flattening)은 추가 긴축 기대의 반영 — 은행 조달비용·채권평가손익, 회사채 발행 금리에 영향.
+SRC: [Stocktwits via TradingView](https://www.tradingview.com/news/stocktwits:40cb5a01f094b:0-the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week/) · [이투데이](https://www.etoday.co.kr/news/view/2654093)
+
+## 3) 국제 산업·기업
+### ① [화학·M&A] 스위스 클라리언트, 美 애슐랜드 47억 달러에 인수…CD&R이 지분 30% 투자
+특수화학 기업 클라리언트(Clariant)가 미국 동종업체 애슐랜드(Ashland)를 부채 포함 47억 달러, 전액 현금으로 인수하기로 30일 합의했습니다. 독점 우려를 줄이기 위해 자사 흡착제(Adsorbents) 사업은 미네랄스테크놀로지스에 매각합니다. 양사 이사회는 만장일치로 승인했습니다.
+WHY: 사모펀드(PEF)가 전략적 인수자(Strategic Buyer)의 '자본 파트너'로 붙는 구조 — 고금리기에 대형 딜을 성사시키는 대표적 방식.
+DEAL: 주당 74달러 · 거래가치 47억 달러(부채 포함) = 최근 12개월 핵심이익의 12.1배, 시너지 반영 시 8.4배 · 조달: CD&R 신주 투자 14억~15억 스위스프랑(지분 30%) + JP모건·모건스탠리·UBS 차입 약정 · 인수 후 순차입금/핵심이익 약 3.2배(시너지 반영 2.8배) · 인수 프리미엄: 확인 불가
+SRC: [Investing.com](https://kr.investing.com/news/stock-market-news/article-2192613) · [Mergermarket(10월 입찰 보도)](https://ionanalytics.com/insights/mergermarket/activistmonitor/ashland-collects-initial-bids/)
+### ② [AI·반도체] 복귀한 젠슨 황, 이번 주 미 의회 증언대에…AI칩 대중 우회수출 의혹
+사임 11일 만인 11/23 엔비디아 CEO로 복귀한 젠슨 황이 12/1 하원 비공개 합동회의, 12/3 상원 공개 청문회에 출석합니다. 중국으로의 AI 칩 우회 수출과 국가안보 문제가 쟁점입니다.
+WHY: 청문회 결과가 대중 수출통제 강도와 엔비디아 리더십 리스크를 좌우 — HBM 공급사(삼성·SK하이닉스) 주가와 직결.
+SRC: [파이낸셜뉴스](https://www.fnnews.com/news/202611291339325950) · [이투데이](https://www.etoday.co.kr/news/view/2651908)
+NOTE: ※ 주말이라 새로 나온 해외 기업 뉴스가 적어 이번 섹션은 2개 항목만 담았습니다.
+
+## 4) 국내 산업·기업
+### ① [금융] 5대 금융, 증안펀드 출자 최대 2조씩 증액 검토…오늘 금융위 긴급회의
+KB·신한·하나·우리·NH농협이 증권시장안정펀드(Market Stabilization Fund) 약정액을 그룹별 최대 2조원으로 늘리는 방안을 검토 중이며, 성사되면 기존 10조7,600억원에서 20조원 안팎으로 커질 수 있습니다. 실제 주식 매입 시 2008년 이후 18년 만입니다.
+WHY: 증시 하단 지지 vs 은행 자본비율·주주환원 여력 감소의 트레이드오프 — 은행주 밸류에이션 변수.
+SRC: [파이낸셜뉴스](https://www.fnnews.com/news/202611290816059715) · [EBN](https://www.ebn.co.kr/news/articleView.html?idxno=1733354)
+### ② [IPO] 연말 공모주 '한파'…청약 미달·상장 철회 속 이번 주 8개사 수요예측
+5G 특화망 기업 유캐스트가 오늘 코스닥에 상장합니다. 공모가는 희망밴드(1만9천~2만3천원) 하단인 1만9천원으로 정해졌고 일반청약은 미달이었습니다. 에이엔에이치스트럭쳐는 수요예측을 마치고도 상장을 철회했고, 씨아이에스케미칼·태석광학은 일정을 미뤘습니다. 이번 주엔 인터엑스·다비오·데스틴파워·KTE 등 8개사가 기관 수요예측을 진행합니다.
+WHY: 공모가 '밴드 하단 확정·철회'가 늘면 IPO 주관 수수료와 비상장 기업 밸류에이션(Pre-IPO 가격)이 함께 낮아짐.
+DEAL: 이번 주 최대 규모 KTE(선박 파워제어) 공모 535억~648억원, 밴드 1만9천~2만3천원, 수요예측 12/2~8 · 데스틴파워(전력변환) 176억~242억원 · 다비오 밴드 1만2,300~1만6,600원, 주관 대신증권 · 상장 철회는 지난주 아델에 이어 두 번째
+SRC: [딜사이트](https://dealsite.co.kr/articles/173640) · [파이낸셜뉴스](https://www.fnnews.com/news/202611281001389053) · [아시아경제](https://view.asiae.co.kr/article/2026112811094112297)
+### ③ [PEF·M&A] 이음PE, 5천억 규모 디앤티 인수 오늘 종결…프리미어는 한국펀드파트너스 인수
+이음프라이빗에쿼티(PE)가 의료용 디스플레이 제조사 디앤티 인수를 30일 마무리합니다. 매도자는 하일랜드에쿼티파트너스로, 11/5 주식매매계약(SPA)을 맺었습니다. 지난주엔 프리미어파트너스가 펀드 사무관리회사 한국펀드파트너스를 몸값 6,600억원에 인수하는 본계약을 맺었고, 이번 주엔 JTBC 인수의향서(LOI) 마감(12/4)도 있습니다.
+WHY: 증시가 흔들려도 PEF 간 세컨더리(Secondary) 거래·인수금융이 계속 돌고 있다는 신호.
+DEAL: 디앤티 — 약 5,000억원, 2호 블라인드펀드+프로젝트펀드+인수금융으로 조달 · 공동투자자 동아에스티는 지분 7.97%를 약 399억원에 매각(단순 역산 시 지분 100% 약 5,000억원과 일치) · 한국펀드파트너스 — 몸값 6,600억원, 기존 최대주주 PTA PE가 약 1,000억원 재출자해 약 20%로 2대 주주 유지(롤오버, Rollover)
+SRC: [딜사이트](https://dealsite.co.kr/articles/173725) · [네이트(한국경제)](https://m.news.nate.com/view/20261125n31123)
+### ④ [AI·반도체] 삼성전자·SK하이닉스, 선행 PER 3배 안팎…'메모리 피크아웃' 논쟁 격화
+두 회사의 12개월 선행 주가수익비율(PER)이 각각 3.0배, 2.8배까지 낮아졌습니다. 삼성증권은 현 주가가 내년 메모리 가격 36~46% 하락을 이미 반영했고 2027년 예상 주가순자산비율(PBR) 약 1배로 '바닥권'이라고 본 반면, 일부에서는 더 깊은 하락을 경고합니다.
+WHY: 극단적 저PER은 '이익 추정치가 틀릴 것'이라는 시장의 베팅.
+DEAL: 사이클 산업은 이익 정점에서 PER이 가장 낮아 보이는 '밸류 트랩'이 생기기 쉬움 → 증권가가 PER 대신 PBR·정상화 이익(Normalized Earnings)을 기준으로 바닥을 판단하는 이유
+SRC: [한국경제](https://www.hankyung.com/article/2026112972821) · [이투데이](https://www.etoday.co.kr/news/view/2651416)
+
+## 🗓 이번 주 체크할 일정
+- 11/30(월) 금융위·5대 금융지주 긴급점검회의(증안펀드 증액) / 중국 11월 PMI / 유캐스트 코스닥 상장 — [디지털타임스](https://www.dt.co.kr/article/12097893), [딜사이트](https://dealsite.co.kr/articles/173640)
+- 12/1(화) 한국 11월 수출입 / 미국 ISM 제조업 / 젠슨 황 하원 출석 / 엔키화이트햇 청약(~12/2) — [파이낸셜뉴스](https://www.fnnews.com/news/202611291339325950)
+- 12/3(목) 젠슨 황 상원 공개 청문회
+- 12/4(금) 미국 11월 비농업 고용(Nonfarm Payrolls) / JTBC LOI 마감 — [네이트(한국경제)](https://m.news.nate.com/view/20261128n09550)
+- 12/8~9 FOMC(25bp 인상 유력), 12/10 미국 11월 CPI — [Bitrue](https://www.bitrue.com/blog/fed-rate-hike-december-2026)
