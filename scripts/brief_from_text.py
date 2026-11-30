@@ -26,7 +26,7 @@ h1{font-size:19px;margin:6px 0 4px} h2{font-size:16px;border-bottom:2px solid #2
 table{border-collapse:collapse;width:100%;font-size:13px} th{background:#2f5d8a;color:#fff;padding:6px;text-align:left}
 td{padding:6px;border-bottom:1px solid #e5e7eb} td.n{text-align:right;white-space:nowrap} td.s{font-size:11px}
 .up{color:#c0392b}.dn{color:#1d6fb8} .why{color:#2f5d8a;font-weight:600} .src{font-size:12px;color:#4b5563}
-a{color:#2f5d8a} .deal{display:block;margin-top:6px;background:#fff8e6;border-left:3px solid #d4a017;padding:6px 10px;font-size:12px;color:#5b4a1a} .deal ul{margin:4px 0 0;padding-left:18px} .deal li{margin:2px 0} .note{font-size:11px;color:#6b7280} footer{font-size:11px;color:#9ca3af;margin-top:28px;border-top:1px solid #e5e7eb;padding-top:8px}"""
+a{color:#2f5d8a} .item{margin:14px 0} .deal{display:block;margin:6px 0 4px;background:#fff8e6;border-left:3px solid #d4a017;padding:6px 10px;font-size:12px;color:#5b4a1a} .deal ul{margin:4px 0 0;padding-left:18px;font-size:12px} .deal li{margin:1px 0;line-height:1.55} .note{font-size:11px;color:#6b7280} footer{font-size:11px;color:#9ca3af;margin-top:28px;border-top:1px solid #e5e7eb;padding-top:8px}"""
 
 LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 
@@ -57,15 +57,15 @@ def convert(src):
         nonlocal item
         if item:
             h, body, why, srcl, deal = item
-            s = f"<p><b>{inline(h)}</b><br>\n{inline(' '.join(body))}"
+            s = f"<div class=\"item\"><b>{inline(h)}</b><br>\n{inline(' '.join(body))}"
             if why:
                 s += f'<br>\n<span class="why">[🔑 Key Point]</span> {inline(why)}'
             if deal:
                 lis = "".join(f"<li>{inline(x.strip())}</li>" for x in deal.split(" · ") if x.strip())
-                s += f'\n<span class="deal"><b>[💡 Deal Valuation Notes]</b><ul>{lis}</ul></span>'
+                s += f'\n<div class="deal"><b>[💡 Deal &amp; Valuation Notes]</b><ul>{lis}</ul></div>'
             if srcl:
                 s += f'{"" if deal else "<br>"}\n<span class="src">출처: {inline(srcl)}</span>'
-            parts.append(s + "</p>")
+            parts.append(s + "</div>")
         item = None
 
     def close_list():
