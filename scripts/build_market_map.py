@@ -140,7 +140,8 @@ def fetch_naver(market):
                 continue
             ind = _IND.get(code, "")
             rows.append({"name": x.get("stockName", ""), "label": x.get("stockName", ""), "cap": cap,
-                         "chg": chg, "sector": naver_sector(ind), "industry": ind, "code": code})
+                         "chg": chg, "sector": naver_sector(ind), "industry": ind, "code": code,
+                         "td": str(x.get("localTradedAt", ""))[:10]})
         time.sleep(0.25)
     if len(rows) < 200:
         raise RuntimeError(f"Naver returned only {len(rows)} rows")
@@ -223,8 +224,13 @@ def yahoo_quotes(tickers):
             for x in quotes:
                 s = x.get("symbol")
                 if s in want and x.get("marketCap") and x.get("regularMarketChangePercent") is not None:
+                    td = ""
+                    if x.get("regularMarketTime"):
+                        from zoneinfo import ZoneInfo
+                        td = datetime.fromtimestamp(int(x["regularMarketTime"]), ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
                     out[s] = {"cap": float(x["marketCap"]), "chg": float(x["regularMarketChangePercent"]),
-                              "name": x.get("shortName") or s, "sector": x.get("sector")}
+                              "name": x.get("shortName") or s, "sector": x.get("sector"), "td": td,
+                              "live": x.get("marketState") == "REGULAR"}
             if len(quotes) < 250 or want <= set(out):
                 break
             time.sleep(0.5)
@@ -255,8 +261,8 @@ def fetch_us(kind):
     tick = sp500_list() if kind == "sp500" else ndx_list()
     q = yahoo_quotes(tick)
     secs = us_sectors(list(q), {s: v.get("sector") for s, v in q.items()})
-    rows = [{"name": v["name"], "label": s, "cap": v["cap"], "chg": v["chg"], "sector": secs[s]}
-            for s, v in q.items()]
+    rows = [{"name": v["name"], "label": s, "cap": v["cap"], "chg": v["chg"], "sector": secs[s],
+             "td": v.get("td", ""), "live": v.get("live", False)} for s, v in q.items()]
     if len(rows) < 0.9 * len(tick):
         raise RuntimeError(f"Yahoo returned {len(rows)}/{len(tick)} for {kind}")
     return rows
@@ -330,6 +336,27 @@ def text_em(t):
         else:
             w += 0.45
     return max(w, 1.0)
+
+
+WD = "월화수목금토일"
+
+
+def basis(snap, krw):
+    """'11/30(월) 종가 기준' or '장중 HH:MM 기준', from the trade dates carried in the rows."""
+    rows = snap["rows"]
+    tds = [r.get("td") for r in rows if r.get("td")]
+    if not tds:
+        return f"수집 {snap['asof']} KST"
+    td = max(set(tds), key=tds.count)
+    d = datetime.strptime(td, "%Y-%m-%d")
+    day = f"{d.month}/{d.day}({WD[d.weekday()]})"
+    asof = datetime.strptime(snap["asof"], "%Y-%m-%d %H:%M")
+    if krw:
+        live = asof.strftime("%Y-%m-%d") == td and asof.weekday() < 5 and (9, 0) <= (asof.hour, asof.minute) < (15, 40)
+    else:
+        live = sum(1 for r in rows if r.get("live")) > len(rows) / 2
+    where = "" if krw else "미국 "
+    return f"{where}{day} 장중 가격 기준 (수집 {asof:%H:%M} KST)" if live else f"{where}{day} 종가 기준"
 
 
 def pct(v):
@@ -428,7 +455,7 @@ def main():
         shown = f"상위 {top_n}종목 + 기타" if n > top_n else f"전 종목 {n}개"
         sections.append(
             f'<h2>{title}</h2>\n<p class="meta">{shown} · 업종별 묶음 · 상위 10종목 비중 {top10:.1f}% · '
-            f'수집 {snap["asof"]} KST{stale}</p>\n<p class="swipe">↔ 좌우로 밀어서 보기 · 칸을 누르면 종목 페이지로 이동</p>\n'
+            f'<b>{basis(snap, krw)}</b>{stale}</p>\n<p class="swipe">↔ 좌우로 밀어서 보기 · 칸을 누르면 종목 페이지로 이동</p>\n'
             f'<div class="mapwrap"><div class="map">\n{boxes}\n</div></div>\n'
             f'<p class="info">칸에 마우스를 올리면 여기에 정보가 표시되고, 누르면 {"네이버증권" if krw else "야후파이낸스"} 종목 페이지가 새 창으로 열립니다.</p>\n'
             + (f'<p class="foot">{foot}</p>\n' if foot else "") +
@@ -472,7 +499,7 @@ align-items:center;justify-content:center;text-align:center;line-height:1.15;pad
 <p class="note">※ 이 지도는 '시가총액' 기준입니다. 실제 지수 비중은 지수마다 계산법이 달라(유동주식·비중 상한 등) 차이가 날 수 있습니다.
 구성종목은 매 갱신 때마다 새로 받아옵니다(한국: 네이버증권 상장 종목 전체, S&amp;P 500: SPY ETF 일일 보유종목, 나스닥100: Nasdaq.com 공식 목록).
 한국 업종은 네이버증권 업종 분류를 큰 묶음으로 합친 것이고, 미국은 야후파이낸스 섹터(GICS와 유사) 기준입니다.
-매일 오전 6:35·오후 4:20(KST)에 갱신되며, 미국 지도는 직전 미국 거래일 종가, 한국 지도는 갱신 시점(장 마감 후엔 당일 종가) 기준입니다.</p>
+매일 오전 6:35(미국 장 마감 후)·오후 4:40(한국 장 마감 후, KST)에 갱신되며, 각 지도 위에 몇 월 며칠 종가 기준인지 표시합니다.</p>
 <footer>매일 자동 갱신 · 투자 조언이 아닙니다</footer>
 <script>
 document.querySelectorAll('.map').forEach(function(m){{

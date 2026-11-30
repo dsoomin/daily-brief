@@ -3,7 +3,7 @@ name: Update market map
 on:
   schedule:
     - cron: "35 21 * * *"   # 06:35 KST - after US close, before the 07:30 brief
-    - cron: "20 7 * * *"    # 16:20 KST - after Korean close
+    - cron: "40 7 * * *"    # 16:40 KST - after Korean close price is final
   workflow_dispatch:
 
 concurrency:
