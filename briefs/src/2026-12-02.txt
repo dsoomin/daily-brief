@@ -1,0 +1,102 @@
+TITLE: Daily Brief · 2026년 12월 2일 (수)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/1(화) 한국·미국 장 마감 및 12/2 오전(KST)까지 보도
+SUM: 한국의 11월 수출이 반도체 덕분에 1,216억 달러로 월간 사상 최대를 기록했고, 코스피는 4거래일 연속 올라 5,284로 마감했습니다. 미국은 제조업·구인 지표가 예상보다 강하게 나오면서 10년물 국채금리가 다시 5%를 넘었고, 호르무즈 해협 유조선 피격 주장에 유가가 약 5% 뛰었습니다. 딜 시장에서는 유진그룹이 다올투자증권 인수 우선협상대상자로 선정됐고, 해외에서는 콘데나스트 모회사 어드밴스가 린드블라드를 32억 달러에 인수합니다.
+SNAP:
+S&P 500|7,404.20|+0.81%|12/1 · [Vista Partners](https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/)
+나스닥 종합|24,800.05|+1.31%|12/1 · [Vista Partners](https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/)
+다우|50,935.33|+0.22%|12/1 · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/)
+코스피|5,284.58|+1.21%|12/1 · [국제뉴스](https://www.gukjenews.com/news/articleView.html?idxno=3768911)
+코스닥|731.72|-0.66%|12/1 · [국제뉴스](https://www.gukjenews.com/news/articleView.html?idxno=3768911)
+미 국채 2년|약 4.83%|+약 10bp|12/1 장중(10:50 ET) · [Investing.com](https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149)
+미 국채 10년|약 5.05%|+약 10bp|12/1 · [Vista Partners](https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/) · [Trading Economics](https://tradingeconomics.com/united-states/government-bond-yield/news/605965)
+국고채 3년|3.693%|+1.9bp|12/1 · [서플(뉴시스)](https://supple.kr/news/cmx4f2qbnx0qlkwp82w2uhczy)
+국고채 10년|3.860%|+1.9bp|12/1 · [서플(뉴시스)](https://supple.kr/news/cmx4f2qbnx0qlkwp82w2uhczy)
+원/달러|1,326.1원|+1.3원|12/1 15:30 · [머니투데이](https://www.mt.co.kr/economy/2026/12/01/2026120116312837953)
+달러인덱스(DXY)|약 104.7|+0.34%|12/1 뉴욕 오전 · [Investing.com](https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149)
+WTI|$86.45|+4.92%|12/1 장중 · [The National](https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/)
+브렌트|$94.67|+4.68%|12/1 장중 · [The National](https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/)
+금(현물)|$3,635.60|-0.82%|12/1 · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/)
+비트코인|$60,267|+2.8%|12/1 · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/)
+외국인 코스피 순매수|9,200억원 이상|순매수|12/1 · [머니투데이](https://www.mt.co.kr/economy/2026/12/01/2026120116312837953)
+
+NOTE: ※ 미 국채 2년물·달러인덱스·유가는 마감 수치를 확인하지 못해 장중 기준입니다. 10년물은 출처에 따라 4.93~5.05%로 차이가 있어 '약'으로 표기했습니다(전일 대비는 어제 브리프의 4.95% 기준 단순 계산). 원/달러는 주간 종가(15:30) 기준.
+## 1) 거시경제
+### ① [미국] ISM 제조업 55.4·구인건수 774만 '예상 상회'…10년물 금리 다시 5% 돌파
+11월 ISM 제조업 구매관리자지수(PMI)는 55.4로 11개월 연속 확장 국면을 이어갔고, 10월 구인건수(JOLTS)는 약 774만 건으로 2024년 5월 이후 가장 많았습니다. 경기가 고금리를 잘 버티고 있다는 신호에 국채 금리가 뛰었고, 12/9 FOMC에서 0.25%p 인상 확률은 약 92%로 반영됐습니다. 10월 개인소비지출(PCE) 물가는 전년 대비 3.8%였습니다.
+WHY: '경기는 강하고 물가는 높다' — 12월에 이어 1월 추가 인상 가능성까지 열려 있어, 12/4(금) 고용보고서가 분수령.
+SRC: [Vista Partners](https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/) · [Investing.com](https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149) · [Trading Economics](https://tradingeconomics.com/united-states/government-bond-yield/news/605965)
+### ② [한국] 11월 수출 1,216억 달러 '월간 사상 최대'…반도체가 절반 넘어
+산업통상부에 따르면 11월 수출은 1,216억4,000만 달러로 1년 전보다 100.2% 늘어 9월 기록(1,213억 달러)을 넘어섰습니다. 반도체 수출이 629억8,000만 달러(+264.9%)로 전체의 51.8%를 차지했고, 대중국 수출은 처음으로 월 300억 달러를 넘었습니다. 무역수지는 486억 달러 흑자였고, 1~11월 누적 수출은 1조 달러를 돌파했습니다.
+WHY: 성장률을 끌어올리는 동시에 원화 강세(환율 하락) 요인 — 다만 반도체 쏠림이 커 메모리 가격이 꺾이면 충격도 큼. 자동차 수출은 2.8% 감소.
+SRC: [파이낸셜뉴스](https://www.fnnews.com/news/202612010903219420) · [ZDNet Korea](https://zdnet.co.kr/view/?no=20261201113151)
+### ③ [한국] 李 대통령 "물가 안정 위해 금리 조정 불가피"…고금리 피해 최소화 대책 주문
+이재명 대통령은 12/1 국무회의에서 한국은행의 기준금리 인상(3.00%→3.25%)에 대해 성장률 전망이 크게 높아진 상황에서 물가 안정을 위해 불가피했다고 평가했습니다. 동시에 취약차주 금융 부담 완화, 중소기업·소상공인 맞춤 지원 등 고금리 부작용을 줄일 실효성 있는 대책을 주문했고, 오늘(12/2)이 법정 처리 시한인 내년도 예산안의 적기 처리를 국회에 요청했습니다.
+WHY: 정부가 추가 인상을 용인하는 신호로 읽혀 이날 국고채 금리가 일제히 상승 — 한은의 추가 인상 경로에 무게.
+SRC: [파이낸셜뉴스](https://www.fnnews.com/news/202612011039364395) · [서플(뉴시스)](https://supple.kr/news/cmx4f2qbnx0qlkwp82w2uhczy)
+### ④ [중동·원자재] 이란 "호르무즈서 유조선 3척 기뢰 피격" 주장…유가 하루 5% 가까이 급등
+이란 혁명수비대 해군은 호르무즈 해협에서 유조선 3척이 기뢰에 부딪혀 화재가 났다고 주장했고(독립적으로 확인되지 않음), 이란 의회 의장은 자국 수출이 막히면 다른 걸프 국가의 원유 수출도 봉쇄하겠다고 경고했습니다. 예멘 후티 반군의 사우디 에너지시설 공격도 늘고 있습니다. 11월 약 20% 하락했던 유가가 WTI 86달러, 브렌트 94달러대로 반등했습니다.
+WHY: 유가 반등은 물가와 금리 인상 기대를 다시 자극 — 미 10년물 5% 재돌파의 배경 중 하나.
+SRC: [The National](https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/) · [Fortune](https://fortune.com/article/price-of-oil-12-01-2026/)
+
+## 2) 금융시장
+### ① 美 증시, AI주 반등에 12월 첫날 상승…S&P500 +0.81%, 변동성지수 12% 하락
+11월 급락 뒤 반도체·AI 인프라주가 다시 시장을 이끌었습니다. AMD·팔란티어·브로드컴 등이 강했고, AI 서버 수요 기대에 델이 약 7.5%, 내년 1월 주말 거래 도입을 발표한 로빈후드가 6.5% 올랐습니다. 공포지수(VIX)는 19.26으로 12.3% 내렸습니다. 장 마감 후에는 마벨이 시장 예상을 웃도는 가이던스를 냈습니다.
+WHY: 금리 상승에도 주가가 오른 건 '경기가 강하다'는 해석이 우세했기 때문 — 다만 10년물 5%는 고밸류 성장주에 계속 부담.
+SRC: [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/) · [Vista Partners](https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/)
+### ② 코스피 4거래일 연속 상승해 5,284…금융주 강세, 코스닥은 하락
+코스피는 1.21% 올라 4거래일 동안 약 12.5% 반등했습니다. 삼성생명(+4.97%)·SK스퀘어(+4.55%)·KB금융(+3.23%) 등 금융·지주사가 강했고, SK하이닉스(+1.86%)·삼성전자(+0.78%)도 올랐습니다. 반면 코스닥은 알테오젠·에코프로 등 대형주 약세로 0.66% 내렸습니다. 신한투자증권은 증안펀드 효과를 반영해 12월 코스피 예상 범위를 4,600~6,100으로 제시했습니다.
+WHY: 금리 인상기에는 은행·보험사의 이자 마진이 개선된다는 기대가 금융주로 수급을 모으는 구조.
+SRC: [국제뉴스](https://www.gukjenews.com/news/articleView.html?idxno=3768911) · [포이코노미](https://www.foeconomy.co.kr/id/MBAsoDlHlWiRUNR12udS?ckattempt=1) · [금융소비자뉴스](https://www.newsfc.co.kr/news/articleView.html?idxno=82886)
+### ③ 채권·환율: 국고 3년 3.693%로 상승, 원/달러는 4거래일 만에 반등(1,326원)
+증시 강세와 대통령의 금리 발언이 겹치며 국고채 금리가 전 구간에서 올랐습니다. 외국인이 3년·10년 국채선물을 순매수했는데도 금리가 오른 점에서 채권시장이 증시에 민감해졌다는 분석이 나왔습니다. 원/달러 환율은 미국 금리 상승에 따른 달러 강세와 해외주식 투자용 달러 매수로 1.3원 올랐지만, 외국인 주식 순매수와 수출 호조가 상승 폭을 제한했습니다.
+WHY: 연말 기업의 외화 환전(배당·성과급·법인세 납부 자금) 수요가 겹치면 환율 하락 압력이 커질 수 있다는 전망.
+SRC: [서플(뉴시스)](https://supple.kr/news/cmx4f2qbnx0qlkwp82w2uhczy) · [머니투데이](https://www.mt.co.kr/economy/2026/12/01/2026120116312837953)
+
+## 3) 국제 산업·기업
+### ① [여행·M&A] 콘데나스트 모회사 어드밴스, 탐험 크루즈 '린드블라드' 32억 달러에 인수
+보그·뉴요커를 발행하는 콘데나스트의 모회사 어드밴스(Advance)가 미국 탐험 크루즈 업체 린드블라드 익스페디션스를 전액 현금으로 인수해 비상장사로 전환(Take-private)합니다. 창업자 등 주요 주주가 지분 일부를 매각하지 않고 남기는(Rollover) 구조이며, 린드블라드 주가는 24.8% 급등했습니다.
+WHY: 미디어 가문 지주회사가 '경험 소비' 산업에 베팅 — 시장 주가보다 26% 높은 값을 현금으로 치르는 전형적인 경영권 인수.
+DEAL: 주당 41달러 현금 · 인수 프리미엄 26%(11/27 종가 대비) → 비교 기준 주가 약 32.5달러(단순 역산) · 기업가치(EV) 약 32억 달러, 지분가치는 확인 불가 · 인수자금 조달 조건(Financing Contingency) 없음 · 창업자·공동의장(지분 약 19%) 찬성 및 일부 롤오버 · 자문: 매도 측 Allen & Co.·Latham & Watkins / 인수 측 RBC·Paul, Weiss · 종결 2027년 봄 예정
+SRC: [SEC 8-K(Lindblad)](https://www.sec.gov/Archives/edgar/data/0001512499/000110465926132610/tm2630824d1_ex99-1.htm) · [Zacks(MetaTrader)](https://www.metatrader.com/en/news/zacks/5153397-company-news-for-dec-1-2026)
+### ② [PEF·M&A] KKR, 포르투갈 포장재 기업 로고플라스트 경영권 인수…온타리오교원연금 5년 만에 회수
+KKR이 캐나다 온타리오교원연금(OTPP)으로부터 플라스틱 용기 제조사 로고플라스트(Logoplaste)의 최대주주 지위를 넘겨받는 본계약을 체결했습니다. 창업자 측 투자 법인은 지분을 재투자해 남고, OTPP는 투자 5년 만에 회수(Exit)합니다. 거래금액은 공개되지 않았습니다.
+WHY: 국내외 모두 PEF 회수가 어려운 가운데 성사된 'PEF 간(Sponsor-to-Sponsor) 거래' — 창업자 재투자로 인수자 부담을 낮춘 구조.
+DEAL: 거래금액 비공개(확인 불가) · 9월 보도 기준 부채 포함 기업가치 17억 유로 이상 거론(블룸버그 인용) · 연매출 약 10억 유로 → EV/Sales 약 1.7배(보도 수치 기준 단순 역산) · OTPP 2021년 칼라일로부터 매입 당시 부채 포함 약 14억 유로 · EBITDA·멀티플: 확인 불가 · 종결은 규제 승인 조건
+SRC: [UAO Daily Brief](https://www.universalassetowners.com/intelligence/uao-daily-brief-2026-12-01/) · [Pipeline Road](https://pipelineroad.com/news/20260917-kkr-in-exclusive-talks-for-logoplaste-after-apax-exits-aucti)
+### ③ [에너지·LNG] 에니·YPF·XRG, 500억 달러 '아르헨티나 LNG' 최종투자결정
+이탈리아 에니(Eni), 아르헨티나 국영 YPF, UAE 아드녹의 투자회사 XRG가 아르헨티나 바카 무에르타 셰일가스를 액화해 수출하는 프로젝트의 최종투자결정(FID)을 내렸습니다. 1단계로 연 600만 톤짜리 부유식 액화설비(FLNG) 2기를 투입하고, 2030년 첫 생산이 목표입니다.
+WHY: 중동 리스크가 커질수록 '중동 밖' 가스 공급원 확보 경쟁이 치열 — FLNG 발주는 조선업계에도 기회.
+DEAL: 프로젝트 전 기간 투자 500억 달러 이상 · 생산능력 연 1,200만 톤(1,800만 톤 확장 검토) · 지분 YPF 36%·에니 32%·XRG 32% · 2개 전용 법인으로 운영 · 프로젝트 파이낸싱(PF) 구조·대주단: 확인 불가(자금조달 종결 전 FID라는 보도)
+SRC: [Offshore Energy](https://www.offshore-energy.biz/2026/12/01/dollar50-billion-lng-project-in-argentina-cleared-for-take-off-as-eni-ypf-and-xrg-unveil-fid) · [CTOL](https://www.ctol.digital/news/argentina-lng-eni-ypf-xrg-50-billion-fid-financing-vaca-muerta-2030/)
+### ④ [전력·AI인프라] 블룸에너지 18% 급등…"스페이스X 텍사스 데이터센터에 연료전지 공급"
+블룸버그는 스페이스X가 텍사스 데이터센터 전력원으로 블룸에너지의 연료전지 시스템을 쓸 계획이라고 보도했고, 블룸에너지 주가는 18.09% 올랐습니다. 계약 규모는 공개되지 않았습니다. 테슬라는 2.59% 오른 424.46달러로 7월 이후 최고가를 기록했으며, 스페이스X와의 합병 논의 속에 내일(12/3) 주주총회를 엽니다.
+WHY: AI 경쟁의 병목이 칩에서 '전력'으로 옮겨가며 현장 발전(On-site Power) 업체의 가치가 재평가되는 흐름.
+SRC: [Zacks(MetaTrader)](https://www.metatrader.com/en/news/zacks/5153397-company-news-for-dec-1-2026) · [Vista Partners](https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/)
+
+## 4) 국내 산업·기업
+### ① [증권·M&A] 유진그룹, 다올투자증권 인수 우선협상대상자 선정…이병철 회장 9년 만에 손 떼
+다올금융그룹 이병철 회장 측이 유진투자증권을 보유한 유진그룹을 다올투자증권 경영권 매각의 우선협상대상자로 정했습니다. 공개입찰이 아닌 수의계약 방식이며, 이르면 12월 초 주식매매계약(SPA)이 체결될 수 있습니다. 두 증권사 합병은 결정되지 않았습니다.
+WHY: 중소형 증권사 통합 신호탄 — 두 회사를 합치면 자기자본 약 2조원대로 몸집이 커져 IB 경쟁력 확보 가능.
+DEAL: 대상 지분 28.99%(이 회장 28.75%+특수관계인) · 경영권 프리미엄 포함 2,000억원대 거론(확정가·주당가격 확인 불가) → 100% 지분가치 환산 약 6,900억원(단순 역산) · 매각 자문 삼일PwC · 다올 1~9월 영업이익 316억원·순이익 391억원 · 변수: 다올저축은행 FI 지분 매입(약 222억원)과 풋옵션 부채(장부가 약 1,500억원) · 합병 시 합산 자기자본 약 2조700억원
+SRC: [디지털데일리](https://www.ddaily.co.kr/page/view/2026120113521243772)
+### ② [미디어·회사채] '중앙일보 인수' 다우기술, 회사채 1,000억에 6,750억 몰려
+다우기술이 3년 만기 무보증 회사채 1,000억원 수요예측에서 6,750억원의 주문을 받아 희망 금리 범위 하단 쪽에서 물량을 채웠습니다. 다우기술은 12/23 중앙일보의 제3자배정 유상증자에 1,900억원을 넣어 지분 34.36%의 최대주주가 될 예정입니다. 이번 조달 자금은 모바일 쿠폰 결제대금 등 운영자금에 쓰입니다.
+WHY: 일부 주주 반발에도 크레딧 시장은 흥행 — 인수로 줄어드는 현금을 회사채로 메우는 '조달 → 인수' 구조.
+DEAL: 3년 단일물 1,000억원 · 주문 6,750억원(6.75배) · 희망밴드 민평 ±30bp → -13bp에 모집액 채움 · 최대 2,000억원 증액 가능 · 신용등급 A(안정적) · 대표주관 KB증권·한국투자증권 · 중앙일보 신주 3,800만주에 1,900억원 → 지분 34.36% · 9월 말 현금성자산 2,612억원
+SRC: [서울경제](https://m.sedaily.com/article/20121359) · [한국금융신문](https://www.fntimes.com/html/view.php?ud=202611251615285801141825007d_18)
+### ③ [조선] 조선 3사 올해 수주 437억 달러…삼성중공업, 12/1 5,354억원 추가 수주
+HD한국조선해양(221억 달러, 목표 94.9%), 삼성중공업(131억 달러, 94.2%), 한화오션(85억 달러) 등 3사 누적 수주가 약 437억7,000만 달러로 모두 작년보다 늘었습니다. 삼성중공업은 12/1 LNG운반선 1척과 셔틀탱커 2척(약 5,354억원)을 따냈고, 연말 미국·캐나다 부유식 LNG(FLNG) 프로젝트 수주 여부가 목표 달성의 관건입니다.
+WHY: 고부가 선박 중심 수주와 3분기 이익 개선 — 산업연구원은 2027년 조선 수출이 24% 늘 것으로 전망.
+SRC: [이지경제](https://www.ezyeconomy.com/news/articleView.html?idxno=242397)
+### ④ [지주·회사채] SK㈜, 1년 내 갚을 CP·사채 4.1조…연말 공모채 1,500억 발행 추진
+SK㈜가 3년물 1,000억원·5년물 500억원 등 총 1,500억원 공모 회사채를 발행하며, 12/3 수요예측 결과에 따라 최대 3,000억원까지 늘릴 수 있습니다. 11월 말 미상환 기업어음(CP)이 약 2조6,550억원으로, 1년 안에 만기가 오는 CP·사채가 약 4조1,350억원에 이릅니다.
+WHY: 금리 인상기 단기차입 비중이 큰 지주사는 차환(Refinancing) 금리 부담이 커짐 — 연말 우량 회사채 수요 가늠자.
+DEAL: 1,500억원(3년 1,000억·5년 500억), 최대 3,000억원 증액 · 희망금리 개별 민평 ±30bp · 신용등급 AA+(안정적, 3사) · 공동 대표주관 NH투자·키움·SK증권 · 수요예측 12/3, 발행 12/11 · 3분기 누적 단기차입금 약 1조2,000억원 증가
+SRC: [한국금융신문](https://www.fntimes.com/html/view.php?ud=202612012203487637141825007d_18)
+
+## 🗓 이번 주 체크할 일정
+- 12/2(수) 한국 11월 소비자물가(전망 2.7%, 근원물가는 3% 육박 예상) / 내년도 예산안 국회 법정 처리 시한 — [네이트(물가폴)](https://news.nate.com/view/20261130n00904) · [파이낸셜뉴스](https://www.fnnews.com/news/202612011039364395)
+- 12/3(목) 테슬라 주주총회(스페이스X 합병 논의 주목) / 젠슨 황 엔비디아 CEO 미 상원 은행위원회 청문회 / SK㈜ 회사채 수요예측 — [Vista Partners](https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/) · [한국금융신문](https://www.fntimes.com/html/view.php?ud=202612012203487637141825007d_18)
+- 12/4(금) 미국 11월 비농업 고용 — 12월 FOMC 전 마지막 핵심 지표 — [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/)
+- 12/9(수, 미국시간) FOMC 금리 결정 — 0.25%p 인상 확률 약 92% — [Trading Economics](https://tradingeconomics.com/united-states/government-bond-yield/news/605965)
+- 12/11(금) 엔키화이트햇 코스닥 상장(공모가 1만6,500원) — [디지털데일리](https://www.ddaily.co.kr/page/view/2026113016271565160)
