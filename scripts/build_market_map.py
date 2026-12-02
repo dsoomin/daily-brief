@@ -277,16 +277,32 @@ def demo(kind):
              "chg": random.gauss(0, 2), "sector": random.choice(secs)} for i in range(n)]
 
 
+def kr_closed_now():
+    """True when today's Korean closing prices are final and not yet reset (15:40-07:30 KST, or any time on weekends)."""
+    now = datetime.now(KST)
+    if now.weekday() >= 5:
+        return True
+    hm = (now.hour, now.minute)
+    return hm >= (15, 40) or hm < (7, 30)
+
+
 def get(kind, use_demo):
     CACHE.mkdir(parents=True, exist_ok=True)
     f = CACHE / f"{kind}.json"
     if "--cached" in sys.argv and f.exists():
+        return json.loads(f.read_text(encoding="utf-8"))
+    if kind in ("kospi", "kosdaq") and not use_demo and not kr_closed_now() and f.exists():
+        # Korean market is pre-open or trading: keep the last closing snapshot instead of a reset/intraday one
+        print(f"{kind}: Korean market not closed now -> keeping last closing snapshot")
         return json.loads(f.read_text(encoding="utf-8"))
     try:
         if use_demo:
             rows = demo(kind)
         elif kind in ("kospi", "kosdaq"):
             rows = fetch_naver(kind.upper())
+            top = sorted(rows, key=lambda r: -r["cap"])[:100]
+            if sum(1 for r in top if r["chg"] == 0) > 0.8 * len(top):
+                raise RuntimeError("Naver shows pre-open reset (all changes 0%)")
         else:
             rows = fetch_us(kind)
         snap = {"asof": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "rows": rows, "stale": False}
