@@ -1,0 +1,107 @@
+TITLE: Daily Brief · 2026년 12월 3일 (목)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/2(수) 한국·미국 장 마감 및 12/3 오전(KST)까지 보도
+SUM: 버크셔해서웨이를 세계적 기업으로 키운 '투자의 귀재' 워런 버핏이 96세로 별세했습니다. 한국 11월 소비자물가는 2.7%로 둔화했지만 근원물가는 2.9%로 올랐고, 사상 최대인 825조원 규모 내년 예산안이 국회를 통과했습니다. 코스피는 외국인 순매수에 5거래일 연속 올라 5,348로 마감했고, 미국 증시는 기술주가 빠지며 혼조였습니다. 딜 시장에서는 유진투자증권이 다올투자증권 지분 50%를 3,002억원에 사는 계약을 맺었고, 골드필즈는 노던스타 인수 제안 가격을 올렸습니다.
+SNAP:
+S&P 500|7,401.26|-0.04%|12/2 · [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/)
+나스닥 종합|24,689.01|-0.45%|12/2 · [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/)
+다우|51,257.32|+0.63%|12/2 · [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/)
+코스피|5,348.86|+1.22%|12/2 · [이투데이](https://www.etoday.co.kr/news/view/2655942)
+코스닥|732.20|+0.07%|12/2 · [아시아경제](https://view.asiae.co.kr/article/2026120216134211842)
+미 국채 2년|약 4.86%|확인 불가|12/2 장 시작 전(13:00 UTC) · [FinScans](https://finscans.com/news/2026/12/02/us-dollar-rallies-as-2-year-and-10-year-treasury-yields)
+미 국채 10년|5.08%|+2bp|12/2 · [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/)
+국고채 3년|3.739%|+4.6bp|12/2 · [서플(연합뉴스)](https://supple.kr/news/cmx60l2o9mwgtqv7i792hw0hp)
+국고채 10년|3.930%|+7.0bp|12/2 · [서플(연합뉴스)](https://supple.kr/news/cmx60l2o9mwgtqv7i792hw0hp)
+원/달러|1,326.2원|+0.1원|12/2 15:30 · [머니투데이](https://www.mt.co.kr/stock/2026/12/02/2026120216044027735)
+달러인덱스(DXY)|약 104.7|확인 불가|12/2 뉴욕 장중(21개월 최고권) · [The Library(Reuters 인용)](https://thelibraryestate.com/forex-overlap-midday-update-dollar-holds-near-high-as-yen-slides-beyond-161-dec-2-2026/)
+엔/달러|약 161.5엔|엔화 약세|12/2 뉴욕 장중 · [The Library(Reuters 인용)](https://thelibraryestate.com/forex-overlap-midday-update-dollar-holds-near-high-as-yen-slides-beyond-161-dec-2-2026/)
+WTI|$86.99|+0.7%|12/2 정산가 · [Rigzone](https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article)
+브렌트|$95.33|+0.6%|12/2 정산가 · [Rigzone](https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article)
+금|$3,686.20|+1.61%|12/2 · [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/)
+비트코인|$59,129|-1.99%|12/2 · [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/)
+외국인 코스피 순매수|약 9,570억원|4거래일 연속 순매수|12/2 · [머니투데이](https://www.mt.co.kr/stock/2026/12/02/2026120216044027735)
+
+NOTE: ※ 미 국채 2년물·달러인덱스·엔/달러는 마감 수치를 확인하지 못해 장중 기준입니다. 외국인 순매수는 출처별로 9,541억~9,569억원으로 달라 '약'으로 표기했습니다. 원/달러는 주간 종가(15:30) 기준.
+## 1) 거시경제
+### ① [미국] 11월 민간고용(ADP) 7.6만 명 '예상 부합'…다음 주 FOMC 0.25%p 인상 확률 약 90%
+미국 민간 고용정보업체 ADP 집계 11월 민간 일자리는 7만6,000명 늘어 시장 예상(7만5,000~8만 명)과 비슷했고, 10월 수치는 8만6,000명에서 6만7,000명으로 하향 조정됐습니다. 선물시장은 12/9 연방공개시장위원회(FOMC)에서 기준금리(Policy Rate) 0.25%p 인상 가능성을 약 90%로 반영했고, 0.5%p 인상에 베팅하는 움직임도 일부 있었습니다. 금요일 발표될 11월 비농업 고용 예상치는 9만3,000명입니다.
+WHY: 고용이 '식지도, 과열되지도 않은' 수준이라 인상 기조를 바꿀 근거는 약함 — 12/4 고용보고서가 0.5%p 여부를 가를 마지막 변수.
+SRC: [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/) · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/)
+### ② [한국] 11월 소비자물가 2.7%로 석 달째 둔화…근원물가는 2.9%로 '역전'
+국가데이터처에 따르면 11월 소비자물가(CPI)는 1년 전보다 2.7% 올라 4월 이후 가장 낮았습니다. 채소(-13.4%) 등 농산물 가격이 떨어진 덕분이지만, 식료품·에너지를 뺀 근원물가(Core Inflation)는 2.9%로 전체 물가보다 높아졌습니다. 석유류는 11.1% 올라 8개월째 두 자릿수 상승이었고, 가공식품(3.2%)·외식(3.0%)·내구재(5.3%)도 오름세가 컸습니다.
+WHY: 겉으로는 둔화지만 '끈적한' 근원물가가 오르고 있어 한국은행의 추가 인상 논리를 뒷받침 — 이날 국고채 금리 상승의 배경.
+SRC: [서플(뉴시스)](https://supple.kr/news/cmx5fv5daln3iqv7i6ndeb9ij) · [헤럴드경제](https://biz.heraldcorp.com/article/10956571) · [대한민국 정책브리핑](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791854&pWise=sub&pWiseSub=C3)
+### ③ [한국] 사상 최대 825조원 내년 예산안 국회 통과…정부안보다 4.1조 늘어
+국회는 12/2 밤 2027년 예산안 825조260억원을 여야 합의로 의결해 2년 연속 법정 시한을 지켰습니다. 올해 본예산보다 13.3% 많고, 국회가 정부안(820.9조원)보다 약 4.1조원을 순증한 것은 2022년 예산 이후 처음입니다. 늘어난 돈은 추가 국채 발행 없이 기금 여유재원으로 충당하고, 국채 발행 감축 규모는 17.5조원으로 오히려 늘렸습니다. 지역화폐(2.55조원), 일자리(+1.1조원) 예산 등이 증액됐습니다.
+WHY: 확장 재정이지만 국채 발행을 줄여 채권 수급 부담은 일부 덜어 — 다만 13%대 지출 증가는 물가에 부담 요인.
+SRC: [스트레이트뉴스](https://www.straightnews.co.kr/news/articleView.html?idxno=316827)
+### ④ [유럽·일본] 유로존 물가 3.7%로 둔화…ECB는 12/17 인상 유력, 엔화는 161엔대로 추락
+유로존 11월 소비자물가 속보치는 3.7%로 예상(3.9%)보다 낮았고 근원물가는 2.4%로 내려왔지만, 여전히 목표(2%)의 두 배 수준이라 유럽중앙은행(ECB)의 12/17 올해 세 번째 인상이 유력합니다. 한편 미국 금리 상승에 달러가 21개월 만의 최고 수준으로 오르면서 엔/달러 환율은 161엔대까지 올랐고(엔화 약세), 일본 당국은 아직 구두 경고에 그치고 있습니다.
+WHY: 미국·유럽·일본이 동시에 긴축하는 드문 국면 — 엔화 급락이 이어지면 일본의 외환시장 개입이나 일본은행(BOJ) 12/18 인상이 변수.
+SRC: [RTÉ](https://www.rte.ie/news/business/2026/1201/1601278-euro-zone-flash-inflation-november-reading/) · [The Library(Reuters 인용)](https://thelibraryestate.com/forex-overlap-midday-update-dollar-holds-near-high-as-yen-slides-beyond-161-dec-2-2026/)
+
+## 2) 금융시장
+### ① 美 증시 혼조: 다우 0.63%↑ vs 나스닥 0.45%↓…기술주에서 헬스케어로 '순환매'
+10년물 금리가 5%대에 머물고 엔비디아가 의회 조사로 약 3% 내리자 투자자들이 기술주를 팔고 헬스케어·유틸리티 등 방어주로 옮겨갔습니다. 일라이릴리·암젠이 오르며 바이오 ETF(IBB)는 사상 최고치를 찍었고, 몽고DB(-16%대)와 메이시스(-13%대)는 실적 실망에 급락했습니다. 장 마감 후 세일즈포스는 3분기 실적이 예상을 웃돌았지만 4분기 가이던스가 기대에 못 미쳐 시간외에서 약 10% 떨어졌습니다.
+WHY: '실적이 좋아도 전망이 약하면 판다' — 고금리 국면에서 성장주에 대한 시장의 눈높이가 높아졌다는 신호.
+SRC: [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/) · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/) · [GuruFocus](https://www.gurufocus.com/news/9235958/salesforce-crm-beats-q3-estimates-but-weak-guidance-sends-shares-lower)
+### ② 코스피 5거래일 연속 상승해 5,348…외국인 4일간 6조원 순매수
+코스피는 1.22% 올라 14거래일 만에 5,300선 위에서 마감했습니다(장중 5,461까지 상승 후 상승폭 축소). 외국인은 약 9,570억원을 사들여 11/27 이후 4거래일 순매수 규모가 약 6조원에 달했고, 기관과 개인은 팔았습니다. 삼성전기(+5.74%)·SK스퀘어(+3.85%)·SK하이닉스(+2.46%)가 강했고, 삼성전자는 장중 20만원을 찍었습니다. 반면 현대차(-2.32%)·삼성SDI(-2.11%)는 내렸고 코스닥은 강보합(+0.07%)에 그쳤습니다.
+WHY: AI 반도체 기대와 외국인 귀환이 반등을 이끄는 중 — 오늘 밤 젠슨 황 청문회와 금요일 미국 고용지표가 단기 변동성 요인.
+SRC: [머니투데이](https://www.mt.co.kr/stock/2026/12/02/2026120216044027735) · [아시아경제](https://view.asiae.co.kr/article/2026120216134211842)
+### ③ 채권: 국고 3년 3.739%·30년 4.015%로 급등…외국인 3년 국채선물 두 달 만에 대량 매도
+미국 국채 금리와 유가 상승, 증시 강세가 겹치며 국고채 금리가 전 구간 올랐고 특히 장기물(10년 +7.0bp, 30년 +12.0bp) 상승폭이 컸습니다. 외국인은 3년 국채선물을 1만2,957계약 순매도했는데, 1만 계약 넘는 매도는 9/28 이후 처음입니다. 원/달러 환율은 1,326.2원으로 거의 변동이 없었습니다.
+WHY: 근원물가 상승 + 외국인 매도 전환 = 금리 상승 압력 — 회사채 발행 기업의 조달 비용도 함께 오름.
+SRC: [서플(연합뉴스)](https://supple.kr/news/cmx60l2o9mwgtqv7i792hw0hp) · [머니투데이](https://www.mt.co.kr/stock/2026/12/02/2026120216044027735)
+### ④ 달러 21개월 최고·금값 1.6%↑·브렌트 95달러…'안전자산'과 '지정학' 동시 반영
+달러인덱스는 104.7 안팎으로 2025년 3월 이후 가장 높은 수준을 유지했습니다. 금값은 1.61% 올라 온스당 3,686달러였고, 유가는 호르무즈 해협 유조선 공격과 예멘 후티 반군의 사우디 공격 우려로 이틀째 올라 브렌트 95.33달러에 마감했습니다. 미국 원유 재고는 330만 배럴 늘었지만, 전략비축유(SPR)는 1982년 8월 집계 이후 최저 수준으로 줄었습니다. 비트코인은 2% 내려 5만9,000달러대였습니다.
+WHY: 비축유 완충장치가 얇아진 상태라 중동 사건 하나에 유가가 크게 출렁일 수 있는 구조.
+SRC: [Rigzone](https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article) · [The Library(Reuters 인용)](https://thelibraryestate.com/forex-overlap-midday-update-dollar-holds-near-high-as-yen-slides-beyond-161-dec-2-2026/) · [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/)
+
+## 3) 국제 산업·기업
+### ① [금융·지배구조] 워런 버핏 96세로 별세…'포스트 버핏' 버크셔, 그렉 에이블 단독 체제로
+버크셔해서웨이를 세계적 복합기업으로 키운 워런 버핏이 12/1(현지시간) 96세로 세상을 떠났습니다. 올해 1월부터 CEO를 맡아 온 그렉 에이블(64)이 이제 홀로 회사를 이끌며, 버크셔 주가는 소식 이후 큰 변동 없이 소폭 등락했습니다. 버핏 지분은 자녀들이 2034년 말까지 배분할 예정이어서 가문의 의결권 영향력은 점차 줄어듭니다.
+WHY: 의결권 블록이 풀리면 배당 도입·구조 개편 요구가 커질 수 있다는 분석 — 3,569억 달러 현금을 어디에 쓸지가 최대 관심사.
+DEAL: 현금성자산 3,569억 달러(대부분 미 국채) · 버핏 경제적 지분 12.9% / 의결권 38.4% · 배당 미지급, 자사주 매입은 약 2년 만에 재개 · 에이블 체제 인수: 테일러모리슨 68억 달러 · 버크셔 시가총액·밸류에이션 변화: 확인 불가
+SRC: [Reuters(Investing.com)](https://investing.com/news/stock-market-news/analysisgreg-abel-on-his-own-at-berkshire-following-warren-buffetts-death-5062666) · [CBS News](https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/)
+### ② [광업·M&A] 골드필즈, 노던스타 인수 제안 현금 36억 호주달러 증액…노던스타는 거절 검토
+남아공 골드필즈가 호주 최대 금광업체 노던스타에 대한 주식+현금 인수 제안의 현금 부분을 주당 7.25호주달러에서 9.75호주달러로 올렸습니다. 성사되면 뉴몬트에 이은 세계 2위 금 생산업체(연 약 410만 온스)가 되지만, 블룸버그는 노던스타 이사회가 수정안도 거절을 검토 중이라고 보도했습니다. 행동주의 펀드 엘리엇이 노던스타 지분을 확보해 협상 테이블에 나서라고 압박 중인 것으로 전해졌습니다.
+WHY: 금값이 첫 제안 이후 약 10% 내린 상황에서 '현금 비중을 늘려' 가격 변동 위험을 줄여준 구조 — 행동주의 주주가 낀 크로스보더 대형 광산 M&A.
+DEAL: 제안: 노던스타 1주당 골드필즈 0.3125주 + 현금 9.75호주달러 · 내재가치 주당 26.83호주달러(12/1 골드필즈 종가 기준) · 프리미엄 9.2%(12/1 노던스타 종가 24.57호주달러 대비) · 현금 한도 140억 호주달러, 신주 한도 4.48억 주(전액 현금/전액 주식 선택 가능) · 노던스타 주주 합병 후 지분 약 33.9% · 시너지 추정 40~50억 달러(세후 현재가치) · 최초 제안 가치 387억 호주달러(271억 달러) · 자문사: 확인 불가
+SRC: [The Northern Miner](https://www.northernminer.com/news/gold-fields-adds-cash-to-northern-star-proposal/1003898537/) · [IndexBox](https://www.indexbox.io/blog/gold-fields-raises-northern-star-takeover-offer-by-a36-billion/) · [StockNow(FT 인용)](https://stocknow.ai/en/breaking-news/dy4nibm6lfx8aqghw3f58gtk/elliott-management-is-pushing-northern-star-nst-at-to-open-usd-26bln-takeover-ta)
+### ③ [전력·PEF] GIP·EQT 컨소시엄, 美 발전사 AES 334억 달러 비상장화 '종결'
+블랙록 산하 GIP와 EQT가 이끄는 컨소시엄이 12/2 미국 전력회사 AES 인수를 마무리했고, AES는 거래가 중단돼 12/14 뉴욕증시에서 상장폐지됩니다. 데이터센터 전력 수요 급증에 베팅한 올해 최대급 인프라 PEF 거래로, 3월 계약 후 약 9개월 만에 종결됐습니다. 새 CEO로 리카르도 팔루가 선임됐습니다.
+WHY: AI 경쟁이 '전력 인프라' 쟁탈전으로 번지며 인프라 펀드가 상장 유틸리티를 통째로 사들이는 흐름.
+DEAL: 주당 15달러 전액 현금 · 지분가치 107억 달러 / 부채 포함 기업가치(EV) 약 334억 달러(발표 기준) · 프리미엄 40.3%(첫 인수설 보도 전 30일 VWAP 대비) · 인수대금 100% 에쿼티로 조달(인수금융 없음) · 컨소시엄: GIP·EQT 인프라 VI·캘퍼스(CalPERS)·카타르투자청(QIA) · 자문: 매도 측 J.P.모건·웰스파고 / 인수 측 골드만삭스·씨티
+SRC: [Securities.io](https://www.securities.io/aes-closes-10-7-billion-all-equity-take-private-acquisition/) · [EQT 보도자료](https://eqtgroup.com/en/news/consortium-led-by-global-infrastructure-partners-and-eqt-agrees-to-acquire-aes-2026-03-02)
+### ④ [AI·반도체] 젠슨 황, 하원 11시간 비공개 조사서 "일부 칩 중국 유출" 인정…오늘 밤 상원 공개 청문회
+엔비디아 젠슨 황 CEO가 싱가포르 클라우드 업체 메가스피드를 통한 칩 중국 우회 수출 의혹과 관련해 미 하원 위원회에서 11시간 비공개 조사를 받았습니다. 민주당 의원은 황 CEO가 일부 칩이 중국으로 넘어갔다는 점을 선서 하에 인정했다고 밝혔고, 엔비디아 측은 해당 업체를 2025년 6월 거래 차단했다는 입장입니다. 법무부는 엔비디아가 형사 수사 대상이 아니라고 밝혔지만, 주가는 약 3% 내렸습니다.
+WHY: 수출통제 강화로 이어지면 AI 칩 공급망 전체(한국 HBM 포함)에 영향 — 한국시간 오늘 밤~내일 새벽 상원 은행위 공개 청문회 주목.
+SRC: [Fortune](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing) · [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/)
+
+## 4) 국내 산업·기업
+### ① [증권·M&A] 유진투자증권, 다올투자증권 지분 50% 3,002억원에 인수 계약…2년 뒤 합병 추진
+우선협상대상자로 선정됐던 유진투자증권이 12/1 다올투자증권 최대주주 측 등으로부터 지분 50%를 3,002억원에 사는 주식매매계약(SPA)을 체결했습니다. 실사보다 계약을 먼저 맺어 불확실성을 줄였고, 실사 후 금융당국의 대주주 변경 승인을 받아야 합니다. 인수 완료 약 2년 뒤 두 회사를 합병할 계획이며, 다올 직원 고용은 2년간 보장됩니다.
+WHY: 중소형 증권사 통합의 첫 본계약 — 합병 시 자기자본 약 2.07조원으로 커져 IB·자본 규제 대응력 확대. 당초 거론된 지분(약 29%)보다 매입 지분이 커진 점도 눈에 띔.
+DEAL: 지분 50% / 3,002억원 → 100% 환산 약 6,004억원(단순 역산) · 다올 연결 자기자본 8,202억원 기준 PBR 약 0.73배(단순 역산) · 가격은 과거 증권사 경영권 거래의 PBR·경영권 프리미엄 참고, 외부 회계법인 검토 · 주당 가격·주식 수·프리미엄: 확인 불가 · 자금: 자체 현금성자산 3,944억원 우선 활용 + 유상증자·후순위채·자산매각 검토 · 합산 자기자본 약 2조699억원
+SRC: [EBN](https://www.ebn.co.kr/news/articleView.html?idxno=1733625) · [투데이코리아](https://www.todaykorea.co.kr/news/articleView.html?idxno=409555) · [더밸류뉴스](https://www.thevaluenews.co.kr/news/203900)
+### ② [핀테크·M&A] 네이버파이낸셜-두나무 '15조 빅딜' 꼬이나…가상자산법 '지분 상한' 변수
+네이버파이낸셜이 업비트 운영사 두나무를 포괄적 주식교환으로 100% 자회사로 만드는 거래는 내년 2/26 주주총회, 3/31 교환일로 세 차례 연기됐습니다. 그런데 금융위원회의 디지털자산기본법 정부안이 거래소 대주주 지분을 원칙적으로 20%(금융회사 승인 시 34%)로 제한하고 있어, 법이 확정되면 초과 지분의 의결권 제한이나 매각 압박이 생길 수 있다는 분석이 나왔습니다.
+WHY: 피인수 회사(두나무)가 인수 회사보다 3배 비싼 '역전 구조' 딜이 규제 리스크까지 안게 된 사례 — 규제가 딜 구조를 바꾸는 대표 케이스.
+DEAL: 대가 방식: 포괄적 주식교환(현금 없음), 신주 약 8,756만 주 · 교환가치 약 15.13조원 · 교환비율 두나무 1주 = 네이버파이낸셜 약 2.54주 · 외부평가(2025.11) 네이버파이낸셜 4.9조원 vs 두나무 15.1조원 · 상한 초과분 약 12.1조원(34% 예외 적용 시 약 9.98조원) · 합병 후 5년간 10조원 투자 약속
+SRC: [딜사이트](https://dealsite.co.kr/articles/173786)
+### ③ [반도체] "메모리 재고 열흘치도 안 돼"…KB증권 "삼성 HBM 평균가 내년 150% 상승"
+KB증권은 D램 공급이 고객 수요의 50~60%, 낸드는 60~70%밖에 맞추지 못하고 있다며, 내년 D램 수요가 26% 늘 때 공급은 최대 20% 증가에 그칠 것으로 봤습니다. 새 공장 건설에 3년 이상 걸리고 극자외선(EUV) 노광장비 확보도 어려워 공급 부족이 이어진다는 진단입니다. 삼성전자는 3사 중 가장 높은 가격에 내년 HBM4 공급 계약을 맺어 HBM 평균판매가격(ASP)이 150% 오를 것으로 전망했습니다.
+WHY: 이날 외국인이 반도체 대형주를 집중 매수한 배경 — 다만 미국 수출통제 이슈가 단기 변수.
+SRC: [서울경제](https://m.sedaily.com/article/20121828) · [ZDNet Korea](https://zdnet.co.kr/view/?no=20261202143700)
+### ④ [지배구조·공개매수] 김동선 부사장, 한화M&S 2차 공개매수로 지분 35.43% 확보
+김동선 한화갤러리아 부사장이 한화머시너리앤서비스홀딩스(한화M&S) 2차 공개매수(11/9~30)에서 보통주 205만964주를 사들여 지분율을 33.01%에서 35.43%로 높였습니다. 응모 물량은 목표(338만 주)의 약 60.7%였고 전량 매수했습니다. 1·2차 공개매수를 합쳐 개인 자금 약 2,002억원을 썼으며, 1차 때 한화에너지를 제치고 최대주주에 올랐습니다.
+WHY: 오너 개인이 공개매수(Tender Offer)로 지배력을 굳힌 사례 — 같은 날 국회에서는 공개매수 시 이사회 의견 표명을 의무화하는 '한국형 베어허그' 입법 논의도 진행.
+DEAL: 공개매수가 주당 8,000원 · 2차 매수액 약 164억원(12/2 현금 결제) · 특수관계인 포함 보통주 지분 75.54% → 77.96% (우선주 포함 64.84%) · 1·2차 합계 2,502만6,505주 · 프리미엄·밸류에이션: 확인 불가
+SRC: [비즈니스포스트](https://www.businesspost.co.kr/BP?command=article_view&num=453531) · [뉴스핌(베어허그 입법)](https://www.newspim.com/news/view/20261202001301)
+
+## 🗓 이번 주 체크할 일정
+- 12/3(목) 테슬라 주주총회(스페이스X 합병 논의 주목) / 미국 11월 ISM 서비스업 PMI / SK㈜ 회사채 수요예측 결과 — [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/tesla-shareholder-meeting-december-3-2026-spacex-merger) · [StockNow(뉴스콰크)](https://stocknow.ai/ko/breaking-news/zz7hr7vevezr2gy5ru1titzp/%EB%89%B4%EC%8A%A4%EC%BD%B0%ED%81%AC-%EC%9D%BC%EC%9D%BC-%EA%B2%BD%EC%A0%9C%EC%A7%80%ED%91%9C-%EB%B0%9C%ED%91%9C-2026%EB%85%84-12%EC%9B%94-3%EC%9D%BC) · [한국금융신문](https://www.fntimes.com/html/view.php?ud=202612012203487637141825007d_18)
+- 12/3(목, 미국시간) 젠슨 황 엔비디아 CEO 미 상원 은행위원회 공개 청문회(한국시간 12/4 새벽) — [머니투데이](https://www.mt.co.kr/stock/2026/12/02/2026120216044027735)
+- 12/4(금) 미국 11월 비농업 고용(예상 9.3만 명) — FOMC 전 마지막 핵심 지표 — [Vista Partners](https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/)
+- 12/9(수) 미국 FOMC 금리 결정(미국시간) / 한국 3분기 국민소득(잠정) — [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/) · [비건뉴스](https://www.vegannews.co.kr/news/article.html?no=414119)
+- 12/11(금) 엔키화이트햇 코스닥 상장(공모가 1만6,500원, 일반청약 경쟁률 523.63대 1·증거금 약 1.84조원) — [뉴스포스트](https://www.newspost.kr/news/articleView.html?idxno=228043)
