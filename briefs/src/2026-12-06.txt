@@ -1,0 +1,97 @@
+TITLE: Daily Brief · 2026년 12월 6일 (일)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/4(금) 한국·미국 장 마감 및 12/6 오전(KST)까지 보도 · 주말 휴장
+SUM: 삼성전자가 미국 데이터센터 냉각 업체 모덱서스를 약 150억 달러(약 20조원)에 현금 인수하는 막바지 협상을 벌이고 있다는 보도가 나왔습니다. 성사되면 한국 기업 사상 최대 해외 인수입니다. 주말 사이 비트코인은 한때 4만1천 달러대까지 밀렸고, 이란은 호르무즈 해협에서 유조선 5척이 폭발했다고 주장했습니다. 이번 주는 12/9(미국시간) 연준의 0.25%p 금리 인상 여부와 12/10 미국 11월 소비자물가가 최대 변수입니다.
+SNAP:
+S&P 500|7,297.07|-1.47%|12/4 · [Vista Global](https://vistapglobal.com/wall-street-slides-as-ai-worries-weak-jobs-data-and-a-bitcoin-rout-collide-before-a-fed-rate-decision-friday-december-4-2026-ant-docu-eprx-fwonk-modd-race-s-ser-spcx-tsla/)
+나스닥 종합|24,186.78|-2.37%|12/4 · [Vista Global](https://vistapglobal.com/wall-street-slides-as-ai-worries-weak-jobs-data-and-a-bitcoin-rout-collide-before-a-fed-rate-decision-friday-december-4-2026-ant-docu-eprx-fwonk-modd-race-s-ser-spcx-tsla/)
+다우|50,760.79|-0.77%|12/4 · [Vista Global](https://vistapglobal.com/wall-street-slides-as-ai-worries-weak-jobs-data-and-a-bitcoin-rout-collide-before-a-fed-rate-decision-friday-december-4-2026-ant-docu-eprx-fwonk-modd-race-s-ser-spcx-tsla/)
+VIX(변동성지수)|21.67|+17.4%|12/4 · [Vista Global](https://vistapglobal.com/wall-street-slides-as-ai-worries-weak-jobs-data-and-a-bitcoin-rout-collide-before-a-fed-rate-decision-friday-december-4-2026-ant-docu-eprx-fwonk-modd-race-s-ser-spcx-tsla/)
+코스피|5,241.55|-5.01%|12/4 · [서플(연합뉴스)](https://supple.kr/news/cmx8obhqslorcsra1n0o6hetp)
+코스닥|711.39|-5.92%|12/4 · [서플(연합뉴스)](https://supple.kr/news/cmx8obhqslorcsra1n0o6hetp)
+미 국채 2년|약 4.804%|-5bp 이상|12/4 뉴욕 장중 · [Capital Digest](https://capitaldigest.com/treasury-yields-slip-after-november-payrolls-unexpectedly-fall-ahead-of-fed-meeting/)
+미 국채 10년|약 5.016%|약 -6bp|12/4 뉴욕 장중 · [Capital Digest](https://capitaldigest.com/treasury-yields-slip-after-november-payrolls-unexpectedly-fall-ahead-of-fed-meeting/)
+국고채 3년|3.741%|-2.5bp|12/4 · [서플(연합뉴스)](https://supple.kr/news/cmx8ue5l100a7dgw0u52bysuy)
+국고채 10년|3.929%|-2.7bp|12/4 · [서플(연합뉴스)](https://supple.kr/news/cmx8ue5l100a7dgw0u52bysuy)
+회사채 3년(AA-)|4.405%|-2.6bp|12/4 · [서플(연합뉴스)](https://supple.kr/news/cmx8ue5l100a7dgw0u52bysuy)
+원/달러|1,322.7원|+1.4원|12/4 · [서플(연합뉴스)](https://supple.kr/news/cmx8obhqslorcsra1n0o6hetp)
+달러인덱스(DXY)|약 104.86|-0.22%|12/4 뉴욕 장중(Reuters 인용) · [The Library](https://thelibraryestate.com/forex-new-york-afternoon-update-dollar-holds-near-104-94-as-payrolls-and-softer-wages-weigh-dec-4-2026/)
+엔/달러|160.64엔|-0.14%|12/4 뉴욕 장중(Reuters 인용) · [The Library](https://thelibraryestate.com/forex-new-york-afternoon-update-dollar-holds-near-104-94-as-payrolls-and-softer-wages-weigh-dec-4-2026/)
+WTI|$83.15|-1.4%|12/4 정산가 · [Rigzone](https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article)
+브렌트|$91.63|-1.4%|12/4 정산가 · [Rigzone](https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article)
+금|$3,815.60|+1.19%|12/4 · [Vista Global](https://vistapglobal.com/wall-street-slides-as-ai-worries-weak-jobs-data-and-a-bitcoin-rout-collide-before-a-fed-rate-decision-friday-december-4-2026-ant-docu-eprx-fwonk-modd-race-s-ser-spcx-tsla/)
+비트코인|약 $44,600|-12.4%(24시간, 12/5 오전 기준)|12/5 18:13 UTC · [Cryptonews](https://cryptonews.net/news/bitcoin/33856167/) · [crypto.news](https://crypto.news/bitcoin-breaks-42000-rebound-levels/)
+외국인 코스피 순매수|-9,330억원|순매도 전환|12/4 · [서플(연합뉴스)](https://supple.kr/news/cmx8obhqslorcsra1n0o6hetp)
+
+NOTE: ※ 주말(일)이라 비트코인을 뺀 모든 수치는 12/4(금) 마감 기준이며 어제 브리프와 같습니다. 미 국채 금리는 뉴욕 장중 수치, 달러인덱스·엔/달러는 Reuters 장중 수치입니다. 외국인 순매도는 집계 기준에 따라 1.34조원으로 보도되기도 했습니다(아주경제). 주말이라 뉴스가 적어 일부 섹션은 3개 항목만 실었습니다.
+## 1) 거시경제
+### ① [미국] 12/9 FOMC, 0.25%p 인상해 4.00~4.25% 예상…관심은 '이번이 마지막이냐'
+시장은 이번 주 연방공개시장위원회(FOMC)에서 정책금리(Fed Funds Rate)가 3.75~4.00%에서 4.00~4.25%로 0.25%p 오를 것으로 보고 있습니다. 네덜란드 ABN AMRO는 올해 12명 투표위원 중 8명이 추가 긴축을 공개 지지했다며 0.25%p를 기본 시나리오로 보면서도 "이번이 이번 사이클 마지막 인상"이라고 전망했습니다. 반면 미국 회계법인 RSM은 연준이 '물가에 뒤처졌다'며 내년 3월 추가 인상을 예상하는 등 해석이 갈립니다.
+WHY: 인상 자체는 이미 가격에 반영 — 증시엔 함께 나올 점도표(Dot Plot, 위원들의 향후 금리 예상)가 '추가 인상'을 시사하는지가 더 중요합니다. 시장은 1월 추가 인상 확률을 약 75%로 보고 있습니다(ABN AMRO).
+SRC: [ABN AMRO](https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last) · [RSM](https://realeconomy.rsmus.com/market-minute-a-fed-rate-hike-for-the-holidays/) · [데일리안](https://www.dailian.co.kr/news/view/1723432/FOMC%EB%AC%BC%EA%B0%80%EC%A7%80%ED%91%9C-%EC%99%B8%EC%9D%B8-%ED%83%88%EC%B6%9C-%EB%AA%85%EB%B6%84%EB%90%A0%EA%B9%8C%EC%BD%94-2026)
+### ② [중동] 이란 혁명수비대 "호르무즈 동쪽서 유조선 5척 폭발·화재"…원인·피해는 미확인
+이란 혁명수비대(IRGC) 해군은 12/5(토) 저녁 호르무즈 해협 동쪽 해상에서 원유를 대형 유조선으로 옮겨 싣던 유조선 5척에 폭발과 화재가 일어났다고 국영방송을 통해 밝혔습니다. IRGC는 이 선박들이 위치추적 장치를 끄고 '허가받지 않은' 항로를 썼다며 선주·선장들에게 경고했습니다. 선박 이름, 폭발 원인, 인명 피해는 공개되지 않았고 독립 기관의 확인도 아직 없습니다.
+WHY: 유가는 금요일까지 '내년 공급 과잉' 전망에 이틀 연속 내렸는데, 주말 사이 생긴 중동 위험이 월요일 아시아 장 유가와 정유·해운주에 바로 반영될 수 있습니다.
+SRC: [Anadolu(aNews)](https://www.anews.com.tr/world/2026/12/05/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran) · [Middle East Eye](https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says)
+### ③ [한국] 증시안정펀드 증액 논의…은행들 "약정만으로 자본비율 깎여" 규제 완화 요구
+금융권은 12/2 증시안정펀드(증안펀드) 약정액 10조7,600억원의 10%인 약 1조원을 처음 납입했고, 금융위원회 주재 회의에서 펀드를 늘리는 데 뜻을 모았습니다(약정액 두 배 방안 거론). 다만 아직 넣지 않은 약정액도 유동성커버리지비율(LCR)과 위험가중자산(RWA) 계산에 반영돼 보통주자본비율(CET1)이 떨어진다며 금융사들이 기준 완화를 요구하고 있습니다. 당국은 국제기준 안에서 부담을 덜 방안을 검토 중입니다.
+WHY: 코스피가 하루 5% 빠진 직후라 '정부 받침목'의 크기와 속도가 관심 — 과거(2020·2022년)에도 위험가중치를 100%로 낮춰준 전례가 있습니다.
+SRC: [한국경제TV](https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612060001)
+
+## 2) 금융시장
+### ① 이번 주 코스피 전망 5,000~5,900…FOMC·CPI가 '외국인 복귀'의 열쇠
+지난주 코스피는 5,012~5,682 사이를 오가다 금요일 오픈AI 매출 둔화 보도로 5% 급락하며 5,241에 마감했습니다. 증권사들은 이번 주 코스피 예상 범위를 5,000~5,900으로 넓게 잡았고, 외국인 매수가 다시 이어져야 반등이 '추세'가 될 수 있다고 봤습니다. 대신증권은 금리 결정보다 점도표와 경제전망 수정이 더 중요하다고 했고, 코스피 12개월 선행 주가수익비율(Forward PER)이 역사적으로 낮은 수준이라고 짚었습니다.
+WHY: 미국 물가(CPI)가 예상보다 높게 나오면 '연준 추가 인상 → AI·반도체 밸류에이션 부담' 고리가 다시 작동할 수 있어 변동성 확대에 대비할 구간.
+SRC: [데일리안](https://www.dailian.co.kr/news/view/1723432/FOMC%EB%AC%BC%EA%B0%80%EC%A7%80%ED%91%9C-%EC%99%B8%EC%9D%B8-%ED%83%88%EC%B6%9C-%EB%AA%85%EB%B6%84%EB%90%A0%EA%B9%8C%EC%BD%94-2026) · [아주경제](https://www.ajunews.com/view/20261204170226221)
+### ② 비트코인 금요일 밤 '플래시 크래시'로 4.17만 달러까지…주말 4.4만 달러대로 일부 반등
+비트코인은 12/4(현지시간) 밤 15분 만에 약 4만8천 달러에서 4만4천 달러대로 떨어졌고, 24시간 저점은 4만1,689달러(코인글래스)까지 내려갔습니다. 하루 새 약 22억 달러의 레버리지 포지션이 강제 청산됐고 그중 약 83%가 상승 베팅이었습니다. 이후 오픈AI·앤트로픽 연구진이 "새로 발견한 암호 취약점은 당장 공공 위협이 아니다"라고 밝히면서 4만4,600달러 안팎으로 회복했습니다.
+WHY: 고점(2025년 10월 약 12.6만 달러) 대비 약 65% 하락 — 미국 비트코인 현물 ETF에서도 하루 7.2억 달러가 빠져나가 '기관 자금 이탈'이 확인되고 있습니다.
+SRC: [crypto.news](https://crypto.news/bitcoin-breaks-42000-rebound-levels/) · [Cryptonews](https://cryptonews.net/news/bitcoin/33856167/) · [Within Nigeria](https://www.withinnigeria.com/2026/12/05/btc-price-today-bitcoin-crashes-below-45000-as-crypto-market-sheds-about-250-billion/)
+### ③ 앤트로픽, 상장 한 달 만에 나스닥100 '조기 편입'…최대 120억 달러 패시브 매수 추정
+나스닥은 11/19 상장한 앤트로픽(티커 ANT)을 '패스트 엔트리(Fast Entry)' 규정에 따라 12/21(월) 개장 전 나스닥100 지수에 넣는다고 밝혔습니다. 초기 지수 비중은 약 0.8%로 추정되며, 어떤 종목이 빠질지는 12/11 정기 변경 결과와 함께 발표됩니다. JP모건은 지수 추종 펀드의 매수 규모를 120억 달러 이상으로 봤고, 다른 시장 추정치는 약 60억 달러(QQQ 약 45억 달러)입니다.
+WHY: 대형 신규 상장사가 지수에 빨리 들어가면 기존 대형 기술주에서 일부 자금이 빠져 '지수 리밸런싱 수급'이 생김 — 오픈AI 악재 속에서도 앤트로픽 주가는 12/4 상승 마감했습니다.
+SRC: [Dealroom](https://dealroom.co/news/179105-anthropic-to-join-nasdaq-100-triggering-up-to-12b-in-buying/) · [Vista Global](https://vistapglobal.com/wall-street-slides-as-ai-worries-weak-jobs-data-and-a-bitcoin-rout-collide-before-a-fed-rate-decision-friday-december-4-2026-ant-docu-eprx-fwonk-modd-race-s-ser-spcx-tsla/)
+
+## 3) 국제 산업·기업
+### ① [방산·M&A] 프랑스 사프란, 그리스 야간투시경 업체 테온 지분 70.1% 인수 후 상장폐지 추진
+항공엔진·방산 기업 사프란(Safran)이 네덜란드 상장사 테온(THEON)의 창업자 측 지분 70.1%를 주당 47유로, 약 25.9억 유로에 현금 인수하는 양해각서(MoU)를 맺었다고 12/3 밝혔습니다. 거래 종결 뒤에는 같은 가격으로 나머지 주식에 의무 공개매수를 하고 상장폐지할 계획입니다. 테온은 2026년 매출 약 6억 유로, 수주잔고 23억 유로(옵션 포함)로 유럽 재무장 수요의 수혜 기업입니다.
+WHY: 유럽 방산 '부품·광학 장비'까지 대형 업체가 사들이는 통합 흐름 — 높은 멀티플(18배대)도 감수할 만큼 방산 성장성에 대한 확신이 크다는 신호.
+DEAL: 주당 47유로(현금), 3개월 거래량가중평균가(VWAP) 29.01유로 대비 프리미엄 62% · 지분가치 36.5억 유로 / 기업가치(EV) 39.2억 유로 · EV/EBITDA 약 18.3배(2027년 예상, 시너지 전) · 자금: 보유 현금, 투자등급 신용등급 유지 방침 · 시너지: 종결 5년 후 EBIT 약 1억 유로 · 역(逆)해지 수수료: 지분가치의 5~7%(규제 불허 시) · 종결 예상 2027년 하반기 · 자문: 사프란 라자드·아테나 / 테온 로스차일드(공정성 의견)
+SRC: [Safran 보도자료](https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03)
+### ② [유통·PEF·M&A] 美 수도관 유통 1위 코어앤메인, 베인캐피탈의 '해링턴' 20.5억 달러에 인수
+상하수도 자재 유통업체 코어앤메인(Core & Main)이 베인캐피탈이 보유한 산업용 배관·밸브 유통업체 해링턴 프로세스 솔루션즈(Harrington)를 20.5억 달러에 현금 인수한다고 12/3 발표했습니다. 해링턴은 연 매출 약 10억 달러로 반도체·데이터센터·제약 공장 등에 특수 유량제어 장비를 공급합니다. 인수 자금 일부는 PEF 운용사 CD&R의 전환우선주 투자로 마련합니다.
+WHY: PEF가 산업재 기업을 '전략적 인수자'에게 넘기는 전형적 회수 사례 — 데이터센터 투자 붐이 배관·설비 유통까지 번지고 있습니다.
+DEAL: 인수가 20.5억 달러(현금) · EV/조정 EBITDA 약 10.7배(2026년 예상, 연 6,000만 달러 시너지 반영) · 시너지 제외 시 약 15.8배(단순 역산: 매출 10억 달러×EBITDA 마진 약 13%) · 자금: 보유 현금 + 신규 텀론 약 12.5억 달러 + CD&R 전환우선주 7.5억 달러(배당 연 7%, 전환가 52달러, 10일 VWAP 대비 약 20% 할증) · 종결 후 순차입/EBITDA 약 3.3배 · 종결 2027년 1분기 예상 · 자문: 코어앤메인 골드만삭스 / 해링턴 제프리스·솔로몬파트너스
+SRC: [Core & Main 8-K(SEC)](https://www.sec.gov/Archives/edgar/data/0001856525/000119312526485974/d93295dex991.htm) · [Kirkland & Ellis](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-bain-capital-backed-harrington-process-solutions-on-sale-to-core-main)
+### ③ [금융·규제] 美 SEC, 카자흐 증권사 프리덤홀딩·CEO 사기 혐의 제소…주가 하루 약 30% 폭락
+미국 증권거래위원회(SEC)는 12/4 나스닥 상장사 프리덤홀딩(FRHC)과 티무르 투를로프 CEO를 증권 사기 혐의로 뉴욕 연방법원에 제소했습니다. SEC는 회사가 고객에게 미국 인기 공모주를 살 수 있다고 홍보했지만 실제로는 주문을 체결하지 않은 채 잔고에 표시하고 수수료를 받았다고 주장합니다. 회사는 혐의가 사실이 아니며 피해 고객은 없다고 반박했습니다.
+WHY: 장부에 없는 '고객에게 줘야 할 주식'이 약 40억 달러로 불어났다는 게 SEC 주장 — 해외 투자자 대상 브로커의 리스크 관리와 공시 신뢰성 문제가 부각됐습니다.
+DEAL: SEC 주장 고객 미지급 주식 규모: 2020년 약 4억 달러 → 2026년 약 40억 달러 · 주가 175.62달러 → 장중 119.63달러(-32%) · 시가총액 약 112억 달러(SEC 인용, 급등 시점 기준) · SEC 요구: 영구 금지명령·부당이득 환수·과징금·CEO 임원 자격 박탈
+SRC: [Yahoo Finance(FT)](https://finance.yahoo.com/markets/stocks/articles/us-sec-charges-kazakhstans-freedom-173620726.html) · [Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/63883760/freedom-holding-plunges-26-after-sec-charges-company-ceo-timur-turlov)
+
+## 4) 국내 산업·기업
+### ① [전자·M&A] 삼성전자, 美 데이터센터 냉각업체 모덱서스 150억 달러 현금 인수 '임박'…성사 시 한국 기업 최대 해외 M&A
+블룸버그에 따르면 삼성전자가 미국 위스콘신주의 열관리 업체 모덱서스 솔루션즈(Modexus Solutions, 옛 모딘)를 약 150억 달러(약 20조원)에 전액 현금 인수하는 막바지 협상을 벌이고 있으며, 이르면 이번 주 발표될 수 있습니다. 모덱서스는 지난달 자동차 부품 사업을 떼어내고 사명을 바꿨으며, 하이퍼스케일 데이터센터용 공랭·수랭 냉각 시스템이 가장 빠르게 크고 있습니다. 삼성전자는 논평을 거부했고, 조건이 바뀌거나 협상이 깨질 가능성도 있습니다.
+WHY: 2017년 하만(약 80억 달러)을 넘는 삼성 최대 인수 — 메모리 반도체 다음 성장축으로 'AI 데이터센터 인프라(냉각·공조)'를 택했다는 의미. 앞서 독일 공조업체 플랙트그룹도 15억 유로에 인수했습니다.
+DEAL: 거론 가격 약 150억 달러(약 19.8조원), 전액 현금 · 보도 전 시가총액 약 76억 달러(12/4 종가 142.59달러) → 약 2배 수준, 프리미엄 약 97%(단순 역산) · 보도 후 시간외 주가 +65% · 2027회계연도 매출 가이던스 31억~32억 달러 → EV/Sales 약 4.7~4.8배(단순 역산, 순차입 미반영) · 3분기 데이터센터 매출 +95%(전년 대비) · EBITDA 멀티플·주당 가격·자문사: 확인 불가 · 단계: 협상 중(미확정)
+SRC: [Dealroom(Bloomberg 인용)](https://dealroom.co/news/179082-samsung-nears-15b-cash-deal-for-data-centre-cooling-maker-modexus-its-bi/) · [지디넷코리아](https://zdnet.co.kr/view/?no=20261205163358) · [디지털투데이](https://www.digitaltoday.co.kr/news/articleView.html?idxno=720879)
+### ② [보험·M&A] KDB생명, 여덟 번째 매각 시도…IBK기업은행과 단독 협상
+산업은행이 한국투자금융지주와의 KDB생명 매각 협상이 11/18 결렬된 지 보름여 만에 IBK기업은행과 단독 협상에 들어간 것으로 전해졌습니다(매일경제 보도). 양측은 인수 뒤 필요한 자본 확충 규모를 약 5,000억원 수준에서 논의하는 것으로 알려졌습니다. 인베스트조선은 BNK금융·다우키움그룹에도 의향을 타진했으며 기업은행이 가장 적극적이지만 아직 초기 검토 단계라고 보도했습니다.
+WHY: 이 딜의 핵심은 '인수가'보다 '인수 후 넣어야 할 자본' — 기업은행은 그룹 순이익의 88%를 은행에서 내고 있어 보험업 확대로 수익원을 넓힐 수 있습니다.
+DEAL: 매도자: 산업은행 · 인수 후 자본확충 논의 규모 약 5,000억원(보도) · 앞선 한투지주는 1조원 규모 증자·신종자본증권 인수를 요구해 결렬 · 인수가·지분율·자문사: 확인 불가 · 단계: 단독 협상(보도), 기업은행 "결정된 바 없다"
+SRC: [딜사이트(뉴스모음)](https://dealsite.co.kr/articles/174129) · [인베스트조선](https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480124.html)
+### ③ [방산·PEF] 소시어스·웰투시, 엠앤씨솔루션 매각 재시동…'1조원 눈높이' vs 시총 3,600억원
+소시어스PE·웰투시인베스트먼트 컨소시엄이 방산 유압부품 업체 엠앤씨솔루션 지분 73.78% 매각을 다시 추진하며 국내 대기업과 대형 PEF 등 4~5곳과 접촉하고 있습니다. 올해 3월 한국투자파트너스 PE를 우선협상대상자로 뽑았지만 8월 협상이 멈췄고, 본격 절차는 내년 초 시작될 전망입니다. 한화향 매출 의존도가 높다는 점이 국내 전략적 투자자(SI)에게 부담으로 꼽힙니다.
+WHY: 방산 기대감으로 한때 시총 2조원이던 회사가 3,600억원대로 내려와 '매도자 눈높이와 시장가치의 괴리'가 성사의 관건 — 연말 PEF 회수 시장의 어려움을 보여주는 사례.
+DEAL: 매각 대상 지분 73.78% · 매도 측 기대가 1조원 안팎(보도) · 현재 시총 약 3,600억원, 대상 지분 시장가치 2,600억원대 · 과거: 2021년 두산모트롤 4,530억원 인수 → 2024년 민수 부문 약 2,460억원에 두산 재매각 · 자문사: 확인 불가 · 외국계 PE는 방산 특성상 인수 제약
+SRC: [인베스트조선](https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480067.html)
+### ④ [배터리] LG에너지솔루션, 폴란드 전기차 배터리 라인 일부를 ESS로 전환…2029년 46시리즈 원통형도
+LG에너지솔루션이 폴란드 브로츠와프 공장의 전기차용 파우치 배터리 라인 일부를 전력망용 에너지저장장치(ESS) 생산으로 돌렸습니다. 폴란드 국영 전력사 PGE와 약 1GWh 규모 ESS 일괄공급 계약을 맺어 올여름 설치까지 마쳤고, 2029년까지 같은 공장에 46시리즈 원통형 셀 양산 설비도 갖출 계획입니다.
+WHY: 유럽 전기차 수요 둔화를 'ESS 수요'로 메우는 전략 — 데이터센터·신재생 확대로 ESS가 배터리 업체의 새 성장축이 되고 있습니다.
+SRC: [글로벌이코노믹](https://www.g-enews.com/article/Economy/2026/12/202612060705507392bd56fbc3c_1)
+
+## 🗓 이번 주 체크할 일정
+- 12/7(월)~10(목) 공모 청약: 이노보테라퓨틱스(7~8일, 밴드 2만~2.4만원)·마더스제약(8~9일)·다비오·인터엑스(9~10일) / 수요예측: 이나인페이(7~11일)·피지티·범한메카텍(8~14일) — [소비자가만드는신문](https://www.consumernews.co.kr/news/articleView.html?idxno=769659)
+- 이번 주 중 삼성전자-모덱서스 150억 달러 인수 발표 여부 / 12/7~1/8 JTBC 예비실사 — [지디넷코리아](https://zdnet.co.kr/view/?no=20261205163358) · [인베스트조선](https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480210.html)
+- 12/9(수, 미국시간) FOMC 금리 결정·점도표(한국시간 12/10 새벽) — 4.00~4.25%로 0.25%p 인상 예상 — [ABN AMRO](https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last)
+- 12/10(목) 미국 11월 소비자물가(CPI, 한국시간 22:30) / KTE 수요예측 결과 — [KalshiView](https://kalshiview.com/blog/november-2026-cpi-december-10-inflation-release/) · [ETF쇼핑](https://etfshopping.com/ipo/KTE)
+- 12/11(금) 미국 연방정부 예산 시한·나스닥100 정기 변경 발표 / 엔키화이트햇 코스닥 상장 → 12/17 ECB, 12/18 일본은행, 12/21 앤트로픽 나스닥100 편입 — [The Fiscal Times](https://www.thefiscaltimes.com/newsletter/20261203-Lawmakers-Eye-Year-End-Megabill-Avert-Shutdown-Fund-Military) · [Dealroom](https://dealroom.co/news/179105-anthropic-to-join-nasdaq-100-triggering-up-to-12b-in-buying/) · [Admirals](https://admiralmarkets.com/analytics/traders-blog/boj-rate-decision-december-2026-preview)
