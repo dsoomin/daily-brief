@@ -1,0 +1,103 @@
+TITLE: Daily Brief · 2026년 12월 10일 (목)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/9(수) 한국·미국 장 마감 및 12/10 오전 7시 30분(KST)까지 보도
+SUM: 미 연준이 예상대로 기준금리를 0.25%p 올려 4.00~4.25%로 만들고 내년에도 두 차례 추가 인상을 예고했지만, 미국 증시는 장중 1.4% 하락을 모두 만회하고 보합으로 마쳤습니다. 삼성전자는 미국 데이터센터 냉각업체 모덱서스를 145억 달러(약 19조원)에 사들이는 본계약을 맺어 한국 기업 사상 최대 해외 인수를 확정했습니다. 오늘 밤 10시 30분 미국 11월 소비자물가(CPI)가 다음 변수입니다.
+SNAP:
+S&P 500|7,258.07|+0.01%|12/9 · [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/)
+나스닥 종합|24,063.38|+0.16%|12/9 · [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/)
+다우|50,735.17|-0.01%|12/9 · [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/)
+VIX(변동성지수)|20.57|-5.78%|12/9 · [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/)
+코스피|5,260.88|-1.27%|12/9 · [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html)
+코스닥|724.63|-0.67%|12/9 · [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html)
+미 국채 2년|약 4.78%|약 -5bp|12/9 · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-flat-fed-hike-10-year-yield-4-92-percent-december-9-2026)
+미 국채 10년|4.937%|-6.7bp|12/9 · [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/)
+국고채 3년|3.640%|-4.2bp|12/9 · [이투데이](https://www.etoday.co.kr/news/view/2658987)
+국고채 10년|3.776%|-6.7bp|12/9 · [이투데이](https://www.etoday.co.kr/news/view/2658987)
+원/달러|1,319.9원|-0.3원|12/9 주간 종가 · [서플(연합뉴스)](https://supple.kr/news/cmxftit5b00woffe84xlrja41)
+달러인덱스(DXY)|약 104.61|-0.14%|12/9 뉴욕 · [BabyPips](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09)
+엔/달러|약 161.12엔|+0.20%|12/9 뉴욕 · [BabyPips](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09)
+WTI|$82.01|-0.3%|12/9 정산가 · [Rigzone](https://www.rigzone.com/news/oil_steadies_in_light_trading-09-dec-2026-185277-article)
+브렌트|$89.70|-1.2%|12/9 정산가 · [Rigzone](https://www.rigzone.com/news/oil_steadies_in_light_trading-09-dec-2026-185277-article)
+금|$3,864.90|+1.79%|12/9 · [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/)
+비트코인|약 $50,280|+6.07%|12/9 · [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/)
+외국인 코스피 순매수|약 -9,220억원|4거래일 연속 순매도|12/9 · [서플(연합뉴스)](https://supple.kr/news/cmxftit5b00woffe84xlrja41)
+
+NOTE: ※ 미 국채 10년물은 집계 시점에 따라 4.92~4.96%로 출처마다 차이가 있습니다. 국내 회사채(AA-) 3년 금리는 확인하지 못해 이번 표에서 뺐습니다. 미국 11월 CPI는 오늘 밤 발표 예정이라 반영되지 않았습니다.
+## 1) 거시경제
+### ① [미국] 연준, 금리 0.25%p 올려 4.00~4.25%…'내년 두 번 더' 예고, 만장일치
+연방공개시장위원회(FOMC)가 12/9(미국시간) 정책금리를 3.75~4.00%에서 4.00~4.25%로 올렸습니다. 9월에 이은 올해 두 번째 인상이며 12명 전원이 찬성했습니다. 위원들의 금리 전망을 모은 점도표(Dot Plot)에서 2027년 말 금리 중간값은 4.6%로, 내년에 0.25%p씩 최소 두 번 더 올린다는 뜻입니다. 워시 의장은 '물가가 너무 높지만 악화하고 있지는 않다'는 취지로 말했고, 1월 회의 방향에 대해서는 신호를 주지 않았습니다. 백악관 보좌관이 금리 인하를 요구하는 트럼프 대통령의 이메일을 연준 위원들에게 보낸 사실도 알려졌는데, 워시 의장은 자신은 받지 못했다고 밝혔습니다.
+WHY: 미국의 '고금리 장기화'가 공식화 — 달러 예금·대출 금리와 신흥국 자금 흐름, 원/달러 환율에 계속 부담이 될 수 있습니다.
+SRC: [BabyPips](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09) · [ABC45](https://abc45.com/news/nation-world/fed-chair-warsh-says-he-didnt-get-trump-email-but-his-colleagues-did-natalie-harp-rate-hikes) · [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/) · [FatTail](https://fattail.ai/warsh-press-conference-december-2026/)
+### ② [한국] 3분기 성장률 1.1%로 상향…명목 GDP는 1년 새 29.7% 늘어 47년 만에 최고
+한국은행이 발표한 3분기 실질 국내총생산(GDP) 잠정치는 전 분기 대비 1.1%로, 속보치(1.0%)보다 0.1%p 올라갔습니다. 설비투자와 건설투자가 상향 조정을 이끌었고, 반도체가 속한 컴퓨터·전자 업종이 성장의 절반 이상을 차지했습니다. 반도체 가격 급등으로 명목 GDP는 전년 대비 29.7% 늘어 1979년 2분기 이후 가장 높았습니다. 반면 민간소비는 0.2% 줄어 2022년 1분기 이후 가장 부진했습니다.
+WHY: '반도체 호황 ↔ 내수 부진'의 양극화 — 한은은 반도체 이익이 성과급·배당을 통해 가계로 퍼지기까지 시차가 있다고 봅니다.
+SRC: [이투데이](https://www.etoday.co.kr/news/view/2658704) · [파이낸셜뉴스](https://www.fnnews.com/news/202612090754597253)
+### ③ [중국] 11월 소비자물가 0.6%로 둔화, 생산자물가 5.3%…메모리 품귀에 저장장치 값 40% 급등
+중국의 11월 소비자물가(CPI)는 1년 전보다 0.6% 올라 10월(0.7%)보다 오름폭이 줄었고, 전월 대비로는 0.2% 내렸습니다. 근원 CPI(식품·에너지 제외)는 0.8%로 같았습니다. 생산자물가(PPI)는 5.3% 올랐지만 전월 대비로는 0.3% 하락해 비철금속·원유 가격 하락이 반영됐습니다. 데이터 저장장치(+40.3%)·태블릿(+27.6%)·컴퓨터(+22.9%) 등 전자제품 값이 크게 뛴 것이 눈에 띕니다.
+WHY: AI 수요발 메모리 가격 상승이 소비자 물가까지 번지는 모습 — 반대로 원자재 가격은 꺾이고 있어 중국발 인플레이션 압력은 정점을 지나는 신호로 볼 수 있습니다.
+SRC: [Longbridge](https://longbridge.com/en/news/308140507) · [People's Daily](http://en.people.cn/n3/2026/1209/c90000-20527565.html)
+### ④ [에너지] 브렌트유 1.2% 내려 90달러 아래로…미국 전략비축유는 1982년 이후 최저
+12/9 브렌트유는 1.2% 하락한 배럴당 89.70달러, WTI는 0.3% 내린 82.01달러에 마감했습니다. 미국 상업용 원유 재고가 240만 배럴, 경유 재고가 590만 배럴 늘어난 데다 연준의 금리 인상이 원자재 전반에 부담이 됐습니다. 한편 전략비축유(SPR)는 340만 배럴 빠져 1982년 이후 최저 수준으로 내려갔습니다.
+WHY: 단기 재고는 넉넉하지만 비상용 비축유는 바닥 — 호르무즈 해협 같은 공급 충격이 다시 오면 미국의 완충 여력이 작다는 뜻입니다.
+SRC: [Rigzone](https://www.rigzone.com/news/oil_steadies_in_light_trading-09-dec-2026-185277-article)
+
+## 2) 금융시장
+### ① 美 증시, 금리 인상에 장중 1.4% 빠졌다가 보합 마감…마이크론 +11%, 마이크로소프트 -4%
+12/9 S&P500은 +0.01%(7,258.07), 나스닥은 +0.16%, 다우는 -0.01%로 사실상 제자리였습니다. 금리 결정 직후 S&P500이 장중 1.4%까지 밀렸지만 기자회견 이후 회복했습니다. 마이크론은 미국 반도체지원법(CHIPS Act) 보조금에 묶여 있던 자사주 매입 제한이 풀리자 350억 달러 이상으로 매입 한도를 늘려 11.1% 급등했고, 마이크로소프트는 EU의 클라우드 규제 지정 등이 겹치며 4% 하락했습니다. 장 마감 후 브로드컴은 호실적으로 시간외 약 3% 올랐습니다.
+WHY: 금리 인상이 이미 주가에 반영됐다는 신호 — 이제 시장의 시선은 오늘 밤 CPI와 다음 주 마이크론 실적으로 옮겨갑니다.
+SRC: [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/) · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-flat-fed-hike-10-year-yield-4-92-percent-december-9-2026) · [Investing.com](https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469)
+### ② 코스피 1.27% 내려 5,260…FOMC 경계에 외국인 9,220억 매도, 반도체 약세
+코스피는 1.27% 하락한 5,260.88, 코스닥은 0.67% 내린 724.63으로 마감했습니다. 외국인이 약 9,220억원, 기관이 약 3,720억원을 팔았고 개인만 약 3,440억원을 샀습니다. SK하이닉스(-3.07%)와 삼성전자(-2.51%)가 지수를 끌어내렸고, 삼성전자의 모덱서스 인수 소식에 자동차부품 업종(+5.31%)과 현대모비스(+8.99%)는 크게 올랐습니다.
+WHY: 외국인 순매도가 나흘째 이어지는 중 — 미국 금리 이벤트를 넘긴 오늘, 선물·옵션 동시만기와 함께 매도세가 멈추는지가 관건입니다.
+SRC: [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html) · [서플(연합뉴스)](https://supple.kr/news/cmxftit5b00woffe84xlrja41)
+### ③ 채권: 한은 1.5조 '깜짝' 국고채 매입에 장기금리 급락…美 10년물도 4.9%대로
+한국은행이 1조5,000억원어치 국고채 단순매입(Outright Purchase)을 실시하고, 재정경제부가 내년 20·30·50년 장기 국고채 발행 비중을 30±5%로 5%p 낮추면서 국고채 금리가 전 구간 하락했습니다. 국고 3년물은 4.2bp 내린 3.640%, 20년물은 3.915%로 7개월 만에 가장 낮았습니다. 미국에서도 금리 인상 뒤 10년물이 4.9%대로 내려가며 장단기 금리차가 줄었습니다.
+WHY: '물가는 연준이 잡는다'는 믿음에 장기금리가 오히려 하락 — 국내에선 한은 매입이 만기 상환에 따른 기술적 조치라 추가 강세는 제한적일 수 있습니다.
+SRC: [이투데이](https://www.etoday.co.kr/news/view/2658987) · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-flat-fed-hike-10-year-yield-4-92-percent-december-9-2026)
+### ④ 금 1.8%·비트코인 6% 급등…비트코인 일주일 만에 5만 달러 회복, 엔화는 161엔대로 약세
+12/9 금값은 1.79% 오른 온스당 3,864.90달러로, 장 마감 직전 매수세가 몰렸습니다. 비트코인은 6% 넘게 올라 약 5만280달러로 일주일 만에 5만 달러를 넘었습니다. 엔/달러 환율은 161.1엔대로 올라(엔화 약세) 일본 정부가 '높은 긴장감을 갖고 지켜보고 있다'며 시장 개입 가능성을 내비쳤습니다.
+WHY: 달러 약세 속 대체자산으로 돈이 돌아오는 모습 — 엔화가 160엔을 넘어 머물면 일본 당국의 개입이 다음 변수입니다.
+SRC: [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/) · [BabyPips](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09)
+
+## 3) 국제 산업·기업
+### ① [AI·반도체] 브로드컴, 분기 매출 354억 달러(+97%)…AI 칩 매출 3.5배, 다음 분기 387억 달러 전망
+브로드컴의 회계연도 4분기 매출은 354억 달러로 1년 전보다 97% 늘어 시장 예상(349억 달러)을 넘었습니다. 구글 등 빅테크용 맞춤형 AI 칩 매출이 223억 달러로 245% 늘었습니다. 다음 분기 매출 전망은 약 387억 달러로 시장 예상(약 370억 달러)을 크게 웃돌았고, AI 반도체 매출은 260억 달러로 제시했습니다. 주가는 시간외 거래에서 약 2.9% 올랐습니다.
+WHY: 엔비디아 회계 이슈로 흔들린 AI 반도체 투자심리에 '수요는 여전하다'는 확인 — HBM을 공급하는 국내 메모리 업체에도 긍정적인 신호입니다.
+DEAL: 4분기 매출 354억 달러(예상 349억 달러) · 조정 EPS 3.91달러(예상 3.83달러) · AI 반도체 매출 223억 달러(+245%) · 1분기 매출 가이던스 약 387억 달러(컨센서스 약 369.8억 달러) · 1분기 AI 매출 가이던스 260억 달러 · 멀티플: 확인 불가
+SRC: [Investing.com](https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469) · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-flat-fed-hike-10-year-yield-4-92-percent-december-9-2026)
+### ② [항공우주·PEF·M&A] 英 멜로즈(GKN 에어로스페이스), 어드벤트·베인캐피탈의 88억 파운드 인수 제안에 '수용 의향'
+에어버스·보잉에 날개·동체 부품을 공급하는 GKN 에어로스페이스의 모회사 멜로즈가 12/9 미국 사모펀드(PEF) 어드벤트·베인캐피탈 컨소시엄의 인수 제안을 공개했습니다. 주당 최대 705.4펜스로 전날 종가보다 31% 높고, 정식 제안이 오면 이사회가 만장일치로 추천할 의향이 있다고 밝혔습니다. 주가는 23% 넘게 올랐고, 영국 인수 규정상 컨소시엄은 1월 6일까지 정식 제안 여부를 정해야 합니다.
+WHY: 항공기 수요 회복기에 PEF가 상장 항공부품사를 통째로 사들이는 '테이크프라이빗(Take-private)' — 유럽 방산·항공 자산에 대한 사모자본의 높은 관심을 보여줍니다.
+DEAL: 제안가 주당 최대 705.4펜스 · 프리미엄 31.3%(12/8 종가 537.4펜스 대비) · 지분가치 약 87.9억 파운드(약 114.4억 달러) · 인수자: 어드벤트·베인캐피탈 컨소시엄 · 정식 제안 시한 2027년 1월 6일 · 대가 구성(현금·배당)·인수금융·EV: 확인 불가
+SRC: [Euronext(Reuters)](https://live.euronext.com/en/financial-news/gkn-aerospace-owner-melrose-open-11-billion-buyout-advent-bain-consortium) · [Investing.com](https://za.investing.com/news/stock-market-news/melrose-shares-soar-as-board-signals-openness-to-adventbain-114-billion-bid-4618946)
+### ③ [클라우드·규제] EU, 아마존 AWS·마이크로소프트 애저를 '게이트키퍼'로 지정…6개월 안에 규정 준수해야
+유럽연합(EU) 집행위원회가 12/9 디지털시장법(DMA, Digital Markets Act)에 따라 AWS와 애저를 클라우드 분야 첫 '게이트키퍼(Gatekeeper, 시장 지배적 관문 사업자)'로 지정했습니다. 두 회사는 6개월 안에 DMA 의무를 모두 지켜야 하며, 클라우드의 불공정 관행에 기존 규정이 충분한지 따지는 별도 조사도 진행 중입니다. 마이크로소프트 주가는 이날 약 4% 내렸습니다.
+WHY: 클라우드는 빅테크 AI 투자의 '돈줄' — 고객 이전(락인) 제한 등이 생기면 유럽 클라우드 수익성과 가격 정책에 영향을 줄 수 있습니다.
+SRC: [Yahoo Finance](https://finance.yahoo.com/news/eu-designates-aws-azure-gatekeepers-113252698.html) · [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/)
+
+## 4) 국내 산업·기업
+### ① [전자·M&A] 삼성전자, 美 냉각업체 모덱서스 145억 달러(약 19조원) 현금 인수 본계약…하만의 1.8배, 사상 최대
+삼성전자가 12/9 미국 위스콘신의 데이터센터 냉각 설비업체 모덱서스 솔루션스(옛 모딘) 지분 100%를 약 145억 달러에 인수하는 계약을 발표했습니다(12/6 '임박' 보도의 본계약). 2016년 하만(80억 달러)의 1.8배로 한국 기업의 해외 인수 중 최대이며, 모덱서스는 기존 경영진·본사를 유지한 독립 자회사로 운영됩니다. AI 서버의 발열을 식히는 액체냉각 등 인프라로 반도체 밖 성장동력을 확보하려는 것이지만, 발표 당일 삼성전자 주가는 2.51% 내렸습니다.
+WHY: 메모리 호황으로 쌓은 현금을 'AI 데이터센터 인프라'로 옮기는 첫 대형 베팅 — 87%에 이르는 프리미엄이 정당화되려면 데이터센터 매출이 지금 속도로 계속 커져야 합니다.
+DEAL: 지분가치 약 144.6억 달러(약 19.02조원), 지분 100% · 주당 267.35달러 전액 현금 · 프리미엄 약 87%(인수설 보도 전 금요일 종가 대비, 블룸버그) · 모덱서스 3분기 데이터센터 매출 4.4억 달러(+95%), 영업이익 6,120만 달러(+70%) · 데이터센터 연매출 2024회계연도 2.9억 달러 → 2026회계연도 약 11억 달러 · 종결 예상 2027년 중반(주주 3분의 2 이상 승인·규제 승인 조건) · EV/EBITDA 등 멀티플·자문사: 확인 불가
+SRC: [삼성전자 뉴스룸](https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth) · [TrendForce](https://www.trendforce.com/news/2026/12/09/news-samsung-to-buy-modexus-for-14-5b-in-record-deal-expanding-ai-cooling-footprint/) · [코리아헤럴드](https://www.koreaherald.com/article/10964317) · [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html)
+### ② [정유·M&A] 세계 최대 원유 트레이더 비톨, SK인천석유화학 지분 절반 이상에 2조원 투자 추진…SK이노와 공동경영
+SK이노베이션이 100% 자회사 SK인천석유화학을 스위스계 에너지 트레이딩 기업 비톨(Vitol)과 공동경영하는 방안을 추진 중이라고 12/9 보도됐습니다. 비톨이 지분 50% 이상을 약 2조원에 사들이는 구조로, 연내 주식매매계약(SPA) 체결이 목표입니다. SK이노베이션 측은 '확정된 사안은 없다'고 밝혔습니다.
+WHY: 석유화학 구조조정기에 정유 자산 일부를 팔아 현금을 확보하고, 비톨의 원유 조달·판매망을 얻는 '재무+전략' 거래 — 성사되면 SK이노의 차입 부담이 줄어듭니다.
+DEAL: 대상 지분 50% 이상 · 투자 규모 약 2조원 · 기업가치(밸류에이션) 약 4조원 · 신주·구주 구성: 확인 불가 · SK인천석화 3분기 매출 2조9,587억원, 영업이익 2,703억원 · 원유 처리능력 하루 37.5만 배럴 · 목표: 연내 SPA · 자문사: 확인 불가
+SRC: [서울경제(시그널)](https://m.sedaily.com/article/20124641) · [메트로서울](https://www.metroseoul.co.kr/article/20261209500952)
+### ③ [농기계·M&A] '농슬라' 대동, 경영권 매각 착수…차입금 1조원 중 8,500억원이 1년 안에 만기
+국내 최대 농기계 업체 대동의 김준식 회장 등 최대주주 측이 지분 약 35%의 경영권 매각을 추진하는 것으로 알려졌습니다. 북미 농기계 수요 부진과 미국 관세로 1~3분기 누적 영업이익이 79억원으로 83.3% 줄었고, 연결 차입금은 1조660억원에 이릅니다. 회사는 임원 보수 최대 50% 삭감, 희망퇴직, 제주 토지 등 자산 매각을 진행 중이며, 지난달 563억원 유상증자도 결정했습니다.
+WHY: 차입금이 시가총액의 8배에 가까운 '부실 매물(Distressed M&A)' — 인수자는 지분 값보다 채무 조정 조건을 먼저 따져야 하는 구조입니다.
+DEAL: 매각 대상 최대주주 측 지분 약 34.59% · 시가총액 약 1,330억원 · 연결 총차입금 1조660억원(1년 내 만기 약 8,500억원, 79.7%) · 최근 유상증자 563억원 · 1~3분기 영업이익 79억원(-83.3%) · 일부 사채 기한이익상실 조항 → 채권단 채무조정 필요 · 매각 주관사·인수 후보: 확인 불가
+SRC: [서울경제TV](https://www.sentv.co.kr/article/view/sentv202612090109) · [딜사이트](https://dealsite.co.kr/articles/174341)
+### ④ [IPO] 공모주 한파 계속: 인터엑스 공모가 밴드 하단보다 20% 낮춰, 다비오도 하단 미달…마더스제약은 철회
+제조 AI 기업 인터엑스는 기관 수요예측에서 참여 기관의 57%가 희망 범위 하단(1만원) 미만을 써내 공모가를 8,000원으로 확정했습니다. 위성영상 분석 기업 다비오도 하단(1만2,300원)을 밑도는 1만원으로 정했고, 마더스제약은 청약 하루 전인 12/7 '적정 가치를 평가받기 어렵다'며 상장을 철회했습니다. 반면 보안기업 엔키화이트햇은 공모가를 희망 범위 상단으로 정해 내일(12/11) 코스닥에 상장합니다.
+WHY: 상장 후 주가 부진이 공모가 '할인'으로 되돌아오는 악순환 — 연말 IPO 주관 실적을 채우려는 증권사와 회수를 서두르는 투자자 모두에게 부담입니다.
+DEAL: 인터엑스: 희망밴드 1만~1.3만원 → 확정 8,000원(하단 대비 -20%), 수요예측 참여 386곳 중 258곳 하단 미만 · 다비오: 밴드 1만2,300~1만6,600원 → 확정 1만원, 참여 317곳 중 220곳 하단 미만, 대표주관 대신증권 · 마더스제약: 밴드 1만1,000~1만4,500원, 공모 240만 주(264억~348억원) 철회 · 엔키화이트햇: 공모가 상단 확정, 12/11 상장
+SRC: [서울경제(시그널)](https://m.sedaily.com/article/20124274) · [히트뉴스](https://www.hitnews.co.kr/news/articleView.html?idxno=81441) · [연합뉴스](https://www.yna.co.kr/view/AKR20261209145800008)
+
+## 🗓 이번 주 체크할 일정
+- 12/10(목) 22:30(한국시간) 미국 11월 CPI(예상: 전월 대비 -0.1%, 근원 +0.2%) / 국내 선물·옵션 동시만기 / 국고채 지표물 교체(국고채 25.2조원 만기) — [FinancialJuice](https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/) · [이투데이](https://www.etoday.co.kr/news/view/2658987)
+- 12/11(금) 엔키화이트햇 코스닥 상장 / 미국 연방정부 예산 시한 — [연합뉴스](https://www.yna.co.kr/view/AKR20261209145800008)
+- 다음 주: 12/17 마이크론 실적(자사주 매입 350억 달러+), ECB·영란은행 회의 / 12/18 일본은행(1.5% 인상 계획 보도) / 12/21 인터엑스 코스닥 상장 — [Vista Global](https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/) · [핀포인트뉴스](https://www.pinpointnews.co.kr/news/articleView.html?idxno=512181)
+- 연내: SK이노-비톨 SK인천석화 SPA 목표 / 2027년 1/6 멜로즈 정식 인수제안 시한, 1/26~27 FOMC — [서울경제](https://m.sedaily.com/article/20124641) · [Euronext(Reuters)](https://live.euronext.com/en/financial-news/gkn-aerospace-owner-melrose-open-11-billion-buyout-advent-bain-consortium) · [BabyPips](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09)
