@@ -1,0 +1,99 @@
+TITLE: Daily Brief · 2026년 12월 12일 (토)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/11(금) 한국·미국 장 마감 및 12/12 오전 7시 30분(KST)까지 보도 · 주말 휴장
+SUM: 'AI 데이터센터 자금난' 충격에 12/11 코스피가 5.36% 폭락해 5,064로 마감했고, 외국인은 하루에 2조7천억원을 팔았습니다. 같은 날 밤 미국은 나스닥이 1.1% 반등했고, 이스라엘 네타냐후 총리 퇴진과 미 하원의 이란 전쟁 제동 결의로 국제유가는 6% 급락했습니다. 국내에서는 한국투자금융지주가 카디프생명 지분 100% 인수 계약을 맺어 생명보험업에 진출합니다.
+SNAP:
+코스피|5,064.32|-5.36%|12/11 · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744)
+코스닥|707.88|-3.53%|12/11 · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744)
+S&P 500|7,066.17|+0.28%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+나스닥 종합|23,587.96|+1.09%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+다우|48,993.88|-0.31%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+VIX(변동성지수)|23.31|-11.12%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+미 국채 2년|약 4.71%|-4bp|12/11 장중 · [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/)
+미 국채 10년|4.883%|-4.6bp|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+국고채 3년|3.555%|-7.3bp|12/11 · [서플](https://supple.kr/news/cmxip4egp5mo0vrxh1lo1exll)
+국고채 10년|3.642%|-8.8bp|12/11 · [서플](https://supple.kr/news/cmxip4egp5mo0vrxh1lo1exll)
+원/달러|1,327.7원|+6.5원|12/11 주간 종가 · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744)
+달러인덱스(DXY)|확인 불가|21개월 고점에서 소폭 하락|12/11 · [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/)
+WTI|$77.01|-5.98%|12/11 1월물 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+브렌트|약 $84.6|약 -6.2%|12/11 장 후반 · [Nacionale](https://www.nacionale.com/en/articles/why-are-oil-prices-falling-today-december-11-brent-lowest-since-august-iran-war)
+금|$3,747.70|+0.05%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+비트코인|약 $46,632|-1.47%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+외국인 코스피 순매수|약 -2조6,918억원|6거래일 연속 순매도|12/11 · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744)
+
+NOTE: ※ 주말(토·일)은 국내외 증시가 쉬어 12/11(금) 종가 기준입니다. 미 국채 2년물과 브렌트유는 종가를 확인하지 못해 장중 수치를 적었고, 달러인덱스 수준은 확인하지 못했습니다.
+## 1) 거시경제
+### ① [미국] 셧다운 시한 오늘 오후 2시(한국시간)…상원, 임시예산 절차표결 85대 14 통과했지만 최종 표결 지연
+미국 연방정부 예산은 현지시간 12/11(금) 자정, 한국시간으로 오늘(12/12) 오후 2시에 끊깁니다. 상원은 하원이 넘긴 임시예산안(CR, Continuing Resolution)을 85대 14로 절차표결에서 통과시켜 3월 19일까지 정부를 운영할 길을 열었습니다. 다만 릭 스콧 상원의원이 '서머타임(일광절약시간) 영구화'를 함께 처리하자고 요구하는 등 한 명만 반대해도 최종 표결이 늦어질 수 있어, 주말 사이 짧은 예산 공백이 생길 가능성도 남아 있습니다.
+WHY: 트럼프 대통령과 민주당 지도부 모두 지지해 통과 자체는 유력 — 공백이 생겨도 짧을 전망이지만, 3월에 같은 대치가 반복됩니다.
+SRC: [Political.org](https://political.org/2026/12/11/senate-advances-house-passed-stopgap-bill-85-14-as-shutdown-deadline-nears-trump-says-putin-agreed-to-holiday-ceasefires-in-ukraine/) · [CNBC](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html) · [Spokesman-Review](https://www.spokesman.com/stories/2026/dec/11/senate-tees-up-vote-to-avert-shutdown-but-daylight/)
+### ② [지정학] 이스라엘 네타냐후 퇴진·美 하원 '이란 전쟁 제동' 결의…러-우 연말 휴전 합의설까지
+이스라엘 의회(크네세트)가 12/10 가디 아이젠코트 전 합참의장이 이끄는 새 정부를 58대 50으로 승인해, 최장수 총리 네타냐후가 물러났습니다. 같은 날 미국 하원은 의회 승인 없이 이란과의 전쟁을 계속하지 못하게 하는 전쟁권한 결의안을 213대 208로 가결했습니다. 트럼프 대통령은 푸틴 대통령이 12/31~1/2, 1/6~1/8 두 차례 연휴 휴전에 동의했다고 밝혔지만, 우크라이나 측은 아직 확인하지 않았습니다.
+WHY: 중동·우크라이나 긴장이 동시에 누그러질 수 있다는 기대에 유가가 하루 6% 빠졌습니다 — 물가 부담이 줄면 각국 긴축 속도에도 영향을 줄 수 있습니다.
+SRC: [Euronews](https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu) · [Nacionale](https://www.nacionale.com/en/articles/why-are-oil-prices-falling-today-december-11-brent-lowest-since-august-iran-war) · [Euronext(Reuters)](https://live.euronext.com/en/financial-news/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster) · [Political.org](https://political.org/2026/12/11/senate-advances-house-passed-stopgap-bill-85-14-as-shutdown-deadline-nears-trump-says-putin-agreed-to-holiday-ceasefires-in-ukraine/)
+### ③ [한국] 12월 1~10일 수출 377억 달러(+83.4%) '역대 최대'…반도체가 243.8% 늘어 절반 차지
+관세청에 따르면 12월 초순(1~10일) 수출은 376억7,000만 달러로 1년 전보다 83.4% 늘어 같은 기간 기준 역대 최대였습니다. 반도체 수출이 181억2,000만 달러로 243.8% 급증해 전체 수출의 48.1%를 차지했고, 중국(+135.7%)·미국(+81.0%) 수출이 크게 늘었습니다. 수입은 28.7% 늘었고, 열흘 동안 무역흑자는 111억3,000만 달러였습니다.
+WHY: 주가는 'AI 투자 둔화' 우려로 폭락했지만 실제 메모리 수출은 아직 폭발적 — 시장 걱정과 실물 숫자 사이의 간극이 커졌습니다.
+SRC: [이투데이](https://www.etoday.co.kr/news/view/2659765) · [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150068.html)
+### ④ [국제] 다음 주 '중앙은행 슈퍼위크': ECB·영란은행·일본은행 모두 금리 인상 예상
+로이터 설문에서 이코노미스트 73명 전원이 유럽중앙은행(ECB)이 12/17 예금금리를 2.50%에서 2.75%로 올릴 것으로 내다봤습니다(유로존 11월 물가 3.7%). 같은 날 영란은행(BoE)도 인상 확률이 90% 가까이 반영돼 있고, 일본은행(BOJ)은 12/18 기준금리를 1.25%에서 1.50%로 올릴 계획이라고 정부에 전한 것으로 보도됐습니다.
+WHY: 미국에 이어 유럽·일본까지 동시에 긴축 — 특히 엔화 금리 상승은 '엔 캐리 트레이드' 청산을 통해 글로벌 증시 변동성을 키울 수 있습니다.
+SRC: [Global Banking & Finance(Reuters)](https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/) · [investingLive](https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/) · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+
+## 2) 금융시장
+### ① 코스피 5.36% 폭락해 5,064…매도 사이드카 발동, 외국인 2.7조원 '투매'
+12/11 코스피는 286.77포인트(-5.36%) 내린 5,064.32, 코스닥은 3.53% 내린 707.88로 마감했습니다. 장 시작 7분 만에 프로그램 매도를 5분간 멈추는 매도 사이드카가 발동됐고, 외국인은 약 2조6,918억원을 순매도해 6거래일 연속 '팔자'였습니다(개인 약 2조3,549억원 순매수). SK하이닉스(-8.12%)·삼성전자(-5.89%)와 하나금융(-9.16%) 등 은행주가 크게 빠졌고, 상승 종목은 91개, 하락 종목은 789개였습니다.
+WHY: 영국 엔스케일의 앤트로픽 데이터센터 공사 중단과 미국 추가 금리 인상 우려가 겹친 결과 — 증권가는 5,000선 부근에서 저가 매수와 증시안정기금 가능성을 거론합니다.
+SRC: [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744) · [머니투데이](https://www.mt.co.kr/stock/2026/12/11/2026121116074878068) · [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209)
+### ② 美 증시 12/11 엇갈린 반등: 나스닥 +1.1%·S&P +0.3%, 다우 -0.3%…메타 5%·브로드컴·마이크론 6%대 상승
+전날 올해 가장 광범위한 매도세 이후 미국 증시는 기술주 중심으로 일부 반등했습니다. JP모건이 메타·알파벳·아마존을 2027년 최선호 인터넷주로 꼽으며 메타가 약 5% 올랐고, 반도체주도 브로드컴·마이크론이 6% 넘게 오르는 등 되돌림이 나왔습니다. 반면 다우는 0.31% 내렸고, 변동성지수(VIX)는 23.31로 11% 낮아졌습니다.
+WHY: 반등 폭이 전날 낙폭(나스닥 -3.0%)의 3분의 1 수준 — 월요일(12/14) 오라클 실적이 'AI 자금' 우려를 가를 다음 분수령입니다.
+SRC: [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/) · [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/)
+### ③ 채권 강세: 국고채 3년 3.555%(-7.3bp)·10년 3.642%(-8.8bp)…원/달러는 1,327.7원으로 6.5원 상승
+주식을 팔고 안전자산인 채권을 사는 흐름이 강해지며 국고채 금리가 전 구간 크게 내렸고, 30년물도 9.0bp 내린 3.801%였습니다. 미 국채 10년물 금리도 4.6bp 내린 4.883%, 2년물은 장중 4.71% 부근이었습니다. 외국인 주식 매도로 원/달러 환율은 6.5원 오른 1,327.7원에 주간 거래를 마쳤습니다.
+WHY: 금리 하락은 대출 금리에는 반가운 신호지만, 환율 상승과 함께 나타난 '위험 회피' 신호이기도 합니다.
+SRC: [서플](https://supple.kr/news/cmxip4egp5mo0vrxh1lo1exll) · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744) · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+### ④ 국제유가 하루 6% 급락, WTI 77달러로 8월 이후 최저…금은 보합, 비트코인 4.6만 달러대
+WTI는 5.98% 내린 배럴당 77.01달러로 8월 초 이후 가장 낮았고, 브렌트도 장 후반 84달러대까지 내려 두 유종 모두 2주 연속 주간 하락이 예상됐습니다. 호르무즈 해협 유조선 통행이 늘어난 점과 주가 급락에 따른 수요 우려도 더해졌습니다. 금은 온스당 3,747.70달러로 보합, 비트코인은 1.47% 내린 약 4만6,632달러였습니다.
+WHY: 유가 하락은 물가에 긍정적이지만, 해협 통행 정상화는 아직 보장되지 않아 '평화 기대'가 꺾이면 반등할 수 있습니다.
+SRC: [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/) · [Euronext(Reuters)](https://live.euronext.com/en/financial-news/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster) · [Nacionale](https://www.nacionale.com/en/articles/why-are-oil-prices-falling-today-december-11-brent-lowest-since-august-iran-war)
+
+## 3) 국제 산업·기업
+### ① [유통·M&A] 서클K 모회사 쿠슈타르, 폴란드 편의점 1위 자브카 86억 달러 인수 완료…CVC 등 PEF 회수
+캐나다 편의점 기업 알리망타시옹 쿠슈타르(Couche-Tard)가 폴란드·루마니아에서 1만3,000여 개 매장을 운영하는 자브카(Żabka)의 지분 약 95.6%를 공개매수로 확보해 인수를 마무리했습니다. 7월 발표된 거래로, 폴란드 경쟁당국과 EU 외국보조금 심사를 거쳐 12/10 종결됐습니다. 지분 약 57%를 갖고 있던 사모펀드(PEF) CVC캐피털파트너스·파트너스그룹 등이 공개매수에 응해 투자금을 회수했습니다.
+WHY: 북미 편의점 1위가 '고성장 유럽 편의점'을 사들인 대형 크로스보더 딜 — PEF 입장에서는 상장 후 전략적 투자자에게 통째로 넘기는 대형 엑시트 사례입니다.
+DEAL: 주당 32즐로티(약 8.48달러) 전액 현금 · 지분가치 약 326억 즐로티(약 86억 달러) · 확보 지분 95.58%(9억5,871만 주) · 자브카 연매출 약 74억 달러, 조정 EBITDA 약 11억 달러(마진 14.8%) · 지분가치/EBITDA 약 7.8배(단순 역산, EV 기준 아님) · 인수금융 약 68억 유로 인출(JP모건 주선) · 자문: JP모건(쿠슈타르)·골드만삭스(자브카) · 인수 프리미엄: 확인 불가
+SRC: [Acquisitions News](https://www.acquisitionsnews.com/deals/alimentation-couche-tard-zabka) · [Newswire(쿠슈타르 보도자료)](https://newswire.ca/news-releases/alimentation-couche-tard-announces-agreement-to-acquire-controlling-stake-in-zabka-group-and-launches-voluntary-tender-offer-883139202.html)
+### ② [미디어·스포츠] 넷플릭스, 2030·2034 월드컵 美 중계권 최대 40억 달러에 확보…폭스·아마존 제쳐
+넷플릭스가 2030년과 2034년 남자 월드컵의 미국·캐나다 영어·스페인어 중계권을 따낸 것으로 보도됐습니다. 폭스-유니비전 공동 컨소시엄과 아마존 프라임비디오를 제쳤고, 폭스스포츠는 2026년 대회 이후 중계권을 갖지 못하게 됐다고 밝혔습니다. 넷플릭스와 국제축구연맹(FIFA)은 아직 공식 발표를 하지 않았습니다.
+WHY: 세계 최대 스포츠 이벤트가 TV 대신 구독형 스트리밍으로 — 방송사 광고 수익 구조와 스포츠 중계권 가치 평가에 큰 변화입니다.
+DEAL: 보도 금액 37.5억~40억 달러(2개 대회) · 2위 입찰자보다 약 7억 달러 높게 제시 · 경쟁: 폭스-유니비전, 아마존 · 대회당 약 19억~20억 달러(단순 역산) · 공식 계약 조건: 확인 불가
+SRC: [Fox 9](https://www.fox9.com/news/netflix-acquires-us-rights-2030-2034-fifa-world-cups-4b-deal-putting-games-behind-paywall) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox) · [CNBC](https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html)
+### ③ [유통·주식발행] 게임스탑, 최대 6억 주 '수시 유상증자(ATM)' 등록…주가 14% 급락, 이베이 인수 자금 용도
+게임스탑이 시장 가격으로 수시로 새 주식을 팔 수 있는 ATM(At-the-Market) 방식으로 최대 6억 주를 발행하겠다고 신고했습니다. 현재 발행주식(약 5억500만 주)보다 많아 전량 발행 시 주식 수가 두 배 넘게 늘어나며, 회사는 이베이 인수 추진에 쓸 수 있다고 밝혔습니다. 같은 주 3분기 영업이익은 역대 3분기 최대(약 1억6,400만 달러)였고, 보유 비트코인 약 3,858개를 팔아 정리했습니다.
+WHY: 주가가 높을 때 주식을 찍어 현금을 확보하는 전략 — 기존 주주에게는 큰 지분 희석이라 주가가 바로 반응했습니다.
+DEAL: 발행 한도 6억 주(기존 약 5.05억 주 대비 119%, 단순 역산) · 현 주가 기준 전량 발행 시 약 130억 달러(보도 추정) · 판매 대리인: 제프리스 · 이베이 측은 5월 주당 125달러(현금+주식) 제안 거절 · 게임스탑 보유 이베이 주식 약 4,340만 주 · 주가 시간외 약 21.70달러(-14%)
+SRC: [investingLive](https://investinglive.com/stocks/gamestop-s-big-week-record-profit-bitcoin-exit-and-a-plan-to-double-its-share-count/) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-11/gamestop-shares-plummet-on-plans-to-offer-600-million-shares)
+
+## 4) 국내 산업·기업
+### ① [금융·M&A] 한국투자금융지주, 카디프생명 지분 100% 인수 계약…생명보험업 첫 진출
+한국투자금융지주가 BNP파리바카디프(85%+1주)와 신한은행(15%-1주)이 가진 카디프생명 지분 전부를 사는 주식매매계약(SPA)을 12/11 체결했습니다. 카디프생명은 2002년 설립된 저축성·변액보험 중심 생보사로, 한투는 증권·자산운용 역량을 묶어 노후·장기 자산관리 상품을 키울 계획입니다. KDB생명 인수 협상이 지난달 결렬된 뒤 곧바로 방향을 튼 거래로, 금융당국 대주주 변경 승인을 거쳐 2027년 상반기 종결이 목표입니다.
+WHY: '증권 중심' 한투가 보험을 더해 종합금융그룹 모양을 갖추는 첫발 — 다만 적자 소형사라 인수 후 자본 확충 여부가 관건입니다.
+DEAL: 인수가: 공식 미공개(11월 보도 기준 100% 약 850억원 거론) · 카디프생명 자산 3조원·자본 2,081억원(9월 말) · 3분기 누적 순손실 109억원 · 거론가 기준 P/B 약 0.4배(단순 역산) · 신한은행 보유 지분 장부가 3분기 94억원(손상차손 235억원 반영) · 자문사·인수 재원: 확인 불가
+SRC: [비즈워치](https://news.bizwatch.co.kr/article/market/2026/12/11/0019) · [서플](https://supple.kr/news/cmxjj4hedkqzivrxh9wtnk5k7) · [MTN](https://news.mtn.co.kr/article/2026111820275352950)
+### ② [외식·PEF·M&A] 한화갤러리아, '파이브가이즈' 운영사 지분 매각…H&Q코리아가 523억원 투입해 91% 확보
+한화갤러리아 이사회가 12/10 햄버거 브랜드 파이브가이즈의 국내 운영사 에프지코리아 경영권을 사모펀드(PEF) H&Q코리아에 넘기는 안을 의결했습니다. 2023년 국내에 들여온 지 약 3년 반 만으로, 계약은 12/14, 거래 종결은 12/30 예정입니다. 다만 미국 본사와 새 주인 사이의 가맹계약 등 선행 조건에 따라 일정이 바뀔 수 있습니다.
+WHY: 대기업이 키운 해외 외식 브랜드를 PEF가 넘겨받는 '브랜드 운영권' 거래 — 가맹 본사 동의가 딜의 핵심 조건입니다.
+DEAL: 구주 200만3,900주 약 350억원 · 신주(전환우선주) 99만 주 약 173억원 · H&Q 총 투입 약 523억원 · 지분율 H&Q 91% / 한화갤러리아 9% · 전체 지분가치 약 575억원(보도 기준) · 매출·EBITDA·멀티플: 확인 불가
+SRC: [시사저널](https://www.sisajournal.com/news/articleView.html?idxno=397244)
+### ③ [IPO] 폭락장 속 엔키화이트햇 상장 첫날 공모가 대비 239% 급등…수요예측 933대 1
+코스피가 5% 넘게 빠진 12/11, 사이버보안 기업 엔키화이트햇은 코스닥 상장 첫날 공모가(1만6,500원)보다 239.39% 오른 5만6,000원에 마감했습니다. 시초가는 4만150원이었고, 앞서 기관 수요예측에서 933대 1의 경쟁률로 공모가를 희망범위 상단에 확정했습니다. 최근 다른 공모주들이 공모가를 하단 아래로 낮추는 것과 대조적입니다.
+WHY: 공모주 시장의 '양극화' — 테마와 몸집이 작은 종목에 돈이 몰리지만, 의무보유 확약 비율이 1.78%로 낮아 단기 매물 부담도 큽니다.
+DEAL: 희망밴드 1만3,000~1만6,500원 → 확정 1만6,500원(상단) · 수요예측 933.57대 1(1,920개 기관) · 공모금액 약 278억원(단순 역산) · 공모가 기준 시총 약 1,749억원 · 의무보유 확약 1.78% · 청약 인수회사: 신영증권
+SRC: [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744) · [알파스퀘어](https://alphasquare.co.kr/home/insight/posts/75d9d8cf-2a86-4396-99ad-8ba20fa1dea9)
+
+## 🗓 이번 주 체크할 일정
+- 12/12(토) 오후 2시(한국시간) 미국 임시예산 시한 — 상원 최종 표결 / 12/14(월) 파이브가이즈 매각 계약 예정 — [Political.org](https://political.org/2026/12/11/senate-advances-house-passed-stopgap-bill-85-14-as-shutdown-deadline-nears-trump-says-putin-agreed-to-holiday-ceasefires-in-ukraine/) · [시사저널](https://www.sisajournal.com/news/articleView.html?idxno=397244)
+- 12/14(월) 일본 단칸(기업심리) / 美 오라클 분기 실적(장 마감 후) / 12/14~15 G20 계기 미·중 정상회담 — [Oracle IR](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx) · [GO Markets](https://gomarkets.com/en-eu/articles/december-2026-apac-market-calendar-key-rba-boj-china-and-fed-dates-to-watch) · [머니투데이](https://www.mt.co.kr/stock/2026/12/11/2026121116074878068)
+- 12/14(월)~15(화) 제논·태석광학·엠디에스코리아·KTE 공모주 청약 / 12/15 앤트로픽 주식 약 21% 보호예수 해제, 중국 11월 소매판매·산업생산 — [글래스월렛](https://glasswallet.com/blog/2026-12-ipo-schedule/) · [GO Markets](https://gomarkets.com/en-eu/articles/december-2026-apac-market-calendar-key-rba-boj-china-and-fed-dates-to-watch)
+- 12/17(목) ECB(2.75%로 인상 예상)·영란은행 회의, 마이크론 실적 / 12/18(금) 일본은행 결정(1.50% 인상 계획 보도) — [Global Banking & Finance](https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/) · [investingLive](https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/)
+- 12/22(화) 데스틴파워 코스닥 상장 / 12/30 파이브가이즈 거래 종결 예정 — [뉴스핌](https://www.newspim.com/news/view/20261210001180) · [시사저널](https://www.sisajournal.com/news/articleView.html?idxno=397244)
