@@ -1,0 +1,105 @@
+TITLE: Daily Brief · 2026년 12월 14일 (월)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/11(금) 한국·미국 장 마감 및 12/14 오전 7시 30분(KST)까지 보도 · 국내 증시는 오늘 개장
+SUM: 오늘 마이애미에서 G20 정상회의가 열리고, 전날 도착한 시진핑 주석과 트럼프 대통령의 1월 10일 만료 무역휴전 연장 논의, 한·미 정상회담 성사 여부가 관심입니다. 미 무역대표는 한국차가 중국산 부품을 '세탁'한다며 표적관세를 압박했고, 이번 주에는 ECB·일본은행 인상 예상 등 긴축 일정이 몰려 있습니다. 딜 시장에서는 아스트라제네카의 약 100억 달러 리듬 파마 인수가 임박했고, 국내에서는 태광이 케이조선 인수에서 다시 빠졌습니다.
+SNAP:
+코스피|5,064.32|-5.36%|12/11 · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744)
+코스닥|707.88|-3.53%|12/11 · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744)
+S&P 500|7,066.17|+0.28%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+나스닥 종합|23,587.96|+1.09%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+다우|48,993.88|-0.31%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+VIX(변동성지수)|23.31|-11.12%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+미 국채 2년|약 4.71%|-4bp|12/11 장중 · [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/)
+미 국채 10년|4.883%|-4.6bp|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+국고채 3년|3.555%|-7.3bp|12/11 · [서플](https://supple.kr/news/cmxip4egp5mo0vrxh1lo1exll)
+국고채 10년|3.642%|-8.8bp|12/11 · [서플](https://supple.kr/news/cmxip4egp5mo0vrxh1lo1exll)
+원/달러|1,327.7원|+6.5원|12/11 주간 종가 · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744)
+달러인덱스(DXY)|105.5|주간 +0.58%|12/11 · 7주 연속 상승 · [이투데이(iM증권)](https://www.etoday.co.kr/news/view/2660230)
+WTI|$77.01|-5.98%|12/11 1월물 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+브렌트|약 $84.6|약 -6.2%|12/11 장 후반 · [Nacionale](https://www.nacionale.com/en/articles/why-are-oil-prices-falling-today-december-11-brent-lowest-since-august-iran-war)
+금|$3,747.70|+0.05%|12/11 · [Vista Global](https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/)
+필라델피아 반도체지수(SOX)|확인 불가|+4.24%|12/11 · [데일리25](https://www.daily25news.com/news/articleView.html?idxno=10128)
+비트코인|약 $47,933|+0.70%(일간)|12/13(일) 21시 UTC · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/)
+외국인 코스피 순매수|약 -2조6,918억원|6거래일 연속 순매도|12/11 · [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425744)
+
+NOTE: ※ 주말 동안 국내외 증시가 쉬어 주가·금리·환율은 12/11(금) 종가 기준입니다(어제 브리프와 같은 수치). 달러인덱스는 iM증권 집계 수치로 새로 채웠고, 24시간 거래되는 비트코인만 12/13(일) 기준입니다. 미 국채 2년물과 브렌트유는 종가를 확인하지 못해 장중 수치를 적었습니다.
+## 1) 거시경제
+### ① [미·중·한] G20 오늘 개막…시진핑 마이애미 도착, 트럼프 "이재명 대통령 만날 것"
+시진핑 중국 국가주석이 12/13(현지) 마이애미에 도착했고, G20 정상회의가 12/14~15 트럼프 내셔널 도럴에서 열립니다. 핵심은 1월 10일 끝나는 미·중 관세·수출통제 유예(무역휴전)의 연장 여부이며, 중국의 대미 추가관세 24%와 희토류 수출통제 등 4개 조치가 이 유예에 묶여 있습니다. 미국은 기후·불평등 의제를 빼고 규제완화·에너지·AI를 3대 의제로 삼았고, 트럼프 대통령은 이재명 대통령과도 만나겠다고 밝혀 한·미 정상회담 성사 여부가 주목됩니다.
+WHY: 백악관은 '큰 발표는 없다'며 기대를 낮췄지만, 휴전 연장 기간이 확정되면 반도체·수출 비중이 큰 한국 증시에 불확실성 하나가 줄어듭니다.
+SRC: [Latin Times](https://www.latintimes.com/trump-xi-miami-summit-tariff-truce-602672) · [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=329757) · [MTN](https://news.mtn.co.kr/article/2026121115324978950)
+### ② [통상] 美 무역대표 "한국차, 중국산 부품 '세탁'"…한국 車·반도체·석화에 표적관세 최고 15~25% 압박
+제이미슨 그리어 미국 무역대표부(USTR) 대표가 영국 FT 기고에서 한국 자동차 회사들이 중국산 부품을 들여와 만든 차를 한미 FTA로 미국에 수출한다며 이를 '출처 세탁'이라고 비판했습니다. USTR은 무역법 301조 조사 결과를 근거로 한국 자동차·반도체·석유화학에 최고 15% 관세를 제시했고, 협의가 만족스럽지 않으면 25%까지 올릴 여지를 남겼습니다. 지난해 한국 자동차 수출 719억9,100만 달러 중 41.9%(301억5,000만 달러)가 미국행이었고, 자동차 부품 수입에서 중국산 비중은 47.2%입니다.
+WHY: 관세율이 아직 확정되지 않은 협상 국면이라, G20 계기 한·미 정상 접촉에서 자동차 관세 언급이 나올지가 현대차·기아 등 완성차와 부품주에 중요합니다.
+SRC: [MTN](https://news.mtn.co.kr/article/2026121200282314530) · [Korea Times](https://koreatimes.co.kr/world/20261212/ustr-accuses-korean-automakers-of-laundering-chinese-inputs-in-defense-of-targeted-tariffs) · [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=329757)
+### ③ [국제] 이번 주 '긴축 슈퍼위크' 본게임: ECB 2.75%로 인상 유력…美는 1월 추가 인상 확률 약 80%
+유럽중앙은행(ECB)이 12/17 예금금리를 0.25%p 올린 2.75%로 결정할 것으로 예상되며, 시장은 이를 이미 가격에 반영했습니다. 같은 날 영란은행, 12/18에는 일본은행(1.25%→1.50% 인상 전망) 결정이 이어집니다. 미국에서는 11월 생산자물가(PPI, 12/15)와 소매판매(12/16, 예상 +0.7%)가 나오는데, 지난주 CPI 발표 직후 연준의 1월 추가 인상 확률은 약 80%까지 올랐습니다.
+WHY: 미국·유럽·일본이 동시에 돈줄을 죄는 흐름 — 물가지표가 예상보다 높으면 글로벌 금리와 달러가 다시 오를 수 있습니다.
+SRC: [MUFG Research](https://www.mufgresearch.com/macro/european-macro-11-december-2026/) · [FinancialMarkets.com](https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-6b74)
+### ④ [한국] 이번 주 국내 지표: 11월 고용(16일)·정부부채(18일)·소비자물가 품목 개편…'MSCI 선진지수 TF'도
+정부는 12/16 11월 고용동향을 발표하는데, 10월 취업자는 13만9,000명 늘었지만 15~29세 청년 취업자는 19만6,000명 줄어 48개월째 감소했습니다. 같은 날 외환건전성협의회 겸 MSCI 선진국지수 편입 추진 TF가 열리고, 12/18에는 일반정부부채(2024년 D2: 1,270조8,000억원, GDP 대비 49.7%) 집계와 소비자물가지수 대표 품목 개편(458개→455개, 스마트워치·마라탕 추가)이 발표됩니다. 오늘(12/14) 오후 2시에는 신현송 한국은행 총재의 물가안정목표 점검 간담회가 있습니다.
+WHY: 청년 고용 부진과 물가 사이에서 한은·정부가 어떤 신호를 줄지 — 금리와 체감경기를 함께 보여주는 한 주입니다.
+SRC: [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01105366645678192) · [뉴스핌](https://www.newspim.com/news/view/20261211001022)
+
+## 2) 금융시장
+### ① 달러인덱스 7주 연속 상승해 105.5…iM증권 "유가 급락이 달러 강세 제동, 원/달러 1,310~1,340원"
+달러인덱스는 12/11 기준 105.5로 한 주간 0.58% 올라 7주 연속 상승했는데, 2024년 11월 이후 가장 긴 오름세입니다. 매파적(긴축 선호) FOMC와 11월 CPI, 미국 기술주 급락에 따른 안전자산 수요가 달러를 밀어 올렸고, 원/달러는 주간 0.52% 올랐습니다. iM증권은 국제유가 급락이 물가 우려와 미 국채금리를 낮춰 이번 주 달러 강세가 꺾일 수 있다며 원/달러 범위를 1,310~1,340원으로 제시했습니다.
+WHY: 원/달러가 1,330원 위에서 굳어지면 수입물가 부담이 커지고, 반대로 유가 하락이 이어지면 환율·물가가 함께 진정될 수 있습니다.
+SRC: [이투데이](https://www.etoday.co.kr/news/view/2660230)
+### ② 앤트로픽, 오늘부터 러셀지수 편입…약 25억 달러 '패시브 매수' vs 내일 3억 주 보호예수 해제
+지난달 상장한 앤트로픽이 12/14부터 러셀1000·러셀 톱200 등에 편입되며, 이를 따라가는 인덱스 펀드의 매수 수요는 약 25억 달러로 추정됩니다. 다음 날(12/15)에는 상장 전 주주 보유분 약 3억300만 주의 매도 제한이 풀리고, 12/21에는 코어위브 등을 대신해 나스닥100에 들어갑니다. 앤트로픽 주가는 121.64달러로 공모가(83달러)보다 약 46.6% 높습니다.
+WHY: 지수 편입 매수와 보호예수 해제 매물이 같은 주에 부딪히는 드문 사례 — AI 대표주의 수급이 이번 주 나스닥 변동성을 키울 수 있습니다.
+SRC: [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01223446645678520) · [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=329757)
+### ③ 비트코인 주말 4만8천 달러 안팎…'사상 첫 10주 연속 하락' 피할지 갈림길
+비트코인은 12/13(일) 미국 동부 오후 기준 약 4만7,933달러로 하루 0.70%, 일주일 2.8% 올랐습니다. 9주 연속 주간 하락을 기록 중이어서, 일요일 주간 종가가 약 4만6,500달러를 넘어야 사상 처음인 10주 연속 하락을 피할 수 있었습니다. 이더리움은 약 1,478달러로 하루 1.37% 올랐습니다.
+WHY: 금리 인상기에 가장 먼저 흔들린 위험자산 — 바닥 신호인지 일시 반등인지는 이번 주 미국 물가·금리 흐름에 달려 있습니다.
+SRC: [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/)
+
+## 3) 국제 산업·기업
+### ① [바이오·M&A] 아스트라제네카, 희귀비만 치료제 기업 리듬 파마슈티컬스 약 100억 달러 인수 임박
+영국 아스트라제네카가 미국 리듬 파마슈티컬스를 약 100억 달러에 인수하는 협상을 마무리하고 있으며, 이르면 이번 주 발표될 수 있다고 FT가 보도했습니다. 10월 제안(주당 현금 124달러+조건부 10달러)을 조금 높인 조건이고, 여러 월가 은행으로부터 수십억 달러 규모 인수자금 조달도 마련한 것으로 전해졌습니다. 리듬의 핵심 제품은 희귀 유전성·뇌손상성 비만 치료제 '임시브리(Imcivree)'입니다.
+WHY: 2021년 알렉시온(390억 달러) 인수로 키운 희귀질환 사업에 비만이라는 성장축을 더하는 거래 — 성사되면 연말 빅파마 M&A 흐름이 이어집니다(아직 확정 아님).
+DEAL: 거래 규모 약 100억 달러(FT, 미확정) · 10월 제안 주당 124달러 현금+조건부가치권(CVR) 10달러 = 최대 134달러 · 11/4 제안 보도 당일 종가 110.68달러, 시가총액 약 76.4억 달러 · 100억 달러는 당시 시총 대비 약 31% 높음(단순 역산) · 대가: 현금, 은행 인수금융 마련 · 임시브리 2032년 최대 매출 전망 43억 달러 · 멀티플·자문사: 확인 불가
+SRC: [KRRO(Reuters)](https://krro.com/2026/12/12/astrazeneca-nears-deal-to-buy-rare-disease-biotech-rhythm-for-10-billion-ft-reports/) · [Global Banking & Finance(Reuters)](https://www.globalbankingandfinance.com/astrazeneca-made-10-billion-offer-obesity-drugmaker-rhythm/) · [TLDR Daily News](https://tldrdailynews.com/news/business/business/astrazeneca-to-finalize-dollar10bn-rhythm-acquisition-next-week-e6gbacyg2)
+### ② [AI·IPO] 오픈AI, '2027년 상반기 상장' 재추진…앤트로픽 시가총액이 비교 잣대
+비즈니스인사이더는 12/12 오픈AI가 내년 상반기 상장을 낙관하고 있다고 보도했습니다. 당초 올해 상장이 거론됐지만 기업가치 눈높이 하락과 안전성 논란으로 밀렸고, 지난달 1조5,000억 달러 가치로 상장한 앤트로픽을 비교 기준으로 삼을 계획입니다. 다만 11월 기업 고객 매출이 내부 목표보다 42% 적었고, 올해 현금 소진이 약 450억 달러로 예상보다 80% 많을 것이라는 보도도 나왔습니다.
+WHY: 사상 최대급 IPO 후보지만 '매출 성장 둔화+막대한 투자'라는 약점이 공모가를 좌우할 변수 — AI 기업 밸류에이션 전반의 시험대입니다.
+DEAL: 목표 시점 2027년 상반기(BI 보도) · 직전 투자 유치 기업가치 1조2,500억 달러 · 비교 대상 앤트로픽 상장 시 기업가치 1조5,000억 달러 · 11월 연환산 매출 약 500억 달러(WSJ, 자체 전망 대비 약 20% 미달) · 2030년까지 연산 인프라 계약 약 7,500억 달러 · 공모 규모·주관사: 확인 불가
+SRC: [서울경제](https://www.sedaily.com/article/20126165) · [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01223446645678520) · [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=329757)
+### ③ [AI·반도체] 엔비디아, 해외 클라우드에 AI 칩 '판매 대신 임대'…중국 밀반출 차단 목적
+로이터에 따르면 엔비디아는 해외 지역 클라우드 업체에 공급하는 AI 시스템의 소유권을 직접 갖고 빌려주는 방식으로 바꾸며, 이미 양산 중인 차세대 '베라 루빈'도 해외에는 이 방식으로만 공급합니다. 고객사는 최종 사용자를 공개하고 미국 수출 허가를 받아야 하며, 엔비디아는 정기 실사와 칩 위치 확인 기술을 적용합니다. 해외 고객이 매출의 약 40%를 차지하는 만큼, 일시 판매 수익이 반복 임대료로 바뀌고 장비 노후화(감가상각) 위험은 엔비디아가 떠안게 됩니다.
+WHY: 수출통제 대응이 사업 모델까지 바꾸는 사례 — 엔비디아의 매출 인식 속도와 재무구조에 변화가 생길 수 있어 HBM 공급사에도 간접 변수입니다.
+DEAL: 해외 고객 매출 비중 약 40% · 10월 분기 말 현금·유가증권 약 977억 달러 · 같은 분기 잉여현금흐름 약 440억 달러 · 주가 10월 고점 대비 거의 반토막 · 임대료 조건·회계 영향: 확인 불가
+SRC: [Global Banking & Finance(Reuters)](https://www.globalbankingandfinance.com/analysis-nvidia-trades-chip-sales-rentals-taking-risks-aging/) · [SCMP](https://scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china)
+### ④ [항공·수주] 보잉, G20 계기 베트남서 대형 계약…선푸꾸옥항공 777X 최대 20대 195억 달러
+블룸버그 보도를 인용한 로이터에 따르면 베트남 선푸꾸옥항공이 보잉 대형기 777X를 최대 20대 사기로 했고, 거래 규모는 195억 달러입니다. 베트남항공도 737 MAX 8 19대를 약 33억 달러에 임차하는 계약을 맺었습니다. 또 럼 베트남 국가주석의 G20 참석 기간에 이뤄진 계약으로, 미·베트남 무역합의 서명을 앞둔 '선물' 성격이 짙습니다(로이터는 독자 확인 못함).
+WHY: 관세 협상에서 항공기 구매가 대표적 '협상 카드'로 쓰이는 흐름 — 한국 등 다른 교역국 협상에도 참고가 됩니다.
+DEAL: 777X 최대 20대·195억 달러(정가 기준 추정) · 대당 약 9.75억 달러(단순 역산) · 베트남항공 737 MAX 8 19대 임차 약 33억 달러 · 엔진 포함 관련 거래 총 256억 달러(신규 수주액과는 구분 필요) · 확정 여부·인도 일정: 확인 불가
+SRC: [TradingView(Reuters)](https://tradingview.com/news/reuters.com,2026:newsml_L6N47O05E:0-vietnam-air-contracts-to-lease-19-boeing-planes-at-3-3-billion-bloomberg-news-reports) · [제민일보](https://www.jemin.com/news/articleView.html?idxno=851773)
+
+## 4) 국내 산업·기업
+### ① [바이오·M&A] 에쓰씨엔지니어링, 바이오 자회사 셀론텍 510억원에 매각…시가총액의 1.4배
+반도그룹 계열 설비공사(EPC) 업체 에쓰씨엔지니어링이 재생의료 자회사 셀론텍 지분 100%를 카이바이오투자조합1호가 세운 특수목적법인(SPC) 케이바이오1차에 510억원에 팔기로 12/11 계약했습니다. 셀론텍은 올해 1~9월 매출이 10.6% 줄고 적자로 돌아섰으며, 회사는 추가로 필요한 200억~300억원 투자 부담을 덜고 반도체·수소·이차전지 설비공사에 집중한다는 계획입니다. 매각 후에도 인수 조합에 50억원을 출자해 관계를 유지합니다.
+WHY: 모회사 시가총액보다 비싼 자회사를 팔아 현금화하는 '선택과 집중' 사례 — 인수금융 조달이 종결 시점의 변수입니다.
+DEAL: 지분 100%(200만 주)·주당 2만5,500원·총 510억원 · 외부평가(한영회계법인) 435억~573억원, 기준가액 498억원 대비 +2.34% · 9월 말 장부가 284억원 대비 약 1.8배 · 모회사 시총 약 367억원(12/10) 대비 1.4배 · 대금: 계약금 51억(12/11)·중도금 140억(12/31)·잔금 319억(2027/2/26), 인수금융 사정에 따라 최대 4/15까지 연장 · 셀론텍 1~9월 매출 126억원(-10.6%)·순손실 18.6억원
+SRC: [딜사이트](https://dealsite.co.kr/articles/174537)
+### ② [조선·M&A] 태광산업, 케이조선 인수 또 철회…한국카본은 새 재무적투자자 찾아 '단독 추진'
+태광산업이 한국카본과 함께 추진하던 중형 조선사 케이조선(옛 STX조선해양) 인수에서 빠지겠다고 12/11 매각 측에 통보했습니다. 한국카본이 경영을 맡고 태광이 돈을 대는 구조였는데, 조선업 시황 변화·조선주 하락과 함께 투자 조건을 두고 이견이 컸던 것으로 전해졌습니다. 태광은 6월 첫 시도 무산에 이어 두 번째 철회이며, 한국카본은 매도 측과 협상을 이어가며 다른 재무적투자자(FI)를 찾고 있습니다.
+WHY: 조선 호황에도 '전략적투자자(SI)+FI' 컨소시엄의 역할·위험 분담이 맞지 않으면 딜이 깨진다는 사례 — 케이조선 몸값 재조정 가능성이 생겼습니다.
+DEAL: 매도자 연합자산관리(유암코)·KHI 각 49.79% · 매각주관사 삼일PwC · 구조: 한국카본 SI(경영)+태광 FI(자금) → 태광 이탈 · 9/11 LOI 제출, 약 한 달 뒤 비구속 MOU · 매각가·밸류에이션: 확인 불가
+SRC: [MTN](https://news.mtn.co.kr/article/2026121118532510187) · [한국경제](https://hankyung.com/article/2026121153101) · [딜사이트](https://dealsite.co.kr/articles/174552)
+### ③ [반도체] 3분기 HBM 점유율 SK하이닉스 44%·삼성전자 35%…격차 33%p→9%p로 좁혀져
+시장조사업체 카운터포인트리서치에 따르면 3분기 고대역폭메모리(HBM) 매출 점유율은 SK하이닉스 44%로 1위를 지켰지만 1년 전보다 12%p 낮아졌고, 삼성전자는 35%로 12%p 올랐습니다. 두 회사 격차는 33%p에서 9%p로 줄었고, 마이크론은 21%였습니다. 내년에도 두 회사 모두 두 자릿수 점유율이 예상됩니다.
+WHY: AI 메모리 '독주'에서 '경쟁' 구도로 — 가격 협상력과 두 회사 이익률 전망에 직접 영향을 주는 변화입니다.
+SRC: [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01223446645678520) · [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=329757)
+### ④ [전자·M&A] 삼성전자, 현금성 자산 214조원 '실탄'…16일부터 글로벌 전략회의, 바이오·로봇 추가 M&A 거론
+삼성전자의 3분기 말 현금·현금성 자산과 단기금융상품은 214조8,000억원으로 한 분기 새 24조8,000억원 늘었습니다. 최근 2년간 모덱서스(19조원)·플랙트그룹(2조4,000억원) 등 주요 M&A에 약 25조원을 썼고, 시장에서는 바이오·메드텍·로보틱스 분야 추가 인수가 거론됩니다. 12/16(MX)부터 18일(전사)·23일(DS)까지 이어지는 글로벌 전략회의에서는 로봇·공조(HVAC)·메드텍 육성 전략이 논의될 전망입니다.
+WHY: 사상 최대 현금을 M&A에 쓸지, 주주환원에 쓸지 — 삼성전자 밸류에이션과 국내 M&A 시장 흐름을 함께 좌우할 질문입니다.
+DEAL: 현금성 자산+단기금융상품 214.8조원(3분기 말, 전분기 대비 +24.8조원) · 최근 2년 주요 M&A 약 25조원 · 모덱서스 19조원(145억 달러, 역대 최대) · 플랙트 2.4조원 · 헬릭스디지털인프라 투자 1.3조원 · 다음 인수 대상: 확인 불가
+SRC: [한국경제TV](https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130010) · [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=329757)
+
+## 🗓 이번 주 체크할 일정
+- 12/14(월) 08:50 일본 단칸(기업심리) / 14:00 신현송 한은 총재 간담회 / 앤트로픽 러셀지수 편입 / G20 개막(현지) / OPEC 월간보고서 / 美 오라클 실적(한국시간 15일 새벽) — [뉴스핌](https://www.newspim.com/news/view/20261211001022) · [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01223446645678520) · [FinancialMarkets.com](https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-6b74)
+- 12/15(화) 美 11월 생산자물가(PPI)·보먼 연준 부의장 상원 증언 / 앤트로픽 약 3.03억 주 보호예수 해제 / 한은 11월 금통위 의사록 / G20 폐막 후 트럼프-시진핑 만찬 — [FinancialMarkets.com](https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-6b74) · [서울경제](https://www.sedaily.com/article/20126165)
+- 12/16(수) 韓 11월 고용동향·MSCI 선진지수 TF / 美 11월 소매판매 / 삼성전자 글로벌 전략회의 시작(MX) — [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01105366645678192) · [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=329757)
+- 12/17(목) ECB(2.75% 인상 예상)·영란은행 결정 / 홈플러스 사건 MBK 경영진 기소 여부 사건심의위 / 美 마이크론·나이키 실적(한국시간 18일 새벽) — [MUFG Research](https://www.mufgresearch.com/macro/european-macro-11-december-2026/) · [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=329757)
+- 12/18(금) 일본은행 결정(1.50% 인상 전망) / 韓 일반정부부채·소비자물가지수 개편 발표 / 쿼드러플 위칭 / F&F의 테일러메이드 우선매수권 행사 기한(SPA 후 14일, 18일 전후로 계산) — [FinancialMarkets.com](https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-6b74) · [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01105366645678192) · [딜사이트](https://dealsite.co.kr/articles/174185)
