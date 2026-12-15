@@ -1,0 +1,100 @@
+TITLE: Daily Brief · 2026년 12월 16일 (수)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/15(화) 한국·미국 장 마감 및 12/16 오전 7시 30분(KST)까지 보도
+SUM: 미국 11월 생산자물가(PPI)는 연 5.7%로 예상보다 덜 올랐지만, 경기침체 우려와 엔비디아 급락에 다우가 786포인트 떨어져 올해 상승분을 모두 잃었습니다. 국내에서는 외국인이 2조8천억원을 팔고 장단기 금리차 축소로 은행주가 7~8% 급락해 코스피가 5,010으로 밀렸고, 원/달러는 1,344원으로 22원 뛰었습니다. 딜 시장에서는 아스트라제네카가 리듬 파마를 최대 112억 달러에 사기로 확정했고, 국내에서는 산업은행이 KDB생명에 1조원을 넣습니다.
+SNAP:
+코스피|5,010.04|-2.36%|12/15 · [아시아경제](https://view.asiae.co.kr/article/2026121515433880620)
+코스닥|740.52|+0.86%|12/15 · [아시아경제](https://view.asiae.co.kr/article/2026121515433880620)
+S&P 500|6,893.46|-1.30%|12/15 · [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html)
+나스닥 종합|23,106.43|-0.87%|12/15 · [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html)
+다우|47,713.51|-1.62%|12/15 · [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html)
+VIX(변동성지수)|25.30|+2.80%|12/15 · [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html)
+미 국채 2년|4.683%|-5.3bp|12/15 뉴욕 후반 · [investingLive](https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/)
+미 국채 10년|4.837%|-2.2bp|12/15 뉴욕 후반 · [investingLive](https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/)
+국고채 3년|3.531%|-2.7bp|12/15 · [서플](https://supple.kr/news/cmxofycnroqsqvrxhb4zqu469)
+국고채 10년|3.588%|-3.5bp|12/15 · [서플](https://supple.kr/news/cmxofycnroqsqvrxhb4zqu469)
+원/달러|1,344.4원|+22.1원|12/15 오후 3시30분 · [아시아경제](https://view.asiae.co.kr/article/2026121515444987833)
+달러인덱스(DXY)|105.93|확인 불가|12/15 런던 오전(10:55 GMT) · [Admirals](https://admiralmarkets.com/analytics/traders-blog/us-dollar-21-month-high-december-2026)
+WTI|$76.08|-1.9%|12/15 정산가 · [investingLive](https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/)
+브렌트|$82.86|-2.3%|12/15 장중(11:57 ET) · [PiQ](https://piqmarkets.com/story/brent-falls-2-3-to-82-86-as-demand-worries-outweigh-shipping-threats)
+금|$3,706.45|+1.13%|12/15 · [investingLive](https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/)
+비트코인|$45,271|-0.92%|12/15 뉴욕 후반 · [investingLive](https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/)
+외국인 코스피 순매수|-2조8,029억원|8거래일 연속 매도|12/15 · [아시아경제](https://view.asiae.co.kr/article/2026121515433880620) · [서플](https://supple.kr/news/cmxofycnroqsqvrxhb4zqu469)
+
+NOTE: ※ 달러인덱스는 미국 장 마감 값을 확인하지 못해 12/15 런던 오전 수치를 적었습니다(뉴욕에서는 달러가 통화별로 엇갈렸다는 보도). 브렌트는 정산가를 확인하지 못해 장중 값이며, 이날 브렌트·WTI 모두 약 1.9~2% 하락 마감했습니다. 원/달러는 오후 3시30분 주간 거래 기준입니다. 크레딧 스프레드는 신뢰할 만한 당일 수치를 찾지 못해 뺐습니다.
+## 1) 거시경제
+### ① [미국] 11월 생산자물가(PPI) 전월 -0.1%·연 5.7%로 둔화…다만 근원은 0.4%↑, 뉴욕연은 총재 "내년 추가 긴축 적절"
+미국 11월 생산자물가지수(PPI, Producer Price Index)는 전월보다 0.1% 내려 예상(-0.2%)보다 덜 떨어졌고, 1년 전 대비 상승률은 10월 6.5%에서 5.7%로 낮아져 예상치(5.9%)를 밑돌았습니다. 하락은 상품 가격(-1.4%)이 주도한 반면 서비스는 0.5% 올랐고, 식품·에너지·유통마진을 뺀 근원 PPI도 0.4% 올라 '밑바닥 물가'는 여전히 뜨겁습니다. 존 윌리엄스 뉴욕연은 총재는 2027년에도 어느 정도 추가 긴축이 적절할 것 같다고 말했습니다.
+WHY: 헤드라인 물가는 유가 덕에 식고 있지만 근원·서비스 물가가 버텨, 연준이 1월에 한 번 더 올릴 가능성이 쉽게 꺾이지 않습니다.
+SRC: [MarketChameleon](https://marketchameleon.com/articles/b/2026/12/15/ppi-november-2026) · [investingLive](https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/) · [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html)
+### ② [한국] 신현송 총재 "물가 2% 확신 들 때까지 긴축 유지"…11월 수입물가는 유가 급락에 4.1%↓
+한국은행은 12/15 물가안정목표 점검 설명회에서 올해 소비자물가가 6월 3.2%까지 올랐고 세 차례 금리 인상에도 하반기 2%대 후반에 머물렀다며, 물가가 2%로 안정된다는 확신이 들 때까지 긴축 기조를 유지하겠다고 밝혔습니다. 2% 물가목표는 2028년까지 유지됩니다. 같은 날 나온 11월 수입물가지수는 두바이유가 17.9% 내린 영향으로 전월 대비 4.1% 떨어졌지만(전년 대비 +6.8%), 수출물량은 1년 전보다 45.0% 늘어 역대 최대 증가율을 기록했습니다.
+WHY: 수입물가 하락은 연초 소비자물가를 낮출 재료지만, 한은은 '확신'을 강조해 추가 인상 가능성을 열어 두었습니다 — 대출금리 부담이 쉽게 줄지 않을 수 있습니다.
+SRC: [이투데이](https://www.etoday.co.kr/news/view/2661209) · [서울파이낸스](https://www.seoulfn.com/news/articleView.html?idxno=645771)
+### ③ [국제] G20 '도랄 선언' 브라질 반대로 공식 선언 무산…무역 문구엔 중국 등 불참, 트럼프·시진핑 만찬은 '발표 없음' 예고
+트럼프 대통령이 의장을 맡은 마이애미 G20은 12/15 '도랄 선언'을 내놨지만 브라질이 동의하지 않아 공식 G20 정상선언으로 채택되지 못했습니다. 미국이 제안한 무역 문구에는 중국·브라질·러시아·인도네시아·아프리카연합이 동의하지 않았고, G20 역사상 처음으로 기후변화 언급이 빠졌습니다. 선언은 한국을 2028년 G20 의장국으로 환영했으며, 행사 직후 열리는 트럼프-시진핑 만찬에 대해 백악관은 별도 발표가 없을 것이라고 밝혔습니다.
+WHY: 1월 10일 끝나는 미·중 무역휴전 연장이 아직 문서로 확인되지 않아, 연말·연초 수출주와 환율의 불확실성이 남아 있습니다.
+SRC: [h.ua](https://en.h.ua/2026/12/15/g20-miami-declaration-omits-ukraine-war) · [Consilium(EU)](https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/) · [Korea Herald](https://www.koreaherald.com/article/10967806)
+### ④ [원자재] 사우디 산유량 12% 줄었는데도 유가 2% 하락…브렌트 8월 이후 최저권
+OPEC 보고서에서 사우디아라비아의 11월 산유량이 하루 930만 배럴로 10월보다 약 12% 줄었지만, 내년 공급과잉 전망이 더 크게 작용해 12/15 WTI는 1.9% 내린 76.08달러에 마감했고 브렌트도 장중 82달러대로 8월 초 이후 최저 수준까지 밀렸습니다. 국제에너지기구(IEA)는 2027년 세계 원유가 하루 약 250만 배럴 공급과잉일 것으로 봅니다. 호르무즈 해협 유조선 화재 등 중동 긴장은 이어지고 있습니다.
+WHY: 유가 하락은 한국의 수입물가와 무역수지에 우호적이지만, 시장이 '수요 둔화(경기 침체)' 신호로 읽고 있다는 점이 부담입니다.
+SRC: [PiQ](https://piqmarkets.com/story/brent-falls-2-3-to-82-86-as-demand-worries-outweigh-shipping-threats) · [뉴스1](https://www.news1.kr/world/international-economy/6388104) · [토큰포스트](https://www.tokenpost.kr/news/economy/455647) · [investingLive](https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/)
+
+## 2) 금융시장
+### ① 다우 786포인트 급락해 '올해 상승분 반납'…엔비디아 2025년 5월 이후 최저, 오라클은 9.9% 급등
+12/15 다우는 1.62% 내린 47,713.51, S&P500은 1.30% 내린 6,893.46으로 마감해 다우가 올해 들어 오른 만큼을 모두 잃었습니다. 엔비디아가 중국향 칩 출하 중단 보도와 경영진 논란 속에 3.56% 내린 119.22달러로 2025년 5월 이후 가장 낮게 끝났고, 엑손모빌(-3.0%)·비자(-2.7%) 등도 약했습니다. 반면 실적 발표 다음 날 오라클은 9.86% 올랐고, 보호예수가 풀린 앤트로픽은 장중 131.84달러로 상장 후 최고가를 새로 썼습니다.
+WHY: 골드만삭스가 12개월 경기침체 확률을 15%→20%로 올리는 등 '긴축 장기화→경기 둔화' 우려가 커지는 국면 — 실적이 좋은 개별 종목만 버티는 장세입니다.
+SRC: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html) · [Around Prague](https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as) · [The Defiant](https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-on-day-of-ipo-lockup-release)
+### ② 코스피 2.36% 급락해 5,010 '턱걸이'…외국인 2.8조 매도, 4대 금융지주 7~8% 폭락
+코스피는 12/15 장중 4,899.99까지 밀렸다가 2.36% 내린 5,010.04에 마감했습니다. 외국인이 2조8,029억원을 팔아 8거래일 연속 순매도했고, 개인(1조6,905억원)·기관(3,015억원)이 받아냈습니다. 하나금융(-7.77%)·신한지주(-7.40%)·KB금융(-7.14%)·우리금융(-6.57%) 등 금융주가 무너졌는데, 미국 10년-2년 국채 금리차가 0.1%p대까지 좁혀지며 '경기침체 신호'와 은행 이익 감소 우려가 커진 탓입니다. 코스닥은 0.86% 올라 740.52로 선방했습니다.
+WHY: 금리를 올려도 장단기 금리차가 좁아지면 은행의 예대마진이 줄고 경기 둔화 시 부실 우려가 커집니다 — '금리 인상=은행 수혜' 공식이 깨진 날입니다.
+SRC: [아시아경제](https://view.asiae.co.kr/article/2026121515433880620) · [서울경제](https://m.sedaily.com/article/20126897)
+### ③ 원/달러 22.1원 급등해 1,344.4원…국고채 10년물은 3.588%로 10개월 만에 최저, 금은 1% 반등
+주식 폭락과 외국인 이탈에 원/달러 환율은 12/15 오후 3시30분 기준 22.1원 오른 1,344.4원을 기록했습니다. 반대로 안전자산인 채권으로 돈이 몰려 국고채 3년물은 3.531%(-2.7bp), 10년물은 3.588%(-3.5bp)로 내렸고, 외국인은 3년·10년 국채선물을 대거 사들였습니다. 밤사이 미 국채 2년물은 4.683%로 5.3bp 내렸고, 금은 1.13% 오른 3,706달러, 비트코인은 4만5천 달러대에 머물렀습니다.
+WHY: '주식 팔고 채권·금 사는' 전형적 위험회피 흐름 — 환율이 1,340원대로 올라서며 수입물가 하락 효과를 일부 상쇄할 수 있습니다.
+SRC: [아시아경제](https://view.asiae.co.kr/article/2026121515444987833) · [서플](https://supple.kr/news/cmxofycnroqsqvrxhb4zqu469) · [investingLive](https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/)
+
+## 3) 국제 산업·기업
+### ① [바이오·M&A] 아스트라제네카, 희귀비만 치료제 기업 리듬 파마 인수 확정…주당 128달러+CVR 최대 14달러
+아스트라제네카가 MC4R 경로 희귀질환(희귀 비만 등) 치료제를 가진 미국 리듬 파마슈티컬스를 사들이는 본계약을 12/15 체결했습니다. 주당 128달러를 현금으로 주고, 규제 마일스톤 달성 시 최대 14달러를 더 주는 조건부가치권(CVR, Contingent Value Right)을 붙였습니다. 양사 이사회가 만장일치로 승인했으며, 리듬 주주총회와 반독점 심사를 거쳐 2027년 상반기 종결 예정입니다.
+WHY: 지난주 '임박' 보도 후 본계약으로 확정된 대형 바이오 M&A — 비만 치료제 시장에서 희귀 적응증으로 차별화하려는 빅파마 전략이며, CVR로 가격 간극을 메운 구조가 특징입니다.
+DEAL: 선지급 지분가치 약 101억 달러(주당 128달러 현금) · CVR 최대 주당 14달러(총 약 11억 달러) → 최대 약 112억 달러 · 프리미엄: 첫 인수 보도 전(11/3) 종가 86.44달러 대비 48%, 30일 VWAP 대비 41%(CVR 포함 시 64%/57%) · 자금: 신규 차입(전액 확약 브리지론) · 2029년까지 핵심 EPS 한 자릿수 초중반 희석, 2030년부터 증가 효과 · 자문: AZ—PJT·BofA·골드만삭스·JP모건 / 리듬—모건스탠리(단독) · 매출 멀티플(EV/Sales): 확인 불가
+SRC: [AstraZeneca 6-K(SEC)](https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm)
+### ② [AI·반도체] 엔비디아, 미국 수출규제를 지키는 '중국용' AI 칩 4종도 출하 중단…주가 10월 고점 대비 반토막
+로이터에 따르면 엔비디아는 미국 수출규정을 충족하는 L20·RTX Pro 5000·RTX Pro 6000D 등 중국용 칩 4종의 출하를 멈췄고, 12월 예정이던 RTX Pro 5500 선적도 취소했습니다. 중단 이유와 기간은 알려지지 않았으며, 젠슨 황 CEO의 사임·11일 만의 복귀 이후 중국 칩 반출 의혹을 둘러싼 미 의회의 초당적 조사가 이어지는 가운데 나온 조치입니다. 엔비디아의 중국·홍콩 매출은 직전 분기(10월 25일 마감) 110.5억 달러로 1년 전(29.7억 달러)의 약 4배였습니다.
+WHY: 급성장하던 중국 매출이 정책 리스크로 끊길 수 있다는 신호 — 17일 러트닉 상무장관의 상원 수출통제 증언이 다음 분수령입니다.
+DEAL: 12/15 종가 119.22달러(-3.56%), 2025년 5월 이후 최저 · 10월 고점 대비 시가총액 약 50% 감소·연초 대비 약 -35% · 중국·홍콩 분기 매출 110.5억 달러(전년 29.7억) · 출하 중단 기간·매출 영향: 확인 불가
+SRC: [Moneywise(로이터)](https://moneywise.com/news/top-stories/nvidia-china-ai-chip-shipments-suspension) · [CNBC](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html) · [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html)
+### ③ [AI·클라우드·수주] 클라우드플레어, 美 AI 기업과 7년 86억 달러 컴퓨팅 계약…설비투자 23억 달러 투입
+클라우드플레어가 이름을 밝히지 않은 미국 대형 AI 기업과 7년간 86억 달러 이상 규모의 계약을 맺었다고 12/14 공시했습니다. 79억 달러는 CPU 컴퓨팅 인프라 제공, 7.5억 달러 이상은 클라우드 서비스 사용 약정이며, 필요한 CPU 용량의 약 45%를 2027 회계연도 2분기 말까지 깔아야 합니다. 회사는 추가 설비투자 약 23억 달러를 자체 자금으로 감당할 수 있다고 밝혔습니다.
+WHY: AI 수요가 GPU를 넘어 CPU·엣지 인프라로 번지는 사례 — 다만 대규모 선투자 후 장기 계약으로 회수하는 구조라 고객 집중 위험도 함께 커집니다.
+DEAL: 총 계약 86억 달러+(7년) · 연평균 계약가치(ACV) 12억 달러+ · 구성: CPU 인프라 79억+클라우드 사용 약정 7.5억 달러+ · 증분 설비투자 약 23억 달러(2026년 4분기~2027년 상반기 집중) · 3분기 말 보유 현금·투자자산 51억 달러 · 2026년 가이던스 기여는 미미 · 고객사 이름: 확인 불가
+SRC: [Cloudflare 8-K(SEC)](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm) · [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html)
+
+## 4) 국내 산업·기업
+### ① [금융·자본확충] 산업은행, KDB생명에 1조원 유상증자…매각 재추진 앞두고 '자본 수혈'
+KDB생명은 최대주주 한국산업은행을 대상으로 보통주 2억 주(주당 5,000원), 총 1조원의 제3자배정 유상증자를 결정했다고 12/15 공시했습니다. 납입일은 12/30이며, 조달 자금은 2027년 유가증권 투자·대출 등 운영자금에 씁니다. 산은은 지난달 한국투자금융지주와의 매각 협상이 깨진 뒤 IBK기업은행 등 새 원매자를 타진하고 있는데, 인수 후 추가 증자 부담이 걸림돌로 꼽혀 왔습니다.
+WHY: 매각 전에 대주주가 먼저 자본을 채워 넣어 인수자의 '증자 부담'을 덜어주려는 수순으로 읽힙니다 — 내년 KDB생명 매각 재개의 전제 조건입니다.
+DEAL: 2억 주×5,000원(액면가 발행) = 1조원 · 증자 전 발행주식 1,943만5,778주(무상감자 후) → 신주가 기존의 약 10배 · 산은 지분 99.66%→99.97% · 신주 1년 보호예수 · 비상장사로 증권신고서 제출 대상 아님 · 매각가·잠재 원매자 제시가: 확인 불가
+SRC: [디지털투데이](https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722824) · [인베스트조선](https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480124.html)
+### ② [반도체장비·M&A] AP시스템, 우익반도체 지분 69% 900억원에 인수…100% 기준 1,300억원
+반도체·디스플레이 장비업체 AP시스템이 우익반도체 주식 69.23%를 약 900억원에 사들인다고 12/15 공시했습니다. 제이앤원더가 나머지 30.77%(약 400억원)를 함께 사 개인주주 4명이 가진 발행주식 전량(10만 주)을 1,300억원에 넘겨받는 구조입니다. 외부 회계법인 평가를 받았고, 계약금 130억원을 먼저 내고 잔금 중 65억원은 에스크로에 맡깁니다.
+WHY: 장비 업황 회복기에 중견 장비사가 비상장 반도체 기업을 사들여 사업을 넓히는 '볼트온(bolt-on)' 인수입니다.
+DEAL: 주당 130만원 · 100% 지분가치 1,300억원 · AP시스템 몫 899억9,900만원(자기자본 대비 24.49%) · 다산회계법인 평가액(AP시스템 몫) 789억~998억원 → 인수가는 범위 중간 이상 · 계약금 130억·잔금 769억9,900만원(65억원 에스크로) · 대상 회사 매출·이익·멀티플: 확인 불가
+SRC: [서울파이낸스](https://www.seoulfn.com/news/articleView.html?idxno=645905)
+### ③ [전자부품·설비투자] LG이노텍, AI 서버용 반도체 기판(FC-BGA)에 2.27조원 투자…국내·베트남 이원화
+LG이노텍이 국내 FC-BGA(플립칩 볼그리드어레이, 고성능 칩용 기판) 신규 생산시설에 1조492억원, 베트남 하이퐁 법인 설비에 1조2,194억원 등 총 2조2,686억원을 2029년 말까지 투자한다고 12/15 공시했습니다. 기존 국내 설비 고도화(약 7,000억원)를 더하면 2030년까지 약 3조원 규모입니다. 2028년까지 AI 가속기·서버용 고급 기판 시장 진입이 목표입니다.
+WHY: 카메라모듈 의존도가 높은 회사가 AI 반도체 기판으로 체질을 바꾸려는 대형 베팅 — 삼성전기와의 AI 기판 경쟁이 본격화됩니다.
+DEAL: 국내 1조492억원(자기자본 대비 18.2%) · 베트남 1조2,194억원(연결 자산총액 대비 10.2%) · 공시 합계 2조2,686억원, 기존 설비 고도화 포함 약 3조원 · 투자기간 2029년 12월 31일까지 · 생산능력·목표 매출: 확인 불가
+SRC: [EBN](https://www.ebn.co.kr/news/articleView.html?idxno=1734610) · [서울파이낸스](https://www.seoulfn.com/news/articleView.html?idxno=645905)
+### ④ [전력기기·설비투자] HD현대일렉트릭, 울산·미국에 5,919억원 증설…초고압 변압기 연 100대·발전기 8GW 추가
+HD현대일렉트릭이 울산 전력변압기 신공장(2,655억원)과 발전기 신공장(2,147억원), 미국 복합사업장(1,117억원)에 총 5,919억원을 투자한다고 12/15 밝혔습니다. 신공장이 완공되면 초고압 전력변압기를 연간 최대 100대, 발전기를 연간 최대 8GW 더 만들 수 있으며, 완공은 각각 2029년 6월·3월입니다. 미국에서는 부지를 사 배전기기·고압차단기 생산을 단계적으로 늘립니다.
+WHY: AI 데이터센터와 전력망 교체 수요로 변압기 '공급 부족'이 이어지는 가운데, 수주를 생산능력으로 연결하려는 투자입니다.
+DEAL: 총 5,919억원(울산 4,802억+미국 1,117억) · 변압기 신공장 자기자본 대비 13.06%·발전기 신공장 10.56% · 증설 능력: 초고압 변압기 연 100대·발전기 연 8GW · 수주잔고: 확인 불가
+SRC: [디일렉](https://www.thelec.kr/news/articleView.html?idxno=66881) · [서울파이낸스](https://www.seoulfn.com/news/articleView.html?idxno=645905)
+
+## 🗓 이번 주 체크할 일정
+- 12/16(수) 韓 11월 고용동향 / 美 11월 소매판매·산업생산 / 삼성전자 글로벌 전략회의 시작(DX 16~18일) — [서울경제](https://m.sedaily.com/article/20125980) · [딜사이트](https://dealsite.co.kr/articles/174569)
+- 12/17(목) ECB·영란은행 금리 결정 / 러트닉 美 상무장관 상원 수출통제 증언 / 마이크론 실적(한국시간 18일 새벽) — [서울경제](https://m.sedaily.com/article/20125980) · [Moneywise(로이터)](https://moneywise.com/news/top-stories/nvidia-china-ai-chip-shipments-suspension)
+- 12/18(금) 일본은행 결정(1.25%→1.50% 인상 예상) / 韓 개편 소비자물가지수·일반정부 부채 발표 — [The Boston Report](https://thebostonreport.com/2026/12/14/japan-tankan-december-manufacturers-27) · [서울경제](https://m.sedaily.com/article/20125980)
+- IPO: 피지티 일반청약 12/17~18(밴드 1만8천~2만원, 한국투자증권) / 다비오 코스닥 상장 12/18(공모가 1만원, 밴드 하단 -18.7%) / 엠디에스코리아 상장 12/23 — 연말 'IPO 한파' 속 공모가 하향이 잇따릅니다 — [아이뉴스24](https://m.inews24.com/v/2036521) · [아시아경제](https://view.asiae.co.kr/article/2026121210072858823)
+- 딜: KDB생명 1조원 증자 납입 12/30 / 유수홀딩스 공개매수 진행 중(~2027/2/11) / 미·중 무역휴전 만료 1/10 — [디지털투데이](https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722824) · [딜사이트](https://dealsite.co.kr/articles/174588) · [Korea Herald](https://www.koreaherald.com/article/10967806)
