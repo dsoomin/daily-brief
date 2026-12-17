@@ -18,16 +18,26 @@ MEMO_URL = "https://kapi.kakao.com/v2/api/talk/memo/default/send"
 TEXT_LIMIT = 200  # Kakao text template limit
 
 
-def post(url, data, headers=None):
+def post(url, data, headers=None, attempts=5):
+    """POST with retries on network errors/timeouts (Kakao servers occasionally time out)."""
+    import time
     body = urllib.parse.urlencode(data).encode()
-    req = urllib.request.Request(url, data=body, headers=headers or {}, method="POST")
-    req.add_header("Content-Type", "application/x-www-form-urlencoded;charset=utf-8")
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return json.loads(resp.read().decode())
-    except urllib.error.HTTPError as e:
-        print(f"HTTP {e.code} from {url}: {e.read().decode()}", file=sys.stderr)
-        raise
+    for i in range(attempts):
+        req = urllib.request.Request(url, data=body, headers=headers or {}, method="POST")
+        req.add_header("Content-Type", "application/x-www-form-urlencoded;charset=utf-8")
+        try:
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                return json.loads(resp.read().decode())
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode()
+            print(f"HTTP {e.code} from {url}: {msg}", file=sys.stderr)
+            if e.code < 500 or i == attempts - 1:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            print(f"network error from {url} (attempt {i + 1}/{attempts}): {e}", file=sys.stderr)
+            if i == attempts - 1:
+                raise
+        time.sleep([15, 45, 90, 180][min(i, 3)])
 
 
 def get_access_token():
