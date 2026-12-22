@@ -1,0 +1,100 @@
+TITLE: Daily Brief · 2026년 12월 23일 (수)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/22(화) 오전~12/23(수) 오전 7시 30분(KST)까지 보도 · 시장 수치는 12/22(화) 종가
+SUM: 미 의회의 대중국 AI 칩 수출통제 법안 통과 여파로 필라델피아 반도체지수가 4.6% 급락했고, 외국인이 1.1조원을 판 코스피도 2.2% 내린 5,173으로 밀렸습니다. 정부는 내년 성장률을 3.9%로 제시하며 경제정책 무게중심을 50조원 규모 '민생'으로 옮겼고, 걸프·홍해로 번진 유조선 공격에 브렌트유는 3.6% 뛰었습니다. 딜 쪽에서는 셸의 실리콘랜치 지분 매각(14.6억 달러), 처브의 중미 보험사 인수(12억 달러), UCK의 에이치투메디 인수가 눈에 띕니다.
+SNAP:
+코스피|5,173.41|-2.21%|12/22 · 외국인 13거래일 연속 순매도 · [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500197)
+코스닥|744.27|-1.97%|12/22 · [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500197)
+S&P 500|7,318.07|-0.42%|12/22 · 5거래일 만에 하락 · [뉴스핌](https://www.newspim.com/news/view/20261223000049)
+나스닥 종합|24,745.98|-1.08%|12/22 · [뉴스핌](https://www.newspim.com/news/view/20261223000049)
+다우|49,781.23|-0.04%|12/22 · [뉴스핌](https://www.newspim.com/news/view/20261223000049)
+필라델피아 반도체지수|9,662.63|-4.57%|12/22 · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026)
+미 국채 2년|4.85%|-1bp|12/22 · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026)
+미 국채 10년|5.02%|보합|12/22 · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026)
+국고채 3년|3.475%|-5.3bp|12/22 · 8개월 만의 최저 수준과 같음 · [이투데이](https://www.etoday.co.kr/news/view/2664195)
+국고채 10년|3.651%|-2.0bp|12/22 · [이투데이](https://www.etoday.co.kr/news/view/2664195)
+원/달러|1,339.3원|+6.9원|12/22 오후 3시30분 · 나흘 만에 반등(원화 약세) · [이투데이](https://www.etoday.co.kr/news/view/2664129)
+달러인덱스(DXY)|106.30|+0.16%|12/22 오후 3시40분(KST) 장중 · 종가 아님 · [이투데이](https://www.etoday.co.kr/news/view/2664129)
+WTI|$84.34|+3.27%|12/22 2월물 정산가 · [GlobalEye24](https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566)
+브렌트|$93.90|+3.63%|12/22 2월물 정산가 · [GlobalEye24](https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566)
+금|약 $3,613|-0.6%|12/22 2월물 선물 · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026)
+비트코인|약 $45,438|-0.5%(24시간)|12/22 08:46 UTC 기준 · [Admiral Markets(CoinGecko 인용)](https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-22-december-2026)
+외국인 코스피 순매수|-1조1,319억원|13거래일 연속 매도|12/22 · 개인 +1조45억원 · [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500197)
+
+NOTE: ※ 달러인덱스는 한국시간 오후 장중 값, 비트코인은 12/22 오전(UTC) 시세입니다. VIX와 회사채 AA- 3년 금리(크레딧 스프레드, Credit Spread 계산용)는 무료 자료로 확인하지 못해 생략했습니다. 브렌트는 2월물 기준이며, 3월물은 약 91.45달러(+3.2%)로 보도됐습니다.
+## 1) 거시경제
+### ① [한국] 정부 '2027년 경제정책방향' 발표…내년 성장률 3.9%로 6년 만에 최고, 정책 무게는 '성장'에서 '민생'으로
+정부는 12/22 내년 실질 국내총생산(GDP) 성장률 전망을 3.9%로 제시했습니다. 반도체 호황에 따른 수출·설비투자가 이끌어 올해(3.8%)보다 조금 높고, 2021년(4.7%) 이후 가장 높지만 한국은행 전망(4.1%)보다는 0.2%p 낮습니다. 일자리·서민금융·주거 3대 민생 프로젝트에 올해보다 16조원 늘린 50조원을 투입하고, 증시 급변동에 대비해 사이드카·서킷브레이커·가격제한폭 점검과 필요시 국고채 긴급 바이백(Buyback, 조기상환)도 검토합니다.
+WHY: 성장률 숫자는 좋지만 '온기가 퍼지지 않는다'는 진단이 정책 방향을 바꿨습니다 — 재정 확대는 국고채 공급 증가로 이어질 수 있어 채권시장에 변수입니다.
+SRC: [헤럴드경제](https://biz.heraldcorp.com/article/10977131) · [뉴스1](https://www.news1.kr/economy/trend/6394110) · [아시아경제](https://view.asiae.co.kr/article/2026122210532813833)
+### ② [미국] 12월 소비자신뢰지수 92.2로 10포인트 급락…주가 하락·금리 인상·고용 둔화가 심리 눌러, 오늘 밤 11월 PCE 발표
+컨퍼런스보드 소비자신뢰지수(Consumer Confidence Index)가 11월 102.4(하향 수정)에서 12월 92.2로 떨어져 시장 예상(102.0)을 크게 밑돌았습니다. 향후 6개월 전망을 보여주는 기대지수는 73.8로 9.2포인트 내렸고, '일자리가 구하기 어렵다'는 응답은 20.4%로 늘었습니다. 시장은 1월 FOMC에서 0.25%p 인상 확률을 약 85%로 보고 있으며, 오늘 밤(한국시간 10시 30분) 나올 11월 개인소비지출(PCE) 물가는 근원 기준 전년 대비 3.3~3.4% 수준으로 예상됩니다.
+WHY: 물가 때문에 금리를 올리는데 소비심리는 꺾이는 '스태그플레이션(Stagflation)형' 신호입니다 — PCE가 예상보다 높으면 연준의 고민이 더 커집니다.
+SRC: [Kitco(Reuters)](https://www.kitco.com/news/off-the-wire/2026-12-22/us-consumer-confidence-falls-december-amid-stock-market-selloff) · [FinancialMarkets.com](https://www.financialmarkets.com/article/consumer-confidence-gave-back-most-of-its-november-jump-the-10-year-yield-did-no) · [Business Recorder](https://www.brecorder.com/news/40454755/dollar-holds-ground-ahead-of-key-us-inflation-reading)
+### ③ [중동·원자재] 유조선 공격, 호르무즈 넘어 걸프·홍해로 확산…카타르 LNG선 피격, 후티는 아람코 공격 주장
+12/22 카타르 국적 LNG 운반선이 아라비아만에서 미확인 발사체에 맞았고, 이란 혁명수비대는 호르무즈 인근에서 유조선 4척이 폭발·화재를 일으켰다고 주장했습니다. 예멘 후티 반군은 사우디 아람코 시설과 가스 공장, 홍해 항구를 공격했다고 밝혔습니다(일부 주장은 미확인). 공격 범위가 넓어지자 브렌트유 2월물은 하루 새 3.6% 뛰어 93.90달러로 마감했습니다.
+WHY: 원유뿐 아니라 LNG 수송로까지 위협받기 시작했습니다 — 겨울철 가스 가격과 한국의 에너지 수입 비용에 직접 부담입니다.
+SRC: [gCaptain](https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/) · [GlobalEye24](https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566) · [The Hans India](https://www.thehansindia.com/news/international/yemens-houthis-claim-attacks-on-saudi-gas-plant-aramco-and-red-sea-port-1154548)
+
+## 2) 금융시장
+### ① 美 증시 5일 만에 하락: 반도체지수 4.6%↓…엔비디아 신용등급 AA-로 강등, 케이던스 13.9%·앤트로픽 7.2% 급락
+12/22 S&P500은 0.42%, 나스닥은 1.08% 내렸습니다. 대중국 AI 칩 수출통제 법안이 대통령 서명만 남기자 반도체가 일제히 팔려 엔비디아 -4.6%, AMD -5.8%, 인텔 약 -4%였습니다. S&P글로벌레이팅스는 수출통제 위반 의혹 조사와 내부통제 문제를 이유로 엔비디아 장기 신용등급을 AA에서 AA-로 한 단계 내리고 전망도 '부정적'으로 바꿨습니다(위반 여부는 아직 확인되지 않음). 반도체 설계 소프트웨어 업체 케이던스는 13.9%, 나스닥100 편입 이틀째인 앤트로픽은 7.17% 떨어졌습니다.
+WHY: 신용등급까지 건드린 것은 규제 리스크가 '주가'를 넘어 '자금조달 비용'으로 번질 수 있다는 뜻입니다 — 반면 메타·아마존은 1% 넘게 올라 AI 안에서도 차별화가 나타났습니다.
+SRC: [뉴스핌](https://www.newspim.com/news/view/20261223000049) · [Stock Titan](https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026) · [The Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits)
+### ② 코스피 2.21% 내려 5,173…외국인 1.1조원 '팔자' 13거래일째, SK하이닉스 5.2%·삼성전자 3.6%↓
+코스피는 116.93포인트 내린 5,173.41, 코스닥은 1.97% 내린 744.27로 마감했습니다. 외국인이 1조1,319억원을 순매도해 하루 전 줄어들던 매도세가 다시 커졌고, 개인이 1조45억원을 받아냈습니다. 미국 수출통제 법안 부담에 SK하이닉스(118만2,000원, -5.21%), 삼성전자(17만8,900원, -3.61%), 삼성전기(-5.70%)가 크게 내렸고, 삼성바이오로직스(+2.93%)는 올랐습니다.
+WHY: 지수 비중이 큰 반도체 두 종목이 하루 만에 전날 상승분을 지웠습니다 — 외국인 매도가 멈추지 않는 한 '산타 랠리'는 기대하기 어렵다는 평가입니다.
+SRC: [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500197) · [파이낸셜뉴스](https://www.fnnews.com/news/202612221634564611)
+### ③ 증시 급락에 국고채 3년 3.475%로 5.3bp 하락…원/달러는 1,339원으로 반등, 美 10년물은 5.02% 보합
+주식이 급락하자 안전자산인 채권으로 돈이 몰려 국고채 3년물은 3.475%(-5.3bp), 10년물은 3.651%(-2.0bp)로 내렸고, 통안채 2년물은 5월 이후 가장 낮았습니다. 원/달러 환율은 수탁(커스터디) 달러 매수가 들어오며 6.9원 오른 1,339.3원으로 나흘 만에 올랐습니다. 미국에선 소비심리 급락에도 10년물이 5.02%로 움직이지 않았고 2년물은 1bp 내린 4.85%였습니다.
+WHY: 한국 채권은 '증시 불안'에 반응하고 미국 채권은 'PCE 물가'를 기다리는 모습입니다 — 한미 장기금리 차는 약 137bp까지 벌어졌습니다(단순 계산).
+SRC: [이투데이(채권)](https://www.etoday.co.kr/news/view/2664195) · [이투데이(환율)](https://www.etoday.co.kr/news/view/2664129) · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026)
+### ④ 브렌트 93.9달러로 3.6% 급등 vs 금은 3,613달러로 또 하락…비트코인은 4만5천 달러 안팎
+WTI 2월물은 3.27% 오른 84.34달러, 브렌트 2월물은 3.63% 오른 93.90달러로 정산됐습니다. 반면 금 2월물은 0.6% 내린 약 3,613달러로 약세가 이어졌고, 비트코인은 4만5천 달러대에서 머물렀습니다. 달러인덱스는 106선 초반으로 소폭 올랐습니다.
+WHY: 유가가 오르면 물가→금리 인상 기대가 강해지고, 이는 이자가 없는 금과 비트코인에는 불리하게 작용합니다.
+SRC: [GlobalEye24](https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566) · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026) · [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-22-december-2026)
+
+## 3) 국제 산업·기업
+### ① [에너지·PEF·M&A] 셸, 美 태양광 개발사 실리콘랜치 지분 31% 아폴로에 14.6억 달러 매각…인도 재생에너지 자회사도 18억 달러에 매각
+셸이 2018년부터 보유해 온 미국 태양광·저장장치 개발사 실리콘랜치 지분 전량을 아폴로가 운용하는 펀드에 넘기기로 했습니다. 실리콘랜치는 미국·캐나다 200여 개 프로젝트에서 8.5GW 이상을 계약·건설·운영 중이며, 거래 후 아폴로가 최대주주가 됩니다. 같은 날 셸은 인도 재생에너지 회사 스프링에너지 그룹을 아디티야 비를라 리뉴어블스에 18억 달러에 파는 거래도 마무리했습니다.
+WHY: 석유 메이저는 재생에너지를 팔아 본업에 집중하고, 사모펀드는 AI 전력 수요를 노려 발전 자산을 사는 '자산 손바뀜'이 이어지고 있습니다.
+DEAL: 매각가 14.6억 달러(현금 유입 순액 약 12.8억 달러 예상) · 지분율 31% → 100% 지분가치 약 47억 달러(단순 역산, 부채·조건 미반영) · EV·멀티플: 확인 불가 · 종결 2027년 상반기 예정(규제 승인 필요) · 스프링에너지 매각 18억 달러(종결, 5GWp 포트폴리오)
+SRC: [Shell 보도자료](https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-signs-agreement-to-sell-shareholding-in-solar-developer-silicon-ranch-corporation.html) · [Oil & Gas Journal](https://www.ogj.com/energy-transition/news/55426853/shell-reshapes-power-portfolio-with-two-divestments) · [PrimeXBT News](https://primexbt.com/news/shell-agrees-to-sell-its-31-silicon-ranch-stake-to-apollo-funds-for-1-46-billion/)
+### ② [보험·M&A] 처브, 중미 최대 민간 보험사 ASSA 세구로스 12억 달러 현금 인수…6개국 시장점유율 11.8%
+글로벌 손해보험사 처브(Chubb)가 파나마의 그루포 ASSA로부터 보험 자회사 ASSA 세구로스를 사들입니다. 1937년 설립된 이 회사는 파나마·코스타리카·과테말라 등 중미 6개국에서 기업·개인 손해보험과 생명·상해보험을 팔고, 연간 원수보험료가 약 10억 달러입니다. 그루포 ASSA는 보험 외 다른 사업은 계속 보유합니다.
+WHY: 성장이 더딘 선진국 대신 신흥국 보험 시장을 인수로 넓히는 전략입니다 — 국내 보험사들의 동남아 진출 전략과 비교해 볼 만합니다.
+DEAL: 인수가 약 12억 달러 전액 현금 · 원수보험료 약 10억 달러 → 인수가/보험료 약 1.2배(단순 역산) · PBR·순이익 멀티플: 확인 불가 · 자문사: 확인 불가 · 종결 2027년 예정(규제 승인 필요)
+SRC: [Insurance Journal](https://www.insurancejournal.com/news/international/2026/12/22/896814.htm) · [Business Insurance](https://www.businessinsurance.com/chubb-to-buy-central-american-insurer-for-1-2-billion/)
+### ③ [화학·구조조정] 美 작물보호제 업체 FMC, 배당 전격 중단·현금흐름 가이던스 철회…대출 약정의 재무 조건도 완화
+FMC는 12/21 분기 배당을 즉시 중단(연 약 5,000만 달러 절감)하고 2026년 잉여현금흐름(FCF) 가이던스를 철회했다고 밝혔습니다. 작물보호제 시장의 불확실성과 북미 고객 선급금이 줄 수 있다는 점을 이유로 들었고, 4분기 조정 EBITDA 전망(2.1억~2.3억 달러)은 유지했습니다. 은행들과는 리볼빙 신용한도(RCF)의 재무약정(Covenant) 완화에 합의했고, 인도 사업 매각 대금은 빚 갚는 데 씁니다.
+WHY: 배당 중단·약정 완화·자산 매각이 한꺼번에 나온 것은 전형적인 '재무구조 방어' 신호입니다 — 국내 농화학·정밀화학 업체들의 업황 판단에도 참고가 됩니다.
+DEAL: 배당 중단 효과 연 약 5,000만 달러 · 4분기 조정 EBITDA 가이던스 2.1억~2.3억 달러 유지 · 신용한도 재무약정 완화 합의(세부 조건 확인 불가), 2027년 상반기 갱신 추진 · 인도 사업 매각·美 델라웨어 부동산 세일앤리스백(Sale & Leaseback) 협상 중
+SRC: [SEC 8-K(보도자료)](https://www.sec.gov/Archives/edgar/data/0000037785/000119312526506222/d112021dex991.htm) · [Stock Titan](https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026)
+
+## 4) 국내 산업·기업
+### ① [반도체·설비투자] 삼성전자·SK하이닉스, 이달에만 장비 3,623억원 발주…평택 P4·용인 Y1 신규 팹 가동 서둘러
+DART 공시를 모으면 두 회사가 12월 들어 장비업체 13곳과 14건, 총 3,623억원(삼성 1,909억원·SK 1,714억원)의 공급계약을 맺었습니다. 삼성은 평택 P4에서 1c(6세대 10나노급) D램 증설용 장비와 HBM 테스트 장비를, SK하이닉스는 용인 클러스터 첫 팹(Y1) 장비와 HBM4 테스트 장비(유니테스트·디지털프론티어 약 848억원)를 주문했습니다. 용인 Y1은 2027년 2월부터 장비 반입이 시작되고, 두 회사 D램 생산능력은 2027년 말까지 약 13.9% 늘어날 전망입니다.
+WHY: 미국 규제로 주가가 흔들려도 실제 증설은 계속되고 있습니다 — 수주 공시가 이어지는 국내 장비주에는 실적으로 확인되는 호재입니다.
+DEAL: 총 발주 3,623억원(14건, 13개사) · 삼성 1,909억원 / SK하이닉스 1,714억원 · 최대 수주: STI·씨앤지하이테크 합산 약 1,390억원 · 두 회사 D램 능력 월 133만→151.5만장(웨이퍼 기준, 업계 추정)
+SRC: [파이낸셜뉴스](https://www.fnnews.com/news/202612220700461201) · [스타뉴스](https://www.starnewskorea.com/business-life/2026/12/22/2026122210460874210)
+### ② [PEF·M&A] UCK파트너스, 피부과 필링 '라라필' 에이치투메디 지분 51% 350억원에 인수…쎄라덤과 합쳐 '메디컬 뷰티' 플랫폼
+사모펀드(PEF) 운용사 UCK파트너스가 병원용 필링 제품 '라라필'로 알려진 에이치투메디의 지분 51%를 사들이는 주식매매계약(SPA)을 맺었습니다. 구주 매입과 신주 인수를 섞은 구조이며, 9월에 100% 인수한 메디컬 스킨케어 기업 쎄라덤과 합쳐 국내 1위 필링 플랫폼을 만든다는 계획입니다. 쎄라덤은 국내 피부과 3,000여 곳과 거래하고 약 20개국에 수출하며, 두 회사의 주력 수출 시장이 겹치지 않는다는 점을 노렸습니다.
+WHY: 먼저 '플랫폼' 회사를 사고 비슷한 회사를 덧붙여 덩치를 키우는 볼트온(Bolt-on) 전략의 전형입니다 — K-뷰티 의료기기·더마 분야가 PEF의 인기 투자처임을 보여줍니다.
+DEAL: 지분 51%, 350억원 · 구조: 구주 매입+신주 인수 혼합 · 100% 지분가치 약 686억원(단순 역산, 신주 대금 포함 여부에 따라 달라짐) · 매도인·매출·EBITDA·멀티플: 확인 불가 · 플랫폼: 쎄라덤(2026년 9월 100% 인수)
+SRC: [서울경제 시그널](https://m.sedaily.com/article/20129860) · [Beloud](https://www.beloud.com/news/153636701)
+### ③ [IPO] 공모가 25% 낮춘 데스틴파워, 상장 첫날 장중 3배 넘게 올랐다가 상승폭 대거 반납…오늘 엠디에스코리아 상장
+연료전지·ESS 전력변환장치 업체 데스틴파워가 12/22 코스닥에 상장해 시초가 1만7,310원으로 출발한 뒤 장중 1만8,490원(공모가 대비 약 +208%)까지 올랐습니다. 이후 매물이 쏟아지며 오후 2시께 1만1,300원(+88%) 안팎까지 밀렸습니다. 10월 두산퓨얼셀과 맺은 1,075억원 규모 인버터 공급계약(약 73%가 미국 데이터센터용)이 'AI 전력' 테마로 주목받았습니다.
+WHY: 몸값을 깎은 공모주가 첫날 크게 오르는 연말 패턴이 이어졌지만, 변동폭이 커 개인 투자자의 추격 매수는 위험할 수 있습니다.
+DEAL: 확정 공모가 6,000원(희망밴드 8,000~1만1,000원 하단 대비 -25%) · 공모액 120억원 · 수요예측 217.02:1 · 일반청약 41.38:1 · 대표주관 한국투자증권 · 2025년 매출 299억원·영업이익 17억원 · 첫날 종가: 확인 불가
+SRC: [한국경제](https://www.hankyung.com/article/2026122244496) · [비즈니스포스트](https://www.businesspost.co.kr/BP?command=article_view&num=455028) · [잡포스트](https://www.job-post.co.kr/news/articleView.html?idxno=247057)
+### ④ [항공·PEF·M&A] VIG파트너스, 에어프레미아 인수 협상 잠정 중단…환율 하락에 매각 측 '좀 더 버티기'
+이스타항공을 보유한 PEF 운용사 VIG파트너스의 에어프레미아 인수 협상이 잠정 중단된 것으로 전해졌습니다(딜사이트·IB업계). 원/달러 환율이 크게 내려 달러로 비용을 내는 항공사 실적이 좋아질 여지가 생기자 매각 측의 매각 의지가 약해졌다는 분석입니다. 앞서 9월 보도에 따르면 매도 측은 최소 4,000억원 이상을 원했고, VIG는 완전 자본잠식과 리스부채를 근거로 가격을 낮추려 해 시각차가 컸습니다.
+WHY: 환율이 기업 가치 평가를 바꿔 딜을 멈춰 세운 사례입니다 — 항공·해운처럼 달러 비용이 큰 업종의 밸류에이션은 환율 가정에 매우 민감합니다.
+DEAL: 대상: 경영권 지분 약 70%(AP홀딩스 48%·타이어뱅크 22%, 9월 보도 기준) · 매도 측 희망가 4,000억원 이상(9월 보도) · 4,000억원 가정 시 EV/EBITDA 약 9~10배(보도 산정) vs 대명소노 7.5~8.5배·대한항공 6~8배 사례 · VIG 제시가: 확인 불가
+SRC: [딜사이트(뉴스모음)](https://dealsite.co.kr/articles/175017) · [아주경제(9월)](https://www.ajunews.com/view/20260917143942336)
+
+## 🗓 이번 주 체크할 일정
+- 12/23(수) 한은 금융안정보고서 / 엠디에스코리아 코스닥 상장 / 밤 10시 30분 美 11월 PCE(근원 3.3~3.4% 예상)·3분기 GDP 확정치·내구재 주문 — [한국금융신문](https://www.fntimes.com/html/view.php?ud=202612220708107569141825007d_18) · [Business Recorder](https://www.brecorder.com/news/40454755/dollar-holds-ground-ahead-of-key-us-inflation-reading)
+- 12/24(목) 한은 12월 소비자심리지수 / 제논 코스닥 상장 / 美 증시 조기 폐장 · 12/25(금) 성탄절 한국·미국 휴장 — [한국금융신문](https://www.fntimes.com/html/view.php?ud=202612220708107569141825007d_18) · [딜사이트(IPO 캘린더)](https://dealsite.co.kr/articles/174929)
+- 대중국 AI 칩 수출통제 법안 트럼프 대통령 서명 여부(상·하원 통과 완료) — [Stock Titan](https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026)
+- 12/28(월) LIG D&A 영구채 5,000억원 납입 · 1/5 PS일렉트로닉스 200억원 영구 CB 납입(국민성장펀드 연계) / 앤트로픽 첫 보호예수 해제 — [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150136.html) · [서플](https://supple.kr/news/cmxy2t9986op6ztceewdn3hg3) · [The Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits)
+- 다음 달: 1/26~27 FOMC(1월 인상 확률 약 85%) · 1월 정부 국고채 발행계획 발표 — [Business Recorder](https://www.brecorder.com/news/40454755/dollar-holds-ground-ahead-of-key-us-inflation-reading) · [이투데이](https://www.etoday.co.kr/news/view/2664195)
