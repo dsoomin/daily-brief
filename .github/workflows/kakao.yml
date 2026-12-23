@@ -4,16 +4,43 @@ on:
   push:
     branches: [main]
     paths: [latest.json]
-  workflow_dispatch:   # "Run workflow" button for manual tests
+  schedule:
+    # Backup tries in case Kakao's servers were unreachable when the brief was published
+    - cron: "45 23 * * *"   # 08:45 KST
+    - cron: "15 1 * * *"    # 10:15 KST
+    - cron: "15 3 * * *"    # 12:15 KST
+  workflow_dispatch:   # "Run workflow" button: always sends
+
+concurrency:
+  group: kakao-send
+  cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
   send:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Decide whether to send
+        id: check
+        run: |
+          git pull -q origin main || true
+          today=$(python3 -c "import json;print(json.load(open('latest.json'))['date'])")
+          sent=$(cat data/kakao_sent.txt 2>/dev/null || echo none)
+          echo "latest=$today sent=$sent event=${{ github.event_name }}"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$today" = "$sent" ]; then
+            echo "go=no" >> "$GITHUB_OUTPUT"; echo "Already sent - nothing to do."
+          else
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          fi
+          echo "date=$today" >> "$GITHUB_OUTPUT"
       - name: Wait for GitHub Pages to publish
+        if: steps.check.outputs.go == 'yes' && github.event_name == 'push'
         run: sleep 60
       - name: Send KakaoTalk message to me
+        if: steps.check.outputs.go == 'yes'
         env:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
           KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
@@ -24,3 +51,17 @@ jobs:
             exit 0
           fi
           python3 scripts/send_kakao.py
+      - name: Record that today's brief was sent
+        if: steps.check.outputs.go == 'yes'
+        run: |
+          git config user.name "kakao-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p data && echo "${{ steps.check.outputs.date }}" > data/kakao_sent.txt
+            git add data/kakao_sent.txt
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -q -m "Kakao sent ${{ steps.check.outputs.date }}"
+            git push origin HEAD:main && exit 0
+            sleep 10
+          done
