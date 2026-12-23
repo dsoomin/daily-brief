@@ -1,0 +1,100 @@
+TITLE: Daily Brief · 2026년 12월 24일 (목)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/23(수) 오전~12/24(목) 오전 7시 30분(KST)까지 보도 · 시장 수치는 12/23(수) 종가
+SUM: 미국과 중국이 무역휴전을 내년 7월 10일까지 6개월 연장하자 뉴욕증시가 반등해 다우가 다시 5만선 위로 올라섰고, 근원 PCE 물가가 3.4%로 3년 만에 최고였지만 시장은 크게 흔들리지 않았습니다. 코스피는 기관 매수에 0.97% 올라 5,223으로 회복했고, 이란 추가 공격 계획이 없다는 트럼프 발언에 브렌트유는 3.5% 내렸습니다. 딜 쪽에서는 알트리아·JT의 임페리얼 브랜즈 '최종' 인수 제안(주당 40파운드), GTCR의 어플라이드 시스템즈 인수, 카카오엔터의 웹툰·웹소설 사업 3,100억원 매각이 눈에 띕니다.
+SNAP:
+코스피|5,223.44|+0.97%|12/23 · 기관 +9,582억원 · [파이낸셜뉴스](https://www.fnnews.com/news/202612231558336065)
+코스닥|740.53|-0.50%|12/23 · [파이낸셜뉴스](https://www.fnnews.com/news/202612231558336065)
+S&P 500|7,378.44|+0.82%|12/23 · [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02177926645681800)
+나스닥 종합|25,028.96|+1.14%|12/23 · [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02177926645681800)
+다우|50,106.46|+0.65%|12/23 · 12/9 이후 처음 5만선 마감 · [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02177926645681800)
+필라델피아 반도체지수|확인 불가|+1.75%|12/23 · 전날 -4.57% 이후 반등 · [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02177926645681800)
+미 국채 2년|4.861%|+1.8bp|12/23 장 후반 · [investingLive](https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/)
+미 국채 10년|5.016%|+0.5bp|12/23 장 후반 · [investingLive](https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/)
+국고채 3년|3.463%|-1.2bp|12/23 · [서플](https://supple.kr/news/cmxzurhm584kq14fxgheswy3g)
+국고채 10년|3.660%|+0.9bp|12/23 · 30년물 +3.7bp · [서플](https://supple.kr/news/cmxzurhm584kq14fxgheswy3g)
+원/달러|1,338.9원|-0.4원|12/23 오후 3시30분 · [아시아경제](https://view.asiae.co.kr/article/2026122315334885756)
+달러인덱스(DXY)|확인 불가|소폭 강세|12/23 · 블룸버그 달러지수 +0.1% · [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02177926645681800)
+WTI|$81.29|-3.62%|12/23 2월물 정산가 · [House of Saud](https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/)
+브렌트|$90.65|-3.46%|12/23 정산가 · [House of Saud](https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/)
+금|$3,622.73|+0.66%|12/23 현물 장 후반 · [investingLive](https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/)
+비트코인|$46,920|-2.18%|12/23 미국 장 후반 · [investingLive](https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/)
+외국인 코스피 순매수|+69억원|순매수 전환|12/23 · 13거래일 연속 매도 멈춤 · 개인 -9,836억원 · [파이낸셜뉴스](https://www.fnnews.com/news/202612231558336065)
+
+NOTE: ※ 미 국채·금·비트코인은 미국 장 후반 값이라 공식 종가와 조금 다를 수 있습니다. 금 2월물 선물은 3,609.50달러(+0.7%)로 정산됐습니다. 달러인덱스 수준, 필라델피아 반도체지수 종가, 회사채 AA- 3년 금리(크레딧 스프레드, Credit Spread 계산용)는 무료 자료로 확인하지 못했습니다. 기관 순매수는 보도에 따라 9,582억~9,596억원으로 차이가 있습니다.
+## 1) 거시경제
+### ① [미국·중국] 미·중 무역휴전 6개월 연장(내년 7월 10일까지)…트럼프는 대중 AI 칩 법안에 '무역전쟁' 경고하며 거부권 시사
+베선트 재무장관은 미국과 중국이 내년 1월 끝날 예정이던 무역휴전을 7월 10일까지 6개월 늘리기로 했다고 밝혔습니다. 2025년 '부산 합의'로 미국은 관세를 되돌리고 중국은 희토류 수출 제한을 미뤄 왔는데, 이 구조가 반년 더 유지되는 것입니다. 다만 의회를 통과한 대중 AI 칩 수출통제 법안이 남아 있습니다. 트럼프 대통령은 WSJ에 이 법안이 "대규모 무역전쟁"을 부를 수 있다고 말해 거부권 가능성을 내비쳤고, 중국은 법안이 발효되면 희토류 수출 전면 금지를 검토 중이라고 로이터가 보도했습니다(거부권이 행사돼도 의회가 재의결로 뒤집을 수 있음).
+WHY: 휴전 연장은 단기 호재지만, 칩 법안 하나에 '희토류 금지'라는 맞불이 걸려 있어 반도체·배터리·방산 공급망 위험은 그대로입니다.
+SRC: [Axios](https://www.axios.com/2026/12/23/china-trade-truce-chips) · [NBC News](https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200) · [뉴스1](https://www.news1.kr/world/international-economy/6397298)
+### ② [미국] 11월 근원 PCE 물가 3.4%로 3년 만에 최고…3분기 성장률 4.3% 확정, 1월 금리 인상 확률 80%대 유지
+연준이 가장 중시하는 물가지표인 개인소비지출(PCE) 물가는 11월 전년 대비 3.8%(예상 3.7%), 식품·에너지를 뺀 근원 PCE는 3.4%로 2023년 11월 이후 가장 높았습니다. 다만 전월 대비로는 헤드라인 0.1%, 근원 0.2%로 10월(각 0.3%)보다 오름폭이 줄었습니다. 3분기 국내총생산(GDP) 성장률은 연율 4.3%로 확정됐지만, 11월 내구재 주문(-1.6%)과 신규주택 판매(56.2만 채, 2022년 9월 이후 최저)는 부진했고 애틀랜타 연은의 4분기 성장률 추정치(GDPNow)는 0.8%로 낮아졌습니다.
+WHY: 물가 수준은 높지만 '월간 속도'는 꺾였고 경기 지표는 식고 있습니다 — 기준금리(Policy Rate) 4.00~4.25%에서 1월 추가 인상(시장 확률 약 83~85%) 이후 경로를 두고 논쟁이 커질 수 있습니다.
+SRC: [investingLive](https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/) · [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02177926645681800) · [Quartz](https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326)
+### ③ [한국] 한은 금융안정보고서 "시스템은 안정적, 가계대출은 두 달 새 12.2조원 증가"…소비자심리는 102.0으로 석 달째 하락
+한국은행은 하반기 금융안정보고서에서 금융기관 자본비율이 규제 기준을 웃돌아 시스템은 안정적이라고 평가했습니다. 하지만 금융권 가계대출이 10~11월 12.2조원 늘었고, 금융취약성지수(FVI)는 46.7로 10분기째 올라 장기 평균(46.5)을 넘었습니다. 오늘 발표된 12월 소비자심리지수(CCSI)는 102.0으로 1.1포인트 내렸고, 집값 전망을 보여주는 주택가격전망지수는 118에서 106으로 12포인트 급락했습니다.
+WHY: 금리를 세 번 올렸는데도(3.25%) 대출은 다시 늘고, 반대로 소비심리와 집값 기대는 꺾이기 시작했습니다 — 한은의 추가 인상 판단이 더 어려워지는 조합입니다.
+SRC: [이데일리(금안보고서)](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03473526645681472) · [뉴스핌](https://www.newspim.com/news/view/20261223000800) · [파이낸셜뉴스(소비심리)](https://www.fnnews.com/news/202612231706098534)
+
+## 2) 금융시장
+### ① 美 증시 반등: 다우 5만106으로 5만선 회복…엔비디아 4.4%·앤트로픽 10.9% 급등, 희토류주도 강세
+미·중 휴전 연장 소식에 S&P500은 0.82%, 나스닥은 1.14% 올랐고 다우는 325포인트 올라 12/9 이후 처음으로 5만선 위에서 마감했습니다. 전날 4.6% 급락했던 반도체지수는 1.75% 반등했고 엔비디아(+4.36%), 브로드컴(+2.75%), AMD(+2.52%)가 올랐습니다. 중국의 희토류 수출 금지 검토 보도에 MP머티리얼즈 등 미국 희토류주가 6~7% 뛰었고, 변동성지수(VIX)는 9% 넘게 내려 15선으로 낮아졌습니다.
+WHY: 뜨거운 물가 지표보다 '무역 리스크 완화'를 더 크게 반영했습니다 — 미국 증시가 연말 '산타 랠리'에 다시 시동을 거는 모습입니다.
+SRC: [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02177926645681800) · [VistaP Global](https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/)
+### ② 코스피 0.97% 올라 5,223…기관 9,600억원 '사자', 외국인 매도 13일 만에 멈춰·원전주 급등
+코스피는 50.03포인트 오른 5,223.44로 마감했습니다. 장중 5,300선을 넘었다가 상승폭을 일부 반납했고, 코스닥은 0.50% 내린 740.53이었습니다. 투자신탁(약 6,030억원)과 사모펀드(약 5,220억원)를 중심으로 기관이 사들였고, 외국인도 69억원 순매수로 돌아서 13거래일 연속 매도를 멈췄습니다. 삼성전자는 1.06% 오른 18만800원, SK하이닉스는 0.42% 내린 117만7,000원이었으며, 체코 원전 보조금 승인에 두산에너빌리티가 7.71% 올랐습니다.
+WHY: 미국 칩 법안 초안이 '중국 밖 외국 기업의 기존 공장'은 예외로 둔다는 분석이 나오며 삼성·SK의 중국 공장 리스크 우려가 다소 줄었습니다.
+SRC: [파이낸셜뉴스](https://www.fnnews.com/news/202612231558336065) · [뉴스핌](https://www.newspim.com/news/view/20261223001054)
+### ③ 금리·환율: 미 2년물 4.86%로 소폭 상승, 10년물 5.02% 유지…국고채는 3년 3.463%↓·30년 3.862%↑, 원/달러 1,338.9원
+PCE 발표 뒤 미 국채 2년물은 1.8bp 오른 4.861%, 10년물은 0.5bp 오른 5.016%로 10년물이 5%대를 지켰습니다. 서울 채권시장에서는 국고채 3년물이 1.2bp 내린 반면 10년물(+0.9bp)·30년물(+3.7bp)은 올라 장기물 위주로 약세였습니다. 원/달러 환율은 0.4원 내린 1,338.9원으로 거의 움직이지 않았습니다.
+WHY: 단기 금리는 내리고 장기 금리는 오르는 '스티프닝(Steepening)'은 내년 국고채 공급(재정 확대) 부담을 반영한다는 해석이 가능합니다.
+SRC: [investingLive](https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/) · [서플](https://supple.kr/news/cmxzurhm584kq14fxgheswy3g) · [아시아경제](https://view.asiae.co.kr/article/2026122315334885756)
+### ④ 브렌트유 90.65달러로 3.5% 급락…트럼프 "이란 추가 공격 당장 계획 없다"·미 원유재고 깜짝 증가, 금은 반등
+브렌트유는 3.25달러 내린 90.65달러, WTI는 3.05달러 내린 81.29달러로 정산돼 전날 상승분을 거의 지웠습니다. 트럼프 대통령이 이란에 대한 추가 군사행동을 당장 계획하지 않는다고 말했고, 미국 상업용 원유재고가 예상(76.4만 배럴 감소)과 달리 82.8만 배럴 늘었습니다. 금 현물은 0.66% 오른 3,622달러대, 비트코인은 2.2% 내린 4만6,900달러대였습니다.
+WHY: '당장 계획 없음'은 앞으로의 결정을 보장하는 말이 아니고 페르시아만 선박 공격도 계속되고 있어, 유가 변동성은 연말에도 클 수 있습니다.
+SRC: [House of Saud](https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/) · [Tribune(Reuters)](https://tribune.com.pk/story/2647049/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran) · [investingLive](https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/)
+
+## 3) 국제 산업·기업
+### ① [소비재·M&A] 알트리아·JT, 英 임페리얼 브랜즈에 주당 40파운드 '최종' 제안…약 300억 파운드, 오늘 런던 오후 5시 시한
+미국 담배회사 알트리아와 일본담배(JT)가 공동으로 영국 임페리얼 브랜즈 인수가를 주당 38.5파운드에서 40파운드(현금)로 올리고 "최선이자 최종 제안"이라고 밝혔습니다. 임페리얼 이사회는 앞서 세 차례 제안을 거절했고, 4차(38.5파운드) 제안도 독자 생존 능력에 자신이 있다며 검토만 하고 있었습니다. 영국 인수합병 규정(Takeover Code)상 알트리아는 오늘(12/24) 런던 시간 오후 5시까지 확정 제안을 하거나 포기해야 하며, 인수 측은 주주들에게 이사회를 압박해 시한을 연장해 달라고 요청했습니다.
+WHY: '최종 제안'이라고 선언하면 영국 규정상 더 올릴 수 없습니다 — 이사회가 받을지, 주주가 압박할지가 오늘 밤 결정되는 전형적인 적대적 인수전의 마지막 장면입니다.
+DEAL: 제안가 주당 40파운드 전액 현금(최종) · 총 지분가치 약 300억 파운드(블룸버그) · 직전 38.5파운드 제안 = 약 291억 파운드, 11/25 종가 30.30파운드 대비 27.1% 프리미엄 · 40파운드 기준 프리미엄 약 32%(단순 역산) · 배당(주당 41.68p 등) 별도 지급 조건 · 알트리아·JT 분담 비율·자금조달·EV/EBITDA: 확인 불가
+SRC: [Quartz](https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final) · [Imperial Brands 공시(12/21)](https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth0)
+### ② [PEF·M&A] GTCR, 보험 소프트웨어 1위 어플라이드 시스템즈 경영권 인수…헬만앤프리드먼은 12년 만에 대부분 회수
+미국 사모펀드(PEF) GTCR이 헬만앤프리드먼(H&F)으로부터 보험대리점 관리 소프트웨어 업체 어플라이드 시스템즈의 경영권 지분을 사들이기로 했습니다. H&F와 JMI에쿼티, 알파벳의 캐피털G, 스톤포인트 펀드는 소수 지분을 계속 보유하고 경영진도 그대로 갑니다. 어플라이드는 7개국 3,000명 이상 직원을 둔 회사로, 2014년 이후 매출이 4배로 늘었고 최근 AI 스타트업을 잇달아 인수했습니다.
+WHY: PEF끼리 회사를 주고받는 '세컨더리 바이아웃(Secondary Buyout)'에서 매도 측이 일부 지분을 남기는 '롤오버(Rollover)'는 고평가 논란을 줄이고 추가 상승을 노리는 구조입니다.
+DEAL: 거래 조건 비공개 · 9월 로이터 보도: 기업가치 최대 100억 달러, 연 EBITDA 5.5억 달러 이상 → EV/EBITDA 약 18배(단순 역산, 보도 기준) · H&F 2014년 인수가 약 18억 달러 · 매도 측 자문 JP모간·골드만삭스(9월 보도) · 인수금융 구조: 확인 불가 · 종결 2027년 1분기 예정
+SRC: [Business Insurance](https://www.businessinsurance.com/gtcr-to-acquire-majority-stake-in-applied-systems/) · [Insurance Journal(9월, Reuters)](https://insurancejournal.com/news/national/2026/09/24/886717.htm)
+### ③ [소프트웨어·PEF·상장폐지] 사모펀드 하벨리, 빅커머스 모회사 커머스닷컴 주당 4.15달러 현금 인수…EV 약 3.8억 달러
+기술 전문 PEF 하벨리 인베스트먼트가 온라인 쇼핑몰 구축 플랫폼 '빅커머스'를 운영하는 나스닥 상장사 커머스닷컴을 인수해 비상장사로 만듭니다. 공개매수(Tender Offer) 후 남은 주식은 2단계 합병으로 사들이는 방식이라 주주총회 표결이 필요 없고, 이사회는 만장일치로 찬성했습니다. 공개매수 과반 응모와 반독점 심사 대기기간 종료가 조건입니다.
+WHY: 주가가 크게 떨어진 중소형 소프트웨어 상장사를 PEF가 프리미엄을 얹어 사들이는 '테이크 프라이빗(Take-private)' 흐름이 연말까지 이어지고 있습니다.
+DEAL: 주당 4.15달러 전액 현금 · 기업가치(EV) 약 3.8억 달러 · 프리미엄: 12/23 종가 대비 약 28%, 90거래일 VWAP 대비 약 34% · 지분가치·멀티플: 확인 불가 · 자문: 커머스-모건스탠리, 하벨리-아틀라스 테크놀로지 그룹 · 종결 2027년 1분기 예정
+SRC: [GlobeNewswire 보도자료](https://www.globenewswire.com/news-release/2026/12/23/3427161/0/en/commerce-to-be-acquired-by-haveli-investments-for-4-15-per-share-in-cash.html)
+
+## 4) 국내 산업·기업
+### ① [콘텐츠·지배구조·M&A] 카카오엔터, 웹툰·웹소설 사업 '카카오페이지'로 물적분할해 日 카카오픽코마에 3,100억원 매각
+카카오엔터테인먼트가 스토리(웹툰·웹소설) 사업 일부를 떼어 신설회사 '카카오페이지'(가칭)를 만들고, 지분 100%를 일본 계열사 카카오픽코마에 3,100억원에 넘기기로 했습니다. 분할 기일은 2027년 3월 1일이고 처분은 2027년 중 예정입니다. 2021년 합쳤던 사업을 6년 만에 다시 나누는 것으로, 남는 카카오엔터는 음악·미디어 중심이 됩니다.
+WHY: 적자가 이어진 스토리 사업을 팔아 빚을 줄이는 동시에 IPO 때 몸값의 근거가 음악·미디어로 바뀝니다 — 계열사 간 거래라 가격의 적정성이 핵심 쟁점입니다.
+DEAL: 매각가 3,100억원(100%, 100만주) · 신설법인 순자산 1,574억원 → PBR 약 1.97배(딜사이트 산정) · 처분액 = 카카오엔터 자기자본의 30.86% · 분할 사업 매출 3,708억원(작년, 카카오엔터 별도 매출의 약 31%) → EV/Sales 약 0.84배(단순 역산, 순부채 미반영) · 매각대금 = 순차입금 5,173억원의 약 60% · 2023년 FI(PIF·GIC) 1.154조원 투자분 회수 셈법 변화
+SRC: [딜사이트](https://dealsite.co.kr/articles/175217) · [디지털투데이(공시)](https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=724835) · [서울경제(공시 모음)](https://m.sedaily.com/article/20130281)
+### ② [원전·수출] EU, 체코 두코바니 원전 5·6호기 국가보조금 최종 승인…한수원 기자재 조달·시공사 선정 본격화
+EU 집행위원회가 체코 정부의 두코바니 신규 원전 2기 지원계획을 최종 승인하고, 한국수력원자력(한수원)을 사업자로 뽑은 절차도 EU 규정에 맞는다고 판단했습니다. 체코 정부가 건설비 전액을 낮은 금리로 빌려주고 40년간 차액계약(CfD, 정해진 전력 가격과 시장 가격의 차이를 보전)을 맺는 구조입니다. 한수원은 2030년 3월까지 약 200개 품목을 순차 입찰하고, 앞서 대우건설 컨소시엄과의 협상이 결렬된 시공사도 내년 7월 전 새로 정할 계획입니다.
+WHY: 가장 큰 규제 관문을 넘으면서 국내 원전 기자재·정비 업체의 수주가 구체화될 수 있습니다 — 이날 두산에너빌리티 주가는 7.7% 올랐습니다.
+DEAL: 정부 대출 규모 230억~300억 유로(보도) · 40년 CfD · 총사업비·한수원 수주액: 기사 미기재 · 한전KPS 시운전정비계약 체결(12/10) · 시공사 계약 2027년 7월 전 목표
+SRC: [뉴스1](https://www.news1.kr/economy/trend/6396841) · [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350258.html) · [파이낸셜뉴스(주가)](https://www.fnnews.com/news/202612231558336065)
+### ③ [IPO] 샐러드 제조사 엠디에스코리아, 상장 첫날 장중 2만6,500원까지 130% 올랐다가 상승폭 절반 반납
+40일 넘게 보관되는 냉장 샐러드를 만드는 엠디에스코리아가 12/23 코스닥에 상장했습니다. 시초가 2만3,500원으로 공모가(1만1,500원)의 두 배를 넘겨 출발했고 장중 2만6,500원까지 올랐지만, 오후에는 1만7,000원대(공모가 대비 약 +52%)로 밀렸습니다. 공모가를 깎은 다른 새내기주와 달리 희망 범위 최상단에서 공모가를 정했고, 수요예측과 청약 모두 경쟁이 치열했습니다.
+WHY: 공모 규모가 작고 몸값이 낮은 종목에 돈이 몰리는 연말 IPO 시장의 특징을 보여줍니다 — 첫날 고점 대비 40% 넘게 빠진 만큼 추격 매수는 신중해야 합니다.
+DEAL: 확정 공모가 1만1,500원(밴드 9,500~1만1,500원 최상단) · 공모액 258.75억원 · 수요예측 879.92:1 · 일반청약 1,795.6:1, 증거금 약 5.8조원 · 상장 시 예상 시가총액 약 815억원 · 대표주관 미래에셋증권 · 첫날 종가: 확인 불가
+SRC: [딜사이트](https://dealsite.co.kr/articles/175175) · [잡포스트](https://www.job-post.co.kr/news/articleView.html?idxno=247373)
+### ④ [미디어·구조조정·M&A] 다우기술·CJ 컨소시엄, 중앙일보 5,200억원 신주 대금 납입…홍씨 일가 27년 경영 마침표, 연내 워크아웃 졸업 추진
+다우기술·CJ·신세계·사람인 컨소시엄이 12/23 중앙일보의 제3자배정 유상증자 대금 5,200억원을 냈습니다. 이 돈은 채권단 금융채무를 모두 갚는 데 쓰이며, 중앙일보는 올해 안에 워크아웃(기업구조개선) 졸업을 추진합니다. 모회사 중앙홀딩스 등 그룹 계열사들은 6월부터 법원 회생 절차를 밟고 있습니다.
+WHY: 부실 기업에 새 돈을 넣어 빚을 갚고 경영권을 넘겨받는 '구조조정형 M&A'가 마무리된 사례입니다 — 다우기술은 이 대금 일부를 회사채 발행으로 마련했습니다.
+DEAL: 신주 1억400만1주 × 주당 5,000원 = 5,200억원 · 납입: 다우기술 1,900억 / CJ 1,854억 / 신세계 731억 / 사람인 714억원 · 증자 후 지분: 다우기술 34.36%·CJ 33.53%·신세계 13.22%·사람인 12.92%(합 94.02%) · 100% 지분가치 약 5,531억원(단순 역산, 증자 후 기준)
+SRC: [이투데이](https://www.etoday.co.kr/news/view/2664489) · [딜사이트(M&A 캘린더)](https://dealsite.co.kr/articles/175009)
+
+## 🗓 이번 주 체크할 일정
+- 12/24(목) 제논 코스닥 상장 / 美 증시 오후 1시 조기 폐장 · 12/25(금) 성탄절 한국·미국 휴장 — [딜사이트(IPO 캘린더)](https://dealsite.co.kr/articles/174929) · [The Optimist News](https://theoptimist.news/stock-market-christmas-eve/)
+- 12/24(목) 런던 오후 5시(한국시간 25일 새벽 2시) 알트리아의 임페리얼 브랜즈 확정 제안 또는 포기 시한 — [Imperial Brands](https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth0)
+- 대중국 AI 칩 수출통제 법안: 트럼프 대통령 서명·거부권 결정, 중국의 희토류 대응 — [Axios](https://www.axios.com/2026/12/23/china-trade-truce-chips)
+- 12/30(수) 국내 증시 올해 마지막 거래일(폐장) · 2027년 1/4(월) 오전 10시 개장 — [MTN](https://news.mtn.co.kr/article/2026121710063167746)
+- 2027년 1/26~27 FOMC(1월 0.25%p 인상 확률 약 83~85%) · 2/1 SK이노베이션-SKIET 합병기일 — [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02177926645681800) · [딜사이트(M&A 캘린더)](https://dealsite.co.kr/articles/175009)
