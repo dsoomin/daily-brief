@@ -1,0 +1,100 @@
+TITLE: Daily Brief · 2026년 12월 25일 (금)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/24(목) 오전~12/25(금) 오전 7시 30분(KST)까지 보도 · 시장 수치는 12/24(목) 종가(미국은 오후 1시 조기 폐장) · 오늘 성탄절로 한국·미국 증시 휴장
+SUM: 성탄 전야 단축 거래에서 다우가 433포인트 올라 50,539로 마감하는 등 뉴욕증시가 사흘째 상승했고, 비트코인은 6% 가까이 뛰어 5만 달러에 근접했습니다. 트럼프 대통령은 "가장 큰 문제는 연준"이라며 금리 인상을 비판했지만, 시장은 1월 추가 인상 확률을 85% 안팎으로 보고 있습니다. 딜 쪽에서는 골드만삭스의 티맵모빌리티 경영권 인수(6,000억원), 아레스의 XPLR 인프라 상장폐지 인수(주당 11달러), 임페리얼 브랜즈 이사회의 알트리아·JT 인수안(300억 파운드) 수용 의사가 핵심입니다.
+SNAP:
+코스피|5,246.43|+0.44%|12/24 · 기관 약 +1.5조원 · [비즈니스코리아](https://www.businesskorea.co.kr/news/articleView.html?idxno=284673)
+코스닥|737.23|-0.45%|12/24 · [비즈니스코리아](https://www.businesskorea.co.kr/news/articleView.html?idxno=284673)
+S&P 500|7,430.93|+0.71%|12/24 조기 폐장 · 11/13 이후 최고 종가 · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026)
+나스닥 종합|25,187.15|+0.63%|12/24 · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026)
+다우|50,539.15|+0.86%|12/24 · +432.69p · [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026)
+미 국채 2년|약 4.86%|보합권|12/24 · [Kalkine](https://kalkine.com/news/general-news/is-the-10-year-treasury-yield-stuck-near-503-after-a-quiet-christmas-eve)
+미 국채 10년|약 5.03%|+1bp 안팎|12/24 · 30년물 약 5.43% · [Kalkine](https://kalkine.com/news/general-news/is-the-10-year-treasury-yield-stuck-near-503-after-a-quiet-christmas-eve)
+국고채 3년|3.456%|-0.7bp|12/24 · 8개월 만의 최저 경신 · [베타뉴스](https://www.betanews.net/article/view/beta202612240154)
+국고채 10년|3.642%|-1.8bp|12/24 · 30년물 3.853%(-0.9bp) · [베타뉴스](https://www.betanews.net/article/view/beta202612240154)
+원/달러|1,335.4원|-3.5원|12/24 오후 3시30분 · [비즈니스코리아](https://www.businesskorea.co.kr/news/articleView.html?idxno=284673)
+달러인덱스(DXY)|106.09|-0.25%|12/24 · [FinScans](https://finscans.com/news/2026/12/24/bitcoin-hits-50000-and-gold-rallies-074-on-christmas-eve)
+WTI|$80.93|-0.4%|12/24 2월물 정산가 · [Global Oil Shock](https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/)
+브렌트|$90.80|+0.2%|12/24 2월물 정산가 · [Global Oil Shock](https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/)
+금|$3,646.70|+0.78%|12/24 2월물 선물 · [Investrade](https://investrade.com/market-review-december-24-2026/)
+비트코인|약 $49,745|+6.2%|12/24 미국 장 마감 무렵 · 장중 $49,838 · [Investrade](https://investrade.com/market-review-december-24-2026/) · [CoinMarketCap](https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026)
+외국인 코스피 순매수|약 -3,065억원|매도 전환|12/24 · 개인 약 -1.48조원 · [비즈니스코리아](https://www.businesskorea.co.kr/news/articleView.html?idxno=284673)
+
+NOTE: ※ 오늘(12/25)은 성탄절로 한국·미국 증시가 모두 쉬어 위 수치는 12/24 종가입니다. 미 국채는 장 후반 값이라 공식 종가와 조금 다를 수 있고, 2년물의 정확한 전일 대비 변동폭은 무료 자료로 확인하지 못했습니다. 크레딧 스프레드(Credit Spread): 12/21 기준 회사채 AA- 3년 4.19% − 국고채 3년 3.515% ≈ 약 68bp(단순 역산, [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450192.html)). 브렌트 3월물은 88.22달러로 정산돼 자료에 따라 87~88달러대로 표기되기도 합니다.
+## 1) 거시경제
+### ① [미국] 트럼프 "가장 큰 문제는 중국이 아니라 연준"…실업수당 청구 18.1만 건으로 낮아 1월 금리 인상 확률은 85% 안팎
+트럼프 대통령은 소셜미디어에 연준의 "말도 안 되는 금리 인상"이 중국보다 더 큰 문제라며, 미국은 세계에서 가장 낮은 금리를 가져야 한다고 주장했습니다. 연준은 12월 9일 기준금리(Policy Rate)를 0.25%p 올려 4.00~4.25%로 만든 상태입니다. 그러나 지난주 신규 실업수당 청구 건수가 18.1만 건(예상 19만 건)으로 낮게 유지되는 등 고용은 탄탄하고, CME 페드워치 기준 1월 26~27일 회의의 추가 인상 확률은 약 85~86%, 3월까지 한 번 더 오를 확률도 약 61%로 집계됐습니다.
+WHY: 대통령의 압박과 시장의 '인상 베팅'이 정면으로 엇갈리고 있습니다 — 12/30 공개될 12월 FOMC 의사록(Minutes)에서 연준이 얼마나 더 올릴 생각인지가 연초 금리의 방향을 정합니다.
+SRC: [CEO Economy](https://ceoeconomy.com/article/trump-calls-fed-biggest-problem-blasts-rate-hikes-as-january-odds-hit) · [FXStreet(실업수당)](https://www.fxstreet.com/news/us-initial-jobless-claims-were-unchanged-at-181k-last-week-202612231352) · [Kalkine(확률·일정)](https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85)
+### ② [일본] 2027회계연도 예산 151.7조엔으로 역대 최대…올해보다 약 24% 증가, 신규 국채 39.5조엔
+다카이치 총리는 내년도(2027년 4월~) 일반회계 예산이 사상 최대인 151.7조엔이 될 것이라고 밝혔고, 정부는 오늘(12/25) 각의에서 이를 확정할 예정입니다. 올해 당초 예산(약 122.3조엔)보다 약 29조엔 늘어나는데, 본예산과 추가경정예산을 처음부터 합쳐 편성하는 방식으로 바꾸고 방위비와 성장 분야 투자를 늘린 영향입니다. 세수는 100조엔에 육박할 것으로 보고, 새로 찍는 국채는 39.5조엔입니다. 같은 날 2년물 국채 입찰 평균 금리는 1.897%로 직전(1.820%)보다 올랐습니다.
+WHY: 일본이 '큰 정부'로 돌아서면서 일본 국채 금리 상승 압력이 커질 수 있습니다 — 엔화와 글로벌 금리(미 국채 10년물 5%대)에도 영향을 주는 변수입니다.
+SRC: [Nippon.com(Jiji)](https://www.nippon.com/en/articles/-/59443) · [Xinhua](https://english.news.cn/20261223/33a9f09ef26440ed848af29c517fd59a/c.html) · [Newsquawk(입찰·BOJ)](https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026)
+### ③ [한국] 1월 국고채 15.5조원 발행 계획…129조원 '미래대응기금' 자금 유입 기대에 3년물 금리 8개월 만의 최저
+재정경제부는 내년 1월 국고채를 경쟁입찰로 15조5,000억원(2년 2.5조·3년 3조·5년 2.5조·10년 3.2조·30년 3.1조원 등) 발행하고, 1월에는 재정증권을 발행하지 않는다고 밝혔습니다. 정부 여유자금을 모아 굴리는 미래대응기금은 내년 말 129.2조원까지 커질 전망이고, 자산의 61.9%를 채권에 배분하기로 했습니다. 이 '큰손' 수요 기대에 국고채 3년물 금리는 3.456%로 내려 8개월 만의 최저치를 또 경신했습니다.
+WHY: 기금의 목표수익률(4.2%)이 국고채 금리보다 높아 회사채 같은 크레딧 채권으로 돈이 갈 가능성이 큽니다 — 연초 우량 회사채 발행에는 우호적인 환경입니다.
+SRC: [SBS](https://news.sbs.co.kr/news/endPage.do?news_id=N1008909078) · [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450192.html) · [베타뉴스](https://www.betanews.net/article/view/beta202612240154)
+
+## 2) 금융시장
+### ① 뉴욕증시 성탄 전야 단축장서 사흘째 상승…다우 50,539·S&P500은 11월 13일 이후 최고, '산타 랠리' 기간 시작
+미·중 무역휴전 연장 효과가 이어지며 오후 1시에 끝난 단축 거래에서 다우는 0.86%, S&P500은 0.71%, 나스닥은 0.63% 올랐습니다. 에너지 업종이 가장 강했고 유틸리티는 약세였으며, 변동성지수(VIX)는 14.86으로 더 낮아졌습니다. 거래가 적은 가운데 델(+2.5%) 등 대형 기술주가 오르고, 아레스의 인수 발표로 XPLR 인프라 주가는 두 배 가까이 뛰었습니다.
+WHY: 연말 마지막 5거래일과 연초 2거래일의 '산타 랠리(Santa Claus Rally)' 기간이 시작됐습니다 — 다만 거래량이 적은 장이라 작은 뉴스에도 크게 흔들릴 수 있습니다.
+SRC: [The Company Chronicle](https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026) · [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/) · [24/7 Wall St.](https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/)
+### ② 코스피 0.44% 올라 5,246…기관 1.5조원 '사자'로 이틀째 상승, 현대차·현대모비스 3%대 강세·외국인은 다시 매도
+코스피는 장 초반 5,293까지 올랐다가 상승폭을 줄여 22.99포인트 오른 5,246.43으로 마감했고, 코스닥은 0.45% 내린 737.23이었습니다. 기관이 약 1조5,000억원을 사들인 반면 외국인은 하루 만에 약 3,065억원 순매도로 돌아섰습니다. 삼성전자는 1.60% 오른 18만3,700원, SK하이닉스는 0.08% 오른 117만8,000원이었고 현대차(+3.16%)·현대모비스(+3.60%)가 강했으며 LG에너지솔루션은 3.15% 내렸습니다. 연휴를 앞둔 탓에 코스피 거래대금은 10.4조원으로 이달 평균(약 16조원)을 크게 밑돌았습니다.
+WHY: 외국인이 빠진 자리를 기관이 메우는 장세가 이어지고 있습니다 — 올해 남은 거래일은 28~30일 사흘뿐입니다.
+SRC: [비즈니스코리아](https://www.businesskorea.co.kr/news/articleView.html?idxno=284673) · [남도일보](https://www.namdonews.com/news/articleView.html?idxno=933151)
+### ③ 비트코인 6% 급등해 4만9천 달러대…5만 달러 코앞, 오늘 약 100억 달러 규모 옵션 만기
+비트코인은 하루 새 약 6% 올라 4만9,000달러대 후반에서 거래됐고 장중 4만9,838달러까지 올라 5만 달러에 200달러 남짓 못 미쳤습니다. 미국 현물 비트코인 상장지수펀드(ETF)에 이틀간 2.9억 달러가 빠졌다가 소폭 순유입(약 2,000만 달러)으로 돌아섰지만, 투자심리 지표인 공포·탐욕 지수는 11로 여전히 '극단적 공포' 구간입니다. 오늘(12/25) 오후 5시(한국시간) 데리비트 거래소에서 약 95억~100억 달러 규모의 성탄절 옵션이 만기를 맞습니다.
+WHY: 큰 옵션 만기 전후에는 가격이 크게 출렁이는 경우가 많습니다 — 연준이 금리 인상을 멈춰야 ETF 자금이 돌아올 것이라는 분석이 나옵니다.
+SRC: [CoinMarketCap](https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026) · [crypto.news](https://crypto.news/bitcoin-price-50000-christmas-options-expiry/) · [Investrade](https://investrade.com/market-review-december-24-2026/)
+### ④ 오만 앞바다 유조선 피격·쿠웨이트 드론 공격에도 브렌트 90.8달러로 보합…금은 3,646달러로 반등 이어가
+브렌트유 2월물은 15센트 오른 90.80달러, WTI는 36센트 내린 80.93달러로 정산돼 전날 3%대 급락 뒤 숨을 골랐습니다. 오만 소하르 북쪽에 정박 중이던 유조선이 발사체에 맞아 사상자가 발생했고 호르무즈 해협 인근에서도 선박 공격이 보고됐으며, 쿠웨이트군은 적대적 드론을 요격 중이라고 밝혔습니다. 금 2월물은 0.78% 올라 3,646.70달러, 달러인덱스는 0.25% 내린 106.09였습니다.
+WHY: 공격이 페르시아만 전역으로 번지는데도 유가가 크게 오르지 않는 것은 미국의 '이란 추가 공격 계획 없음' 발언과 미국 원유재고 증가가 상쇄하고 있기 때문입니다.
+SRC: [Global Oil Shock](https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/) · [EnergyNow(Reuters)](https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/) · [FinScans](https://finscans.com/news/2026/12/24/bitcoin-hits-50000-and-gold-rallies-074-on-christmas-eve)
+
+## 3) 국제 산업·기업
+NOTE: ※ 성탄 연휴로 해외 기업 뉴스가 적어 이번 섹션은 3개 항목만 담았습니다.
+### ① [소비재·M&A] 임페리얼 브랜즈 이사회, 알트리아·JT의 주당 40파운드(약 302억 파운드) 인수안 "추천할 의향"…시한은 1월 15일로 연장
+영국 담배회사 임페리얼 브랜즈 이사회가 미국 알트리아·일본담배(JT)의 '최종' 제안인 주당 40파운드(현금)에 대해, 확정 제안이 나오면 주주들에게 받아들이라고 권고할 의향이 있다고 밝혔습니다. 다섯 번째 제안 만에 처음 돌아선 것입니다. 다만 거래 성사 가능성, 규제 승인 약속, 실패 위험 분담에 대한 합의가 전제 조건이고, 영국 인수위원회는 확정 제안 또는 포기 시한을 2027년 1월 15일 오후 5시(런던)로 늦췄습니다. 거래가 성사되면 알트리아 측 신설법인이 인수하고 JT는 임페리얼의 미국 사업을 가져갑니다.
+WHY: 주가가 하루 6% 올라 38.75파운드까지 갔지만 제안가와 차이가 남아 있습니다 — 52파운드를 요구하는 주주(프람티덴 홀딩스)의 반발과 미국 반독점 심사가 남은 변수입니다.
+DEAL: 주당 40파운드 전액 현금 · 지분가치 약 302억 파운드 · 앞서 거절한 제안: 36.40→37.40→38.00→38.50파운드 · 배당(FY26 최종 41.68p, FY27·28 회당 43.35p·45.08p) 별도 지급 · JT는 미국 사업·자산 인수, 분담 금액은 확인 불가 · 자금조달·자문사·EV/EBITDA: 확인 불가
+SRC: [Quartz](https://qz.com/imperial-brands-altria-japan-tobacco-takeover-board-122426) · [Yahoo Finance UK](https://uk.finance.yahoo.com/news/imperial-brands-poised-back-30-071800963.html)
+### ② [에너지·PEF·상장폐지] 아레스, 넥스트에라 계열 재생에너지 운영사 XPLR 인프라를 주당 11달러 현금 인수…전일 종가의 두 배
+대체투자 운용사 아레스의 인프라 펀드가 미국 28개 주에서 풍력·태양광·배터리 저장 설비(순 약 10GW)를 운영하는 XPLR 인프라스트럭처의 상장 지분을 모두 사들여 비상장사로 만듭니다. 거래 후 아레스가 운영 파트너십의 약 70%, 넥스트에라 자회사가 약 30%를 갖고 운영은 넥스트에라가 계속 맡습니다. XPLR은 45일간 더 좋은 제안을 받아볼 수 있는 '고숍(Go-shop)' 조항이 있고, 종결은 2027년 2분기 예정입니다.
+WHY: 2025년 배당을 멈춘 뒤 주가가 눌렸던 회사를 PEF가 사들여, 비싼 '전환형 지분 금융' 33억 달러를 상장사 밖에서 정리하는 구조입니다 — 금리가 높을 때 인프라 자산을 싸게 사는 전형적인 사례입니다.
+DEAL: 주당 11.00달러 전액 현금 · 프리미엄: 12/23 종가 5.51달러 대비 약 100%, 30일 VWAP 대비 약 79% · 거래가치 약 10.4억 달러(보도, 지분가치 여부 확인 불가) · 자금: 아레스 신규 지분 약 15억 달러 + 신규 담보 Term Loan B 19억 달러 + 넥스트에라 자산 매각대금 약 4억 달러 → 전환형 지분 금융 약 33억 달러 상환 · 이해상충위원회 자문 에버코어(공정성 의견) · 금융 조달 조건 없음
+SRC: [Startup Fortune](https://startupfortune.com/ares-agrees-to-buy-xplr-infrastructure-at-double-its-last-closing-price/) · [Dealroom](https://dealroom.co/news/184774-ares-to-take-renewables-operator-xplr-private-in-11-a-unit-cash-deal/) · [JKN](https://news.jkn.co.kr/editions/english/post/1194281)
+### ③ [소비재·M&A] 에실로룩소티카, 캐나다 안경 체인 뉴룩비전 인수 합의…북미 약 500개 매장 확보
+레이밴·오클리 브랜드와 안경 렌즈로 유명한 에실로룩소티카가 캐나다 안경 소매업체 뉴룩비전그룹을 인수하기로 했습니다. 뉴룩비전은 북미에 500개 가까운 매장을 두고 있고 2025년 연결 매출은 약 3.8억 유로였으며, 이미 에실로룩소티카의 제품을 공급받던 거래처입니다. 거래 종결은 2027년 하반기로 예상됩니다.
+WHY: 제조사가 소매 매장까지 직접 갖는 '수직계열화(Vertical Integration)'를 북미에서 넓히는 거래입니다 — 렌즈·안경테·검안 서비스까지 한 번에 묶는 전략입니다.
+DEAL: 거래 금액·멀티플 비공개(확인 불가) · 피인수사 2025년 매출 약 3.8억 유로 · 종결 2027년 하반기 예정 · 대가 방식·자문사: 확인 불가
+SRC: [Quartz(Reuters)](https://qz.com/essilorluxottica-new-look-vision-acquisition-eyewear-canada-122426)
+
+## 4) 국내 산업·기업
+### ① [모빌리티·PEF·M&A] 골드만삭스, 티맵모빌리티 지분 81.5% 약 6,000억원에 인수…SK스퀘어는 FI 지분 사들인 뒤 넘겨
+SK스퀘어가 국내 1위 내비게이션 '티맵'을 운영하는 티맵모빌리티의 경영권을 골드만삭스에 팔기로 했습니다. SK스퀘어는 먼저 재무적투자자(FI)인 어펄마캐피탈·이스트브릿지파트너스의 지분 21.7%를 전부 사들여 지분율을 69.8%에서 91.5%로 높인 뒤, 이 중 81.5%를 골드만삭스에 넘기고 약 10%는 남겨 2대 주주로 남습니다. 거래 후 지분은 골드만삭스 81.5%, SK스퀘어 10%, KB국민은행 7.1%입니다.
+WHY: SK스퀘어가 비핵심 자산을 정리하며 FI 투자금 회수 문제까지 한 번에 푸는 구조입니다 — 글로벌 투자은행이 국내 플랫폼 기업의 경영권을 직접 사는 드문 사례이기도 합니다.
+DEAL: 지분 81.5% 약 6,000억원(약 4.49억 달러) · 100% 지분가치 약 7,300억원 · 2단계 구조: SK스퀘어가 FI 지분 21.7% 매입 → 81.5% 매각 · 매도 후 SK스퀘어 10% 잔류 · FI 지분 매입가·멀티플·자문사·종결 일정: 확인 불가
+SRC: [딜사이트](https://dealsite.co.kr/articles/175326) · [이투데이](https://www.etoday.co.kr/news/view/2665245) · [Quartz(Bloomberg·Reuters)](https://qz.com/goldman-sachs-tmap-mobility-acquisition-south-korea-122426)
+### ② [반도체·투자] SK하이닉스, 13.4조원(100억 달러) 규모 외부 'AI·반도체 펀드'에 출자…메모리 호황으로 쌓인 현금 굴린다
+SK하이닉스가 새로 만들어지는 외부 AI·반도체 펀드에 13조4,000억원(100억 달러)을 출자하기로 공시했습니다. 펀드가 설립되면 2027년 1~12월 분기마다 나눠 현금으로 넣고, 투자처는 외부 전문 운용사가 정하며 반도체·데이터센터·로봇·자율주행 등에 나눠 투자합니다. 3분기 말 현금성 자산은 약 114조원이고, 2025~2027년 누적 잉여현금흐름(FCF)의 50% 이상을 주주에게 돌려주는 정책과 설비투자 계획은 그대로 유지한다고 밝혔습니다.
+WHY: 메모리 업체가 번 돈을 AI 생태계에 다시 투자해 '전략적 투자 수익'을 노리는 것입니다 — 주주환원 대신 펀드로 가는 돈이 많아지면 투자자 반응이 엇갈릴 수 있습니다.
+DEAL: 출자액 13.4조원(12/22 기준환율 1,337.2원/달러 적용) · 2027년 분기별 분할 현금 납입 · 출자액 = 현금성 자산(약 114조원)의 약 12%(단순 역산) · 운용사·펀드 구조(LP 지분율): 확인 불가
+SRC: [파이낸셜뉴스](https://www.fnnews.com/news/202612241810209936) · [글로벌이코노믹(공시)](https://www.g-enews.com/article/Economy/2026/12/202612240817536284923c501012_1) · [Finimize](https://finimize.com/content/sk-hynix-plans-10-billion-ai-and-semiconductor-fund)
+### ③ [전자부품·M&A·자진상폐] 日 포스터전기, 에스텍 2차 공개매수 착수…같은 주당 2만4,000원에 '최소 응모 조건' 없이 재도전
+스피커 부품업체 에스텍의 최대주주인 일본 포스터전기가 한국 특수목적법인(FFK)을 통해 남은 지분 27.67%(301만8,475주)를 주당 2만4,000원에 사들이는 공개매수를 12/24~2027년 1/22 진행합니다. 11~12월 1차 공개매수는 행동주의 펀드 등의 반대로 응모율이 0.02%에 그쳐 사실상 실패했는데, 이번에는 가격을 올리지 않는 대신 최소 매수 조건을 없앴습니다. 목표는 자진 상장폐지와 완전 자회사화입니다.
+WHY: 회사가 가진 순현금이 공개매수가의 70% 넘게 차지해, 소액주주 입장에서는 '현금 값에 가까운 가격'이라는 반발이 나옵니다 — 모회사·자회사 동시 상장(중복상장) 해소 흐름의 시험대입니다.
+DEAL: 주당 2만4,000원 전액 현금 · 대상 27.67%, 총 약 724억원 · 1차 때 프리미엄: 공시 전날 종가(1만5,250원) 대비 57.4% · 주당 순현금 1만7,420원(공개매수가의 73%, 블로터 산정) · 인수 자금: 모회사 차입 725억원(연 4.65%, 5년) · 기간 12/24~1/22, 최소 응모 조건 없음
+SRC: [글로벌이코노믹(공시)](https://www.g-enews.com/article/Economy/2026/12/202612240817536284923c501012_1) · [블로터(1차 조건)](https://www.bloter.net/news/articleView.html?idxno=678339) · [서울경제(행동주의 반대)](https://m.sedaily.com/article/20127429)
+### ④ [IPO] 올해 마지막 새내기주 제논, 상장 첫날 185.6% 올라 2만2,850원…거래대금 1.5조원 몰려
+기업용 생성형 AI 플랫폼 'GenOS'를 만드는 제논이 12/24 코스닥에 상장해 공모가(8,000원)보다 185.63% 오른 2만2,850원 안팎으로 마감한 것으로 집계됐습니다. 공모가는 희망 범위 하단보다 낮게 정해졌고 기관 수요예측 경쟁률도 65.5대 1로 높지 않았지만, 공모 규모(140.8억원)가 작아 첫날 거래가 크게 몰렸습니다. 이로써 올해 IPO 시장은 연말 4개사(인터엑스·데스틴파워·엠디에스코리아·제논) 상장으로 마무리됐습니다.
+WHY: 공모가를 낮춘 소형 종목의 첫날 급등이 반복되고 있습니다 — 상장 첫날 재무적투자자(FI)가 일부 물량을 팔았고 1개월 뒤 보호예수가 풀리는 물량도 있어 추격 매수는 신중해야 합니다.
+DEAL: 확정 공모가 8,000원(희망밴드 하단 미달) · 공모 176만주, 공모액 140.8억원 · 수요예측 65.5:1(431개 기관) · 일반청약 123.88:1, 증거금 약 2,180억원 · 공모가 기준 시가총액 약 1,112억원 → 첫날 종가 기준 약 3,175억원(보도) · 첫날 종가는 블로그 집계로 공식 확인 불가 · 주관사: 확인 불가
+SRC: [이데일리](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02932326645681800) · [비즈니스코리아](https://www.businesskorea.co.kr/news/articleView.html?idxno=284673) · [서플(연말 IPO)](https://supple.kr/news/cmxv77ycjly26sz9uv9bci2r8) · [ai-fortunate(종가·FI 매도)](https://blog.ai-fortunate.com/2026/12/15-fi-107-1.html)
+
+## 🗓 이번 주 체크할 일정
+- 12/25(금) 성탄절 한국·미국 증시 휴장 · 일본 각의 2027년도 예산안 확정 · 비트코인 성탄절 옵션 만기(한국시간 오후 5시) — [Nippon.com](https://www.nippon.com/en/articles/-/59443) · [CoinMarketCap](https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026)
+- 12/28(월)~29(화) 미 국채 2년(690억 달러)·5년(700억 달러)·7년(440억 달러) 입찰 — [Kalkine](https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85)
+- 12/30(수) 국내 증시 올해 마지막 거래일(폐장) · 미국 12월 FOMC 의사록 공개(한국시간 31일 새벽 4시) — [MTN](https://news.mtn.co.kr/article/2026121710063167746) · [Kalkine](https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85)
+- 2027년 1/4(월) 국내 증시 개장 · 1/15(금) 알트리아·JT의 임페리얼 브랜즈 확정 제안 시한 · 1/22(금) 에스텍 2차 공개매수 마감 — [Quartz](https://qz.com/imperial-brands-altria-japan-tobacco-takeover-board-122426) · [글로벌이코노믹](https://www.g-enews.com/article/Economy/2026/12/202612240817536284923c501012_1)
+- 2027년 1/26~27 FOMC(1월 0.25%p 인상 확률 약 85~86%) — [CEO Economy](https://ceoeconomy.com/article/trump-calls-fed-biggest-problem-blasts-rate-hikes-as-january-odds-hit)
