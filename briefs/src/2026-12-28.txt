@@ -1,0 +1,91 @@
+TITLE: Daily Brief · 2026년 12월 28일 (월)
+SUB: 경제·금융·기업 핵심 뉴스 | 기준: 12/27(일) 오전~12/28(월) 오전 7시 30분(KST)까지 보도 · 증시·금리·환율·원자재는 성탄 연휴로 12/24(목) 종가, 비트코인만 12/27(일) 기준
+SUM: 올해 국내 증시가 사흘 남은 가운데 오늘(28일)이 연말 배당을 받으려면 주식을 사야 하는 마지막 날이고, 중동에서는 이란의 '유조선 기뢰 피격' 주장과 미국의 직접 협상 제안 보도가 겹친 채 유가 시장이 다시 열립니다. 중국 11월 공업이익 증가율은 4.9%로 크게 꺾였습니다. 딜 시장에서는 일본 SMFG의 인도 예스은행 약 81억 달러 인수 추진, 법정관리 중인 대동 인수전에 인도 타페·미국 플래티넘 참여, 올해 국내 M&A 86조원(+40%) 결산이 핵심입니다.
+SNAP:
+코스피|5,246.43|+0.44%|12/24 종가 · 주간 +1.86% · [이투데이](https://www.etoday.co.kr/news/view/2665252)
+코스닥|737.23|-0.45%|12/24 종가 · 주간 -1.30% · [이투데이](https://www.etoday.co.kr/news/view/2665252)
+S&P 500|7,430.93|+0.71%|12/24 조기 폐장 · 주간 +1.8% · [The Company Chronicle](https://thecompanychronicle.com/story/weekend-brief-december-27-2026)
+나스닥 종합|25,187.15|+0.63%|12/24 · 주간 +1.2% · [The Company Chronicle](https://thecompanychronicle.com/story/weekend-brief-december-27-2026)
+다우|50,539.15|+0.86%|12/24 · 주간 +1.9% · [The Company Chronicle](https://thecompanychronicle.com/story/weekend-brief-december-27-2026)
+필라델피아 반도체지수|9,743.25|확인 불가|12/24 · 주간 -4.4% · [The Company Chronicle](https://thecompanychronicle.com/story/weekend-brief-december-27-2026)
+미 국채 2년|약 4.86%|보합권|12/24 · [Kalkine](https://kalkine.com/news/general-news/is-the-10-year-treasury-yield-stuck-near-503-after-a-quiet-christmas-eve)
+미 국채 10년|약 5.03~5.04%|+1bp 안팎|12/24 · 주간 4.98%→5.04% · [The Company Chronicle](https://thecompanychronicle.com/story/weekend-brief-december-27-2026)
+국고채 3년|3.456%|-0.7bp|12/24 · [베타뉴스](https://www.betanews.net/article/view/beta202612240154)
+국고채 10년|3.642%|-1.8bp|12/24 · [베타뉴스](https://www.betanews.net/article/view/beta202612240154)
+원/달러|1,335.4원|-3.5원|12/24 오후 3시30분 · 연초 대비 -103.6원 · [헤럴드경제](https://biz.heraldcorp.com/article/10980213)
+달러인덱스(DXY)|106.09|-0.25%|12/24 · [FinScans](https://finscans.com/news/2026/12/24/bitcoin-hits-50000-and-gold-rallies-074-on-christmas-eve)
+WTI|$80.93|-0.4%|12/24 2월물 정산가 · [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/hormuz-tankers-mines-christmas-oil-prices)
+브렌트|$90.80|+0.2%|12/24 2월물 정산가 · 28일 오전 8시(KST) 거래 재개 · [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/hormuz-tankers-mines-christmas-oil-prices)
+금|$3,646.70|+0.78%|12/24 2월물 선물 · [Investrade](https://investrade.com/market-review-december-24-2026/)
+비트코인|약 $49,800|+1.0%|12/27 21시17분 UTC(24시간 기준) · [The Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/)
+외국인 코스피 순매수|약 -3,065억원|매도 전환|12/24 · 주간 -2.32조원 · [이투데이](https://www.etoday.co.kr/news/view/2665252)
+
+NOTE: ※ 성탄 연휴·주말로 비트코인을 제외한 수치는 12/24(목) 종가로 어제 브리프와 같습니다(미 10년물은 출처에 따라 5.03~5.04%). 한국·미국 증시는 오늘(28일) 다시 열립니다. 크레딧 스프레드(Credit Spread)는 새 자료가 없어 생략했습니다.
+## 1) 거시경제
+### ① [중동·원자재] 이란 "일요일 새벽 유조선 4척 또 기뢰 피격" 주장…미국은 "거짓말", 동시에 밴스 부통령이 직접 협상 제안했다는 보도
+이란 해군은 27일(일) 새벽 호르무즈 해협 인근에서 유조선 4척이 기뢰에 부딪혀 폭발·화재가 났다고 주장했지만, 독립적으로 확인되지는 않았습니다. 미국 재무장관 베선트는 앞서 "이란 지도부가 거짓말을 하고 있다"고 반박했고, 해운단체들은 피해가 기뢰가 아니라 드론·미사일 공격 때문이라고 봅니다. 한편 로이터는 이란 고위 관리를 인용해 밴스 부통령이 이달 초 이란에 직접 협상을 제안했다고 보도했지만, 이란은 해상 봉쇄 해제·제재 해제 등 7개 조건을 내걸고 있습니다.
+WHY: 원유 선물은 한국시간 28일 오전 8시 거래가 다시 열립니다 — 연휴 동안 쌓인 '공격 주장'과 '협상 신호'가 함께 반영되는 첫 거래라 브렌트유 90달러선 유지 여부가 정유·항공·해운주 방향을 가를 수 있습니다. 반면 걸프 지역 원유 선적은 전쟁 전 수준에 가깝게 회복됐다는 집계도 있습니다.
+SRC: [The Company Chronicle](https://thecompanychronicle.com/story/weekend-brief-december-27-2026) · [WIFC(Reuters)](https://wifc.com/2026/12/27/us-asked-iran-for-direct-talks-says-senior-iranian-official/) · [StockCircle](https://stockcircle.com/feed/iran-claims-new-tanker-mine-blasts-in-the-strait-of-hormuz-us-calls-it-a-lie-as-4657bee0) · [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/hormuz-tankers-mines-christmas-oil-prices)
+### ② [중국] 11월 공업기업 이익 증가율 4.9%로 급둔화(10월 20.1%)…전자 업종은 1~11월 이익 두 배, 자동차는 -28.5%
+중국 국가통계국이 27일 발표한 11월 공업기업 이익은 1년 전보다 4.9% 늘어 10월(20.1%)보다 증가 폭이 크게 줄었습니다. 1~11월 누적으로는 7조4,500억 위안으로 14.8% 늘었는데, 컴퓨터·통신 등 전자 업종 이익이 103.1% 급증해 전체 증가율 14.8%p 중 10.0%p(약 3분의 2, 단순 계산)를 끌어올렸습니다. 반면 자동차(-28.5%)·철강(-25.4%)·전력(-21.7%)은 이익이 크게 줄었습니다.
+WHY: 중국 경제도 'AI·반도체만 좋은' 쏠림 구조라는 뜻입니다 — 반도체 장비·부품을 중국에 파는 한국 기업엔 우호적이지만, 자동차·철강 가격 경쟁은 계속돼 국내 철강·화학 업황 회복을 늦출 수 있습니다. 31일 중국 12월 PMI가 다음 확인 지점입니다.
+SRC: [Mugglehead](https://mugglehead.com/china-industrial-profits-november-2026-electronics-metals/) · [piQ Markets](https://piqmarkets.com/story/china-industrial-profit-growth-slows-to-4-9-in-november)
+### ③ [미국·관세] 트럼프, 1월 1일까지 캐나다산 자동차·부품·철강 관세 50% 인상 여부 결정해야…지난 8월 예고만 하고 행정명령은 아직
+트럼프 대통령은 8월 24일 캐나다산 자동차·자동차 부품·철강 관세를 50%로 올리겠다고 발표했지만 아직 공식 명령을 내리지 않았고, 새해 첫날이 결정 시한입니다. 캐나다산 완성차의 90% 이상, 부품의 60%가 미국으로 수출되며 캐나다 자동차 산업에 직접 고용된 인원은 약 12만5천 명입니다. 지난해 미·캐 교역액은 약 8,723억 달러였습니다.
+WHY: 북미 자동차 공급망이 다시 흔들리면 미국 내 차 가격과 물가(인플레이션)에 부담이 되고, 멕시코·캐나다에 공장을 둔 한국 자동차·부품사에도 영향이 갑니다 — 1월 연준 금리 결정을 앞두고 관세발 물가 변수가 하나 더 생기는 셈입니다.
+SRC: [OmmCom News](https://ommcomnews.com/world-news/trump-faces-new-year-deadline-on-canada-tariffs/) · [Daijiworld](https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1340030)
+
+## 2) 금융시장
+### ① 오늘이 연말 배당 '막차'…29일 배당락, 삼성전자 기말배당 효과로 코스피 낙폭 예년보다 클 수도
+연말 결산 배당을 받으려면 기준일(31일)에서 2거래일 전인 오늘(28일)까지 주식을 사야 하고, 29일(화)이 배당락일(Ex-dividend Date)입니다. 올해는 삼성전자 기말배당(배당수익률 약 3.2%) 영향으로 코스피 연말 배당수익률이 2.0%로 지난해(1.0%)의 두 배로 추정돼, 배당락으로 지수가 빠지는 폭도 예년보다 클 수 있다는 분석입니다. 지난주 코스피 하루 거래대금은 24일 10조4천억원으로 올해 최저였습니다.
+WHY: 배당락 날 주가가 빠지는 것은 배당만큼 주가가 조정되는 '기술적 하락'이라 실제 손실과는 다릅니다 — 다만 거래가 얇은 연말에는 외국인 수급에 따라 변동이 커질 수 있고, 30일(수)이 올해 마지막 거래일입니다.
+SRC: [아시아경제](https://view.asiae.co.kr/article/2026122716262428093) · [이투데이](https://www.etoday.co.kr/news/view/2665252)
+### ② 원/달러 2026년 성적표: 7월 1,555.8원 정점 찍고 1,335원으로 '역V자'…내년 전망은 1,230~1,360원대로 엇갈려
+원/달러 환율은 3월 중동 전쟁과 외국인 대규모 매도로 7월 2일 1,555.8원(종가 기준 올해 최고)까지 올랐다가, 반도체 수출 호조로 경상수지 흑자(1~10월 3,910억 달러)가 쌓이며 24일 1,335.4원으로 내려왔습니다. 작년 말보다 103.6원 낮지만, 연평균(1,431.3원)은 지난해 기록(1,422.2원)보다 높습니다. 내년 전망은 바클레이즈 1,230원(연말), KB국민은행 연평균 1,320원, 하나증권 연평균 1,358원 등으로 차이가 큽니다.
+WHY: 원화 강세 쪽에는 반도체 수출 달러가, 약세 쪽에는 내년 상반기 외국인 배당금 송금과 미국 금리 인상 가능성이 있습니다 — 해외여행·수입 물가와 수출 기업 실적 모두에 직결되는 변수입니다.
+SRC: [헤럴드경제](https://biz.heraldcorp.com/article/10980213) · [서울신문](https://www.seoul.co.kr/news/economy/finance/2026/12/28/20261228030003)
+### ③ 비트코인 일요일 4만9천~5만 달러 박스권…현물 ETF는 성탄 전야 2.8억 달러 순유입, 올해 마지막 4거래일 남아
+비트코인은 27일 오전(미 동부) 약 4만9,480달러에서 저녁에는 약 4만9,800달러로 하루 1% 안팎 올랐고, 이더리움은 1,589달러 안팎이었습니다. 비트코인 현물 상장지수펀드(ETF)에는 24일 약 2억8,170만 달러가 순유입돼 몇 주간 이어진 자금 유출이 잠시 멈췄습니다. 거래량은 여전히 적습니다.
+WHY: 올해 -43% 안팎으로 마감이 확실시되는 가운데, 31일 새벽(한국시간) 나오는 FOMC 의사록이 새해 '금리 인상 속도'를 시사하면 위험자산 전반의 첫 방향을 정할 수 있습니다.
+SRC: [The Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/) · [The Company Chronicle](https://thecompanychronicle.com/story/weekend-brief-december-27-2026)
+
+## 3) 국제 산업·기업
+### ① [금융·M&A] 日 SMFG, 인도 예스은행 지분 약 60%로 늘리는 1.3조 엔(약 81억 달러) 인수 추진…일본 금융사의 해외 은행 인수 중 최대
+닛케이 보도에 따르면 일본 2위 금융그룹 미쓰이스미토모파이낸셜그룹(SMFG)이 인도 민간은행 예스은행 지분을 현재 24.99%에서 약 60%(로이터는 51%로 보도)로 높여 경영권을 확보하는 방안을 추진합니다. 자회사 SMBC가 약 8,000억 엔 규모 증자에 참여하고, 약 2,000억 엔어치를 공개매수(Open Offer)로 추가 매입하는 구조로 알려졌습니다. 인도중앙은행(RBI) 승인이 필요하며, 예스은행 이사회는 30일 자금 조달 안건을 논의합니다.
+WHY: 성장 둔화로 국내 이익이 막힌 일본 대형 금융사들이 인도·동남아 은행을 '성장 엔진'으로 사들이는 흐름의 정점입니다 — 국내 금융지주의 해외 은행 인수 전략에도 비교 기준이 됩니다.
+DEAL: 총 규모 1.3조 엔 이상(약 81억 달러, 기존 투자분 포함) · 구조: 신주 증자 약 8,000억 엔 + 공개매수 약 2,000억 엔(보도) · 지분 24.99% → 51~60% (인도 민간은행 외국인 한도 74%) · 2025년 5월 SBI 등에서 20%를 약 16억 달러에 매입 · 대가 방식: 현금 · 주당 가격·프리미엄·자문사: 확인 불가 · 당사자 공식 확인 전(보도 단계)
+SRC: [The Hawk(IANS)](https://www.thehawk.in/news/economy-and-business/banking/japans-smfg-plans-81-billion-acquisition-of-yes-bank-report) · [Multibagg](https://www.multibagg.ai/market-pulse/articles/smfg-majority-yes-bank-stake)
+### ② [건설·M&A·상장폐지] 日 가지마건설, 지반·해양토목 전문 후도테트라를 프리미엄 104%에 공개매수…626억 엔, 오늘 개시
+일본 대형 건설사 가지마(鹿島)가 도쿄증시 프라임 상장사 후도테트라를 주당 5,800엔에 공개매수해 상장폐지합니다. 후도테트라 이사회는 찬성하고 응모를 권했으며, 공개매수 기간은 12월 28일~2027년 2월 15일입니다. 최대주주인 행동주의 펀드 에피시모(29.41%)는 응모하지 않고 남아, 거래 후 지분은 가지마 약 70.6%·에피시모 약 29.4%가 됩니다.
+WHY: 해상풍력·방위 시설·노후 인프라 교체 수요를 노린 '기술력 확보형' 인수입니다 — 주가 두 배 값을 치른 높은 프리미엄은 일본 저PBR 상장사 비공개화(Take-private) 붐이 계속되고 있음을 보여줍니다.
+DEAL: 주당 5,800엔 현금 · 총 약 626억 엔(약 3.9억 달러) · 프리미엄: 직전 종가(2,840엔) 대비 104.2%, 1개월 평균 대비 117.5% · 매입 목표 1,079만7,389주, 최소 응모 26.21% · 에피시모 29.41% 불응모 계약 → 거래 후 가지마 70.6% · 공개매수 대리인 SMBC닛코증권 · 멀티플·재무자문사: 확인 불가
+SRC: [M&A Online](https://maonline.jp/news/20261225i) · [BigGo Finance](https://finance.biggo.com/news/dcacf203-1982-452d-baca-bb4a29b92e9c) · [JPX](https://www.jpx.co.jp/news/1023/20261225-11.html)
+### ③ [식품·행동주의·M&A] 행동주의 펀드 오아시스, 日 냉동식품 대기업 니치레이 경영권 공개매수 검토…지분 10.43%로 확대
+홍콩계 행동주의 펀드 오아시스 매니지먼트가 니치레이 지분을 9.41%에서 10.43%로 늘리고, 앞으로 3개월 안에 경영권 확보를 위한 공개매수를 검토하겠다고 대량보유 변경 보고서에서 밝혔습니다. 과거 종가보다 최소 20% 높은 가격을 생각하고 있으며, 실사 후 최종 가격을 정할 계획입니다. 오아시스는 자산 매각·배당·이사회 구성 등 지배구조 개선안과 함께 향후 상장폐지 제안 가능성도 언급했습니다.
+WHY: 행동주의 펀드가 '지분 압박'을 넘어 직접 경영권 인수에 나서는 사례입니다 — 한국에서도 저평가 상장사를 겨냥한 행동주의·PEF 공개매수가 늘고 있어 참고할 만한 흐름입니다.
+DEAL: 보유 지분 10.43%(2,681만3,900주) · 취득 자금 536억 엔(전액 펀드 자금) · 최근 장외 매입가 주당 2,320엔 · 공개매수 가격: 과거 종가 대비 최소 약 20% 프리미엄(구체 가격 미정) · 시점: 12/18부터 약 3개월 내 · 실행 여부 불확실(오아시스 스스로 명시)
+SRC: [Tokyo Brief](https://tokyobrief.com/articles/oasis-weighs-tender-offer-control-nichirei-stake-10-43-percent) · [BigGo Finance](https://finance.biggo.com/news/6d3a7347-0db8-437a-bdf3-8aaefb555e26)
+
+## 4) 국내 산업·기업
+### ① [농기계·PEF·M&A] 회생 신청한 '농슬라' 대동 인수전에 세계 3위 트랙터社 인도 타페·미국 플래티넘에쿼티 참전…연말 예비입찰
+지난 18일 회생절차와 자율구조조정지원(ARS)을 신청한 대동의 경영권 매각에 인도 타페(TAFE)가 가장 유력한 후보로 꼽히고, 운용자산 약 64조원의 미국 사모펀드 플래티넘에쿼티도 예비 실사에 들어갔습니다. 어피너티와 LS엠트론(LS그룹)도 참여를 검토 중인 것으로 알려졌습니다. 28일 법원 심문에서 ARS가 승인되면 회생절차를 잠시 멈춘 채 매각 협상을 진행하게 됩니다.
+WHY: 법정관리 직전 기업을 '회생 대신 매각'으로 살리는 ARS형 M&A의 시험대입니다 — 지분 가치는 작지만 1조원이 넘는 빚을 함께 떠안아야 해 인수자의 자금 조달 구조와 채권단 손실 분담이 핵심입니다.
+DEAL: 매각 대상: 김준식 회장 등 최대주주 지분 34.6% · 경영권 지분 가치 1,000억~1,500억원(IB 추정) · 순차입 포함 기업가치(EV) 1.5조~1.6조원(IB 추정) · 1년 내 만기 차입금 약 8,500억원 · 일정: 12월 말 예비입찰 → 2027년 1월 말~2월 초 우선협상대상자 선정 · 매각주관사 이름: 확인 불가
+SRC: [한국경제](https://www.hankyung.com/article/2026122740981) · [한국경제(ARS)](https://www.hankyung.com/article/202612273945i)
+### ② [반도체] SK하이닉스, 7세대 HBM4E 8단 조기 양산 돌입…삼성전자는 12단 HBM4E 고객사 인증 완료로 맞불
+SK하이닉스가 27일 차세대 고대역폭메모리 HBM4E 8단 제품 개발을 마치고 양산을 시작했다고 밝혔습니다. 데이터 전송 속도는 핀당 16Gbps 이상, 전력 효율은 HBM4보다 20% 넘게 좋아졌다고 회사는 설명했습니다. 삼성전자도 12단 HBM4E의 주요 고객사 품질 인증을 마쳤으며, 카운터포인트는 내년 HBM 출하 점유율에서 삼성(40%)이 SK하이닉스(37%)를 앞설 것으로 내다봤습니다.
+WHY: HBM은 두 회사 이익의 핵심이라 '누가 먼저 대량 공급하느냐'가 내년 실적과 주가를 가릅니다 — 1월 4분기 실적 발표에서 HBM4E 공급 물량·가격 언급이 확인 포인트입니다.
+DEAL: SK하이닉스 HBM4E: 32Gb D램 8단 적층, 1c(10나노급 6세대) 공정, 12나노 베이스 다이 · 핀당 16Gbps 이상 · HBM 출하 점유율(카운터포인트): 2026년 SK 46%·삼성 31% → 2027년 삼성 40%·SK 37% · 공급 고객·가격: 확인 불가
+SRC: [아시아경제](https://view.asiae.co.kr/article/2026122716420334822) · [SK하이닉스 뉴스룸](https://news.skhynix.co.kr/mass-production-hbm4e/) · [지디넷코리아](https://zdnet.co.kr/view/?no=20261227085913)
+### ③ [M&A 결산] 올해 국내 M&A 86조원으로 40% 증가…1조원 넘는 거래 17건, 삼성전자 모덱서스 19조원이 사상 최대
+서울경제 집계에 따르면 올해(27일 기준) 완료된 국내 M&A·지분 투자는 493건, 86조2,716억원으로 지난해(61조3,989억원)보다 40.5% 늘었습니다. 1조원 이상 대형 거래가 17건이었고, 발표 기준으로는 128건·92조원으로 지난해(15조원)의 여섯 배가 넘었습니다. 삼성전자의 미국 데이터센터 냉각업체 모덱서스 인수(약 19조원), 엔비디아의 네이버 지분 4.5% 매입(1조4,660억원), KKR의 삼성SDS 전환사채 1조2,200억원 인수 등 AI 관련 거래가 시장을 이끌었습니다.
+WHY: 현금을 쌓은 대기업이 다시 M&A 시장의 주인공이 됐고, 'AI 인프라'가 거래의 공통 키워드였습니다 — 내년에도 해외 인수(Cross-border) 자문과 인수금융 수요가 이어질 가능성이 큽니다.
+DEAL: 완료 기준 493건·86.27조원(+40.5%) · 1조원 이상 17건 · 발표 기준 128건·92.33조원(2025년 73건·15.29조원) · 최대 거래: 삼성전자-모덱서스 약 144.6억 달러(약 19조원), 지분 100% · 삼성전자 하반기 해외 M&A 합계 약 24조원 · 기타: 두산-SK실트론 지분 70.6% 약 2.3조원, 센트로이드-테일러메이드 매각 28.5억 달러
+SRC: [서울경제](https://m.sedaily.com/article/20131290) · [IB토마토](https://www.ibtomato.com/ExternalView.aspx?no=20547&type=1)
+
+## 🗓 이번 주 체크할 일정
+- 12/28(월) 연말 배당 받을 수 있는 마지막 매수일 · 오전 8시 원유 선물 거래 재개 · 오전 8시50분 일본은행 12월 회의 '의견 요약' · 대동 ARS 법원 심문 · 가지마의 후도테트라 공개매수 개시 — [아시아경제](https://view.asiae.co.kr/article/2026122716262428093) · [investingLive](https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/) · [한국경제](https://www.hankyung.com/article/2026122740981)
+- 12/29(화) 배당락일 · 한은 12월 기업경기조사(11월 CBSI 103.5) · 11월 금융기관 가중평균금리 · 재정경제부 2027년 국고채 발행계획 — [서플](https://supple.kr/news/cmy3z07mnzj79z2y955hxvw5y) · [이투데이](https://www.etoday.co.kr/news/view/2665448)
+- 12/30(수) 국내 증시 폐장 · 11월 산업활동동향(10월 생산 -2.1%·소매 -4.2%) · 예스은행 이사회(자금조달) · 한국시간 31일 새벽 미국 12월 FOMC 의사록 — [아시아경제](https://view.asiae.co.kr/article/2026122716262428093) · [Multibagg](https://www.multibagg.ai/market-pulse/articles/smfg-majority-yes-bank-stake)
+- 12/31(목) 12월·연간 소비자물가(11월 +2.7%) · 중국 12월 PMI · 미 주간 실업수당 청구(예상 19만 건) · 대동 예비입찰 마감(12월 말) — [서플](https://supple.kr/news/cmy3z07mnzj79z2y955hxvw5y) · [The Company Chronicle](https://thecompanychronicle.com/story/weekend-brief-december-27-2026)
+- 2027년 1/1(금) 12월 수출입동향 · 미국의 캐나다산 차·철강 관세 50% 인상 결정 시한 / 1/4(월) 국내 증시 개장 / 1/8(금) 미국 12월 고용(예상 +7만 명) — [OmmCom News](https://ommcomnews.com/world-news/trump-faces-new-year-deadline-on-canada-tariffs/) · [The Company Chronicle](https://thecompanychronicle.com/story/weekend-brief-december-27-2026)
